@@ -3730,6 +3730,10 @@
     :is(#sec-news, #sec-eco) .news-card .headline:hover {
         color: var(--news-accent);
     }
+    #sec-news .repo-card .tags { margin: 6px 0 2px; }
+    #sec-news .repo-more { margin-top: 8px; font-size: 13px; }
+    #sec-news .repo-more summary { cursor: pointer; opacity: .75; }
+    #sec-news .repo-more p { margin: 6px 0 0; }
     :is(#sec-news, #sec-eco) .news-card .why {
         font-size: 12.5px;
         color: var(--news-ink-muted);
@@ -4114,17 +4118,47 @@
             </div>`);
         }
 
-        // Open source repos (GitHub trending)
+        // Repo đang lên — GitHub Trending thật (sao tăng trong ngày/tuần) + giới thiệu
+        if (data.trending_repos && data.trending_repos.length) {
+            const fmt = n => Number(n || 0).toLocaleString('vi-VN');
+            html.push(`<div class="news-section">
+                <div class="news-section-label">🔥 Repo AI đang lên (GitHub Trending)</div>
+                <div class="quick-hits-grid">
+                    ${data.trending_repos.map(r => `
+                        <div class="news-card repo-card">
+                            <a class="headline" href="${escapeHtml(r.url || '#')}" target="_blank" rel="noopener">${escapeHtml(r.headline || r.repo || '')}</a>
+                            <div class="tags">
+                                ${r.stars_gained ? `<span class="tag-chip">+${escapeHtml(fmt(r.stars_gained))} ⭐ ${r.period === 'weekly' ? 'tuần này' : 'hôm nay'}</span>` : ''}
+                                ${r.language ? `<span class="tag-chip">${escapeHtml(r.language)}</span>` : ''}
+                                ${r.license && r.license !== 'NOASSERTION' ? `<span class="tag-chip">${escapeHtml(r.license)}</span>` : ''}
+                            </div>
+                            ${r.intro ? `<div class="why">${escapeHtml(r.intro)}</div>` : ''}
+                            ${(r.for_who || r.try_it || r.caveat) ? `<details class="repo-more"><summary>Ai nên xem · cách thử · lưu ý</summary>
+                                ${r.for_who ? `<p><strong>Ai nên xem:</strong> ${escapeHtml(r.for_who)}</p>` : ''}
+                                ${r.try_it ? `<p><strong>Thử nhanh:</strong> ${escapeHtml(r.try_it)}</p>` : ''}
+                                ${r.caveat ? `<p><strong>Lưu ý:</strong> ${escapeHtml(r.caveat)}</p>` : ''}
+                            </details>` : ''}
+                            <div class="meta-row">
+                                <span class="source">${escapeHtml(r.repo || '')} · ⭐ ${escapeHtml(fmt(r.stars_total))}${r.created_at ? ' · tạo ' + escapeHtml(r.created_at) : ''}</span>
+                                ${r.url ? `<a class="read-arrow" href="${escapeHtml(r.url)}" target="_blank" rel="noopener">↗</a>` : ''}
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+            </div>`);
+        }
+
+        // Repo AI lớn đáng chú ý (sắp theo TỔNG sao — không phải trending)
         if (data.opensource && data.opensource.length) {
             html.push(`<div class="news-section">
-                <div class="news-section-label">⭐ Open Source Trending</div>
+                <div class="news-section-label">⭐ Repo AI đáng chú ý</div>
                 <div class="quick-hits-grid">
                     ${data.opensource.map(o => `
                         <div class="news-card">
                             <a class="headline" href="${escapeHtml(o.url || '#')}" target="_blank" rel="noopener">${escapeHtml(o.headline)}</a>
                             ${o.why ? `<div class="why">${escapeHtml(o.why)}</div>` : ''}
                             <div class="meta-row">
-                                <span class="source">${escapeHtml(o.source || 'GitHub')}${o.stars ? ' · ⭐ ' + escapeHtml(String(o.stars)) : ''}</span>
+                                <span class="source">${escapeHtml(o.source || 'GitHub')}${o.stars ? ' · ⭐ ' + escapeHtml(Number(o.stars) ? Number(o.stars).toLocaleString('vi-VN') : String(o.stars)) + ' tổng' : ''}</span>
                                 ${o.url ? `<a class="read-arrow" href="${escapeHtml(o.url)}" target="_blank" rel="noopener">↗</a>` : ''}
                             </div>
                         </div>
