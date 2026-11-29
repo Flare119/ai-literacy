@@ -3730,6 +3730,37 @@
     :is(#sec-news, #sec-eco) .news-card .headline:hover {
         color: var(--news-accent);
     }
+    /* Bảng xếp hạng Open Source Trending (29/11/2026) */
+    #sec-news .tb-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+    #sec-news .tb-seg { display: inline-flex; border: 1px solid var(--news-hairline-strong); border-radius: 6px; overflow: hidden; }
+    #sec-news .tb-seg button, #sec-news .tb-chip { font: inherit; font-size: 12px; background: transparent; color: var(--news-ink-subtle); border: 0; padding: 5px 10px; cursor: pointer; }
+    #sec-news .tb-seg button + button { border-left: 1px solid var(--news-hairline-strong); }
+    #sec-news .tb-seg button.on { background: var(--news-accent-soft); color: var(--news-ink); }
+    #sec-news .tb-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    #sec-news .tb-chip { border: 1px solid var(--news-hairline); border-radius: 999px; padding: 3px 10px; }
+    #sec-news .tb-chip.on { border-color: var(--news-accent); color: var(--news-ink); background: var(--news-accent-soft); }
+    #sec-news .tb-chip .n { opacity: .6; margin-left: 4px; font-variant-numeric: tabular-nums; }
+    #sec-news .tb-list { border-top: 1px solid var(--news-hairline); }
+    #sec-news .tb-row { display: grid; grid-template-columns: 2.2em minmax(0, 1fr) auto; gap: 10px 12px; padding: 12px 2px; border-bottom: 1px solid var(--news-hairline); align-items: start; }
+    #sec-news .tb-rank { font-variant-numeric: tabular-nums; color: var(--news-ink-tertiary); font-size: 13px; padding-top: 2px; }
+    #sec-news .tb-name { color: var(--news-ink); font-weight: 600; text-decoration: none; word-break: break-word; }
+    #sec-news .tb-name:hover { color: var(--news-accent); }
+    #sec-news .tb-vi { color: var(--news-ink-muted); font-size: 13px; margin-top: 2px; }
+    #sec-news .tb-desc { color: var(--news-ink-subtle); font-size: 12.5px; margin-top: 4px; line-height: 1.5; }
+    #sec-news .tb-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+    #sec-news .tb-stats { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    #sec-news .tb-gain { color: var(--news-ink); font-weight: 600; font-size: 14px; }
+    #sec-news .tb-pct { font-size: 12px; color: var(--news-accent); }
+    #sec-news .tb-total { font-size: 11px; color: var(--news-ink-tertiary); }
+    #sec-news .tb-row details { margin-top: 6px; font-size: 12.5px; color: var(--news-ink-muted); }
+    #sec-news .tb-row details summary { cursor: pointer; color: var(--news-ink-subtle); }
+    #sec-news .tb-row details p { margin: 6px 0 0; line-height: 1.5; }
+    #sec-news .tb-note { font-size: 11px; color: var(--news-ink-tertiary); margin-top: 10px; }
+    #sec-news .tb-empty { padding: 16px 2px; color: var(--news-ink-subtle); font-size: 13px; }
+    @media (max-width: 560px) {
+        #sec-news .tb-row { grid-template-columns: 1.8em minmax(0, 1fr); }
+        #sec-news .tb-stats { grid-column: 2; text-align: left; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+    }
     #sec-news .repo-card .tags { margin: 6px 0 2px; }
     #sec-news .repo-more { margin-top: 8px; font-size: 13px; }
     #sec-news .repo-more summary { cursor: pointer; opacity: .75; }
@@ -3952,6 +3983,78 @@
         return `${d}/${m}/${y}`;
     }
 
+    // ===== Bảng xếp hạng Open Source Trending (29/11/2026) =====
+    const TB_KEY = 'ai-literacy-trendboard';
+    const TB_PERIODS = [['day', 'Hôm nay'], ['week', 'Tuần này'], ['month', 'Tháng này']];
+    let tbData = null;
+    let tbState = Object.assign({ period: 'week', cat: 'agentic', sort: 'gain' }, (() => { try { return JSON.parse(localStorage.getItem(TB_KEY) || '{}'); } catch (e) { return {}; } })());
+    function tbMatch(r, cat) {
+        const cats = r.cats || [];
+        if (cat === 'all') return true;
+        if (cat === 'agentic') return cats.some(c => (tbData.agentic || ['agent', 'mcp', 'coding']).includes(c));
+        return cats.includes(cat);
+    }
+    function tbSet(k, v) { tbState[k] = v; try { localStorage.setItem(TB_KEY, JSON.stringify(tbState)); } catch (e) {} renderTrendBoard(); }
+    window.tbSet = tbSet; // nút trong bảng dùng onclick inline, loader nằm trong IIFE
+    function renderTrendBoard(board) {
+        if (board) tbData = board;
+        const el = document.getElementById('trendBoard');
+        if (!el || !tbData) return;
+        const fmt = n => Number(n || 0).toLocaleString('vi-VN');
+        const all = (tbData.repos || []);
+        if (!TB_PERIODS.some(p => p[0] === tbState.period && all.some(r => r.gained && r.gained[p[0]]))) {
+            const p = TB_PERIODS.find(p => all.some(r => r.gained && r.gained[p[0]]));
+            if (p) tbState.period = p[0];
+        }
+        const P = tbState.period;
+        const inPeriod = all.filter(r => r.gained && r.gained[P]);
+        const labels = Object.fromEntries((tbData.cats || []).map(c => [c.key, c.label]));
+        const chips = [['agentic', '🤖 Agentic'], ['all', 'Tất cả AI'], ...(tbData.cats || []).map(c => [c.key, c.label])]
+            .map(([k, lbl]) => [k, lbl, inPeriod.filter(r => tbMatch(r, k)).length])
+            .filter(([k, , n]) => n > 0 || k === tbState.cat || k === 'agentic' || k === 'all');
+        const pctOf = r => (r.pct && r.pct[P] != null) ? r.pct[P] : Infinity; // repo mới tinh = tăng mạnh nhất về %
+        const rows = inPeriod.filter(r => tbMatch(r, tbState.cat))
+            .sort((a, b) => tbState.sort === 'pct' ? (pctOf(b) - pctOf(a)) || (b.gained[P] - a.gained[P]) : (b.gained[P] - a.gained[P]));
+        const pLabel = (TB_PERIODS.find(p => p[0] === P) || [, ''])[1].toLowerCase();
+        el.innerHTML = `
+            <div class="news-section-label">⭐ Open Source Trending — repo AI tăng sao đột biến</div>
+            <div class="tb-controls">
+                <div class="tb-seg">${TB_PERIODS.map(([k, lbl]) => `<button class="${k === P ? 'on' : ''}" onclick="tbSet('period','${k}')">${lbl}</button>`).join('')}</div>
+                <div class="tb-seg">
+                    <button class="${tbState.sort === 'gain' ? 'on' : ''}" onclick="tbSet('sort','gain')">Theo sao tăng</button>
+                    <button class="${tbState.sort === 'pct' ? 'on' : ''}" onclick="tbSet('sort','pct')">Theo % tăng</button>
+                </div>
+            </div>
+            <div class="tb-chips">${chips.map(([k, lbl, n]) => `<button class="tb-chip ${k === tbState.cat ? 'on' : ''}" onclick="tbSet('cat','${String(k).replace(/[^a-z]/g, '')}')">${escapeHtml(lbl)}<span class="n">${n}</span></button>`).join('')}</div>
+            <div class="tb-list">
+                ${rows.length ? rows.map((r, i) => `
+                    <div class="tb-row">
+                        <div class="tb-rank">${i + 1}</div>
+                        <div>
+                            <a class="tb-name" href="${escapeHtml(r.url || '#')}" target="_blank" rel="noopener">${escapeHtml(r.repo || '')}</a>
+                            ${r.headline ? `<div class="tb-vi">${escapeHtml(r.headline)}</div>` : ''}
+                            <div class="tb-desc">${escapeHtml(r.intro || r.description || '')}</div>
+                            <div class="tb-tags">
+                                ${(r.cats || []).map(c => `<span class="tag-chip">${escapeHtml(labels[c] || c)}</span>`).join('')}
+                                ${r.language ? `<span class="tag-chip">${escapeHtml(r.language)}</span>` : ''}
+                                ${r.created_at ? `<span class="tag-chip">tạo ${escapeHtml(r.created_at)}</span>` : ''}
+                            </div>
+                            ${(r.for_who || r.try_it || r.caveat) ? `<details><summary>Ai nên xem · cách thử · lưu ý</summary>
+                                ${r.for_who ? `<p><strong>Ai nên xem:</strong> ${escapeHtml(r.for_who)}</p>` : ''}
+                                ${r.try_it ? `<p><strong>Thử nhanh:</strong> ${escapeHtml(r.try_it)}</p>` : ''}
+                                ${r.caveat ? `<p><strong>Lưu ý:</strong> ${escapeHtml(r.caveat)}</p>` : ''}
+                            </details>` : ''}
+                        </div>
+                        <div class="tb-stats">
+                            <div class="tb-gain">+${escapeHtml(fmt(r.gained[P]))} ⭐</div>
+                            <div class="tb-pct">${r.pct && r.pct[P] != null ? '+' + escapeHtml(String(r.pct[P]).replace('.', ',')) + '%' : 'repo mới'}</div>
+                            <div class="tb-total">tổng ${escapeHtml(fmt(r.stars_total))}</div>
+                        </div>
+                    </div>`).join('') : `<div class="tb-empty">${pLabel ? 'Trong ' + escapeHtml(pLabel) : 'Kỳ này'} chưa có repo thuộc nhóm này trên GitHub Trending.</div>`}
+            </div>
+            <div class="tb-note">Nguồn: GitHub Trending (GitHub tự đếm sao tăng trong ngày/tuần/tháng), chỉ giữ repo liên quan AI. % tăng = so với số sao trước kỳ; "repo mới" = trước kỳ gần như chưa có sao. Nhãn nhóm tự gắn theo mô tả/topics, có thể sót.</div>`;
+    }
+
     function escapeHtml(s) {
         return (s || '').replace(/[&<>"']/g, c => ({
             '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
@@ -4118,40 +4221,15 @@
             </div>`);
         }
 
-        // Repo đang lên — GitHub Trending thật (sao tăng trong ngày/tuần) + giới thiệu
-        if (data.trending_repos && data.trending_repos.length) {
-            const fmt = n => Number(n || 0).toLocaleString('vi-VN');
-            html.push(`<div class="news-section">
-                <div class="news-section-label">🔥 Repo AI đang lên (GitHub Trending)</div>
-                <div class="quick-hits-grid">
-                    ${data.trending_repos.map(r => `
-                        <div class="news-card repo-card">
-                            <a class="headline" href="${escapeHtml(r.url || '#')}" target="_blank" rel="noopener">${escapeHtml(r.headline || r.repo || '')}</a>
-                            <div class="tags">
-                                ${r.stars_gained ? `<span class="tag-chip">+${escapeHtml(fmt(r.stars_gained))} ⭐ ${r.period === 'weekly' ? 'tuần này' : 'hôm nay'}</span>` : ''}
-                                ${r.language ? `<span class="tag-chip">${escapeHtml(r.language)}</span>` : ''}
-                                ${r.license && r.license !== 'NOASSERTION' ? `<span class="tag-chip">${escapeHtml(r.license)}</span>` : ''}
-                            </div>
-                            ${r.intro ? `<div class="why">${escapeHtml(r.intro)}</div>` : ''}
-                            ${(r.for_who || r.try_it || r.caveat) ? `<details class="repo-more"><summary>Ai nên xem · cách thử · lưu ý</summary>
-                                ${r.for_who ? `<p><strong>Ai nên xem:</strong> ${escapeHtml(r.for_who)}</p>` : ''}
-                                ${r.try_it ? `<p><strong>Thử nhanh:</strong> ${escapeHtml(r.try_it)}</p>` : ''}
-                                ${r.caveat ? `<p><strong>Lưu ý:</strong> ${escapeHtml(r.caveat)}</p>` : ''}
-                            </details>` : ''}
-                            <div class="meta-row">
-                                <span class="source">${escapeHtml(r.repo || '')} · ⭐ ${escapeHtml(fmt(r.stars_total))}${r.created_at ? ' · tạo ' + escapeHtml(r.created_at) : ''}</span>
-                                ${r.url ? `<a class="read-arrow" href="${escapeHtml(r.url)}" target="_blank" rel="noopener">↗</a>` : ''}
-                            </div>
-                        </div>
-                    `).join('')}
-                </div>
-            </div>`);
+        // Open Source Trending = BẢNG XẾP HẠNG repo AI tăng sao đột biến (GitHub Trending ngày/tuần/tháng) — Nam 29/11/2026
+        if (data.trending_board && data.trending_board.repos && data.trending_board.repos.length) {
+            html.push(`<div class="news-section" id="trendBoard"></div>`);
         }
 
         // Repo AI lớn đáng chú ý (sắp theo TỔNG sao — không phải trending)
         if (data.opensource && data.opensource.length) {
             html.push(`<div class="news-section">
-                <div class="news-section-label">⭐ Repo AI đáng chú ý</div>
+                <div class="news-section-label">📦 Repo AI lớn (xếp theo tổng sao)</div>
                 <div class="quick-hits-grid">
                     ${data.opensource.map(o => `
                         <div class="news-card">
@@ -4196,6 +4274,7 @@
         }
 
         document.getElementById('newsContent').innerHTML = html.join('');
+        if (data.trending_board && document.getElementById('trendBoard')) renderTrendBoard(data.trending_board);
     }
 
     async function loadArchive() {
