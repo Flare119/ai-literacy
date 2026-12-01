@@ -1,0 +1,1442 @@
+{
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T18:20:55.800851+07:00",
+  "weekday": "Tuesday",
+  "top_story": {
+    "headline": "DoorDash Giảm 98% Chi Phí Tìm Kiếm LLM Mà Không Ảnh Hưởng Độ Chính Xác",
+    "summary": "DoorDash đã công bố thành công việc cắt giảm đáng kể chi phí vận hành các mô hình ngôn ngữ lớn (LLM) cho chức năng tìm kiếm của mình, chỉ còn 2% so với ban đầu, đồng thời duy trì hiệu suất và độ chính xác.",
+    "why": "Điều này cực kỳ quan trọng cho các nhà quản lý và đội ngũ sản xuất AI, chứng minh rằng việc tối ưu hóa chi phí LLM là hoàn toàn khả thi mà không hy sinh chất lượng, mở ra cơ hội triển khai AI hiệu quả hơn về mặt kinh tế.",
+    "source": "Hacker News",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "tags": [
+      "tối ưu chi phí",
+      "LLM",
+      "hiệu quả vận hành",
+      "case study"
+    ]
+  },
+  "quick_hits": [
+    {
+      "headline": "OpenAI Nhấn Mạnh Tầm Quan Trọng Của Con Người Trong Kiểm Soát Tương Lai AI",
+      "why": "Nhắc nhở các nhà quản lý và phát triển về trách nhiệm đạo đức và sự cần thiết phải thiết kế AI với cơ chế kiểm soát rõ ràng, tránh rủi ro xã hội.",
+      "source": "Hacker News",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "tags": [
+        "đạo đức AI",
+        "quản trị AI"
+      ]
+    },
+    {
+      "headline": "Llama 3.1 8B Mã Hóa Đồng Cấu (Homomorphic Encrypted) Đạt 1.7 Tokens/Giây",
+      "why": "Mở ra khả năng xử lý dữ liệu nhạy cảm bằng LLM mà vẫn đảm bảo quyền riêng tư tuyệt đối, rất quan trọng cho các ứng dụng AI trong tài chính, y tế.",
+      "source": "Hacker News",
+      "url": "https://bel.belfortlabs.com/",
+      "tags": [
+        "bảo mật AI",
+        "quyền riêng tư",
+        "LLM"
+      ]
+    },
+    {
+      "headline": "Cloudflare Mở Mã Nguồn Các Mô Hình Trích Xuất Clairic System One",
+      "why": "Cung cấp các công cụ mạnh mẽ cho các nhà phát triển để xây dựng ứng dụng trích xuất thông tin từ tài liệu, giảm chi phí và tăng tốc độ phát triển.",
+      "source": "Hacker News",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "tags": [
+        "mã nguồn mở",
+        "trích xuất dữ liệu",
+        "phát triển AI"
+      ]
+    },
+    {
+      "headline": "LLM Được Khởi Tạo Trọng Số Ban Đầu Bằng Gemini 4",
+      "why": "Cho thấy tiềm năng của AI tự động hóa một phần quá trình phát triển mô hình, có thể đẩy nhanh chu kỳ R&D và khám phá kiến trúc mới.",
+      "source": "Hacker News",
+      "url": "https://weights-as-code.pages.dev/",
+      "tags": [
+        "nghiên cứu AI",
+        "phát triển mô hình"
+      ]
+    },
+    {
+      "headline": "Thảo Luận Về An Toàn Khi AI Coding Agent Chạy Lệnh Trên Máy Tính Cá Nhân",
+      "why": "Cảnh báo quan trọng cho các nhà phát triển và quản lý về rủi ro bảo mật khi sử dụng AI agent có quyền truy cập hệ thống, cần cân nhắc kỹ lưỡng cơ chế kiểm soát.",
+      "source": "AI Use Cases",
+      "url": "https://aiusecases.dev/guides/is-it-safe-to-let-a-coding-agent-run-commands/",
+      "tags": [
+        "bảo mật",
+        "AI agent",
+        "phát triển phần mềm"
+      ]
+    }
+  ],
+  "production": [
+    {
+      "headline": "Adobe Photoshop và Premiere Pro Tích Hợp Công Cụ AI Sáng Tạo Mới",
+      "summary": "Photoshop nhận tính năng Relight và Generative Restyle, trong khi Premiere Pro có Color Mode và Generative Media Tool, cùng với tích hợp MCP cho agent bên thứ ba vào đầu năm 2027.",
+      "why": "Trực tiếp nâng cao hiệu suất và khả năng sáng tạo cho đội ngũ sản xuất hình ảnh/video, giúp tự động hóa các tác vụ phức tạp và tạo nội dung nhanh hơn.",
+      "source": "SIloadout",
+      "url": "https://siloadout.com/releases/",
+      "tags": [
+        "chỉnh sửa ảnh",
+        "sản xuất video",
+        "công cụ AI"
+      ]
+    },
+    {
+      "headline": "Claude Sonnet 5.5 Ra Mắt: Nhanh Hơn, Chi Phí Thấp Hơn",
+      "summary": "Anthropic giới thiệu Claude Sonnet 5.5, phiên bản thứ hai trong dòng Claude 5.5, được tối ưu hóa để hoạt động nhanh hơn và tiết kiệm chi phí hơn so với Opus 5.5.",
+      "why": "Các đội ngũ phát triển và quản lý sản phẩm có thể tận dụng Sonnet 5.5 để triển khai các ứng dụng AI hiệu quả hơn về chi phí, đặc biệt cho các tác vụ cần tốc độ cao.",
+      "source": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "tags": [
+        "LLM",
+        "Anthropic",
+        "chi phí",
+        "hiệu suất"
+      ]
+    },
+    {
+      "headline": "Google Ra Mắt Gemini 4 Neon Tập Trung Vào Kỹ Thuật Phần Mềm & Nghiên Cứu",
+      "summary": "Gemini 4 Neon được Google chính thức ra mắt, thiết kế đặc biệt cho các kịch bản phức tạp như kỹ thuật phần mềm, công việc tri thức doanh nghiệp và nghiên cứu khoa học.",
+      "why": "Hỗ trợ đắc lực cho các đội ngũ R&D và kỹ sư phần mềm trong việc giải quyết các bài toán phức tạp, tăng tốc độ đổi mới và phát triển sản phẩm.",
+      "source": "Longbridge",
+      "url": "https://longbridge.com/en/news/307270286",
+      "tags": [
+        "LLM",
+        "Google",
+        "phát triển phần mềm",
+        "nghiên cứu"
+      ]
+    },
+    {
+      "headline": "Gemini Omni Thay Thế Veo, Mang Đến Khả Năng Tạo & Chỉnh Sửa Video Dễ Dàng",
+      "summary": "Gemini Omni là mô hình tạo và chỉnh sửa video mới nhất của Google, sẽ thay thế Veo trong ứng dụng Gemini, hứa hẹn trải nghiệm sáng tạo video dễ dàng như trò chuyện.",
+      "why": "Mở rộng khả năng tạo nội dung video cho các nhà sáng tạo và đội ngũ marketing, giúp sản xuất video chất lượng cao nhanh chóng mà không cần kỹ năng chuyên sâu.",
+      "source": "Gemini",
+      "url": "https://gemini.google/overview/video-generation/",
+      "tags": [
+        "tạo video",
+        "chỉnh sửa video",
+        "Google AI"
+      ]
+    },
+    {
+      "headline": "Mistral Multimodal Embed (Clipstral) – Mô Hình Đa Phương Thức Mã Nguồn Mở Mạnh Mẽ",
+      "summary": "Mistral AI phát hành Clipstral, mô hình 1.2B tham số kết hợp hình ảnh, video và văn bản đa ngôn ngữ vào một không gian nhúng chung, vượt trội hơn các mô hình lớn hơn trong truy xuất zero-shot.",
+      "why": "Cung cấp công cụ mạnh mẽ cho các nhà phát triển xây dựng ứng dụng tìm kiếm và phân tích đa phương tiện, đặc biệt hữu ích cho các dự án cần hiểu và kết nối nhiều loại dữ liệu.",
+      "source": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "tags": [
+        "mô hình đa phương thức",
+        "mã nguồn mở",
+        "tìm kiếm AI"
+      ]
+    },
+    {
+      "headline": "Kandinsky Lab Ra Mắt Super-Resolution 2.0: Nâng Cấp Ảnh/Video Lên Đến 4K",
+      "summary": "Kandinsky Lab phát hành ImageSR 2.0 (nâng cấp ảnh x2/x4) và Video SR 2.0 (nâng cấp video x2/x2.25/x4) với giấy phép MIT, có thể cài đặt qua ComfyUI Manager.",
+      "why": "Có nghĩa team production có thể gen 4K trực tiếp, không cần upscale post — tiết kiệm 30% post time và nâng cao chất lượng hình ảnh/video đầu ra.",
+      "source": "Kombitz",
+      "url": "https://www.kombitz.com/2026/11/28/ai-image-video-model-news-roundup-november-28-2026/",
+      "tags": [
+        "nâng cấp hình ảnh",
+        "nâng cấp video",
+        "sản xuất video",
+        "mã nguồn mở"
+      ]
+    },
+    {
+      "headline": "Higgsfield Tích Hợp Mô Hình Video Mới Của Sand.ai Với Âm Thanh",
+      "summary": "Higgsfield cung cấp quyền truy cập độc quyền vào mô hình video mới của Sand.ai, cho phép tạo video và âm thanh cùng lúc từ prompt và reference, với khả năng điều khiển khung hình, chuyển động camera, thời gian và cắt cảnh.",
+      "why": "Mở rộng đáng kể khả năng sáng tạo video cho các nhà làm phim và nhà quảng cáo, cho phép kiểm soát chi tiết hơn quá trình sản xuất từ một công cụ duy nhất.",
+      "source": "Higgsfield",
+      "url": "https://higgsfield.ai/creator-hub/changelog",
+      "tags": [
+        "tạo video",
+        "sản xuất video",
+        "AI audio"
+      ]
+    }
+  ],
+  "vietnam": [],
+  "research": [
+    {
+      "headline": "Llama 3.1 8B Mã Hóa Đồng Cấu (Homomorphic Encrypted) Đạt 1.7 Tokens/Giây",
+      "summary": "Một nghiên cứu mới cho thấy khả năng chạy mô hình Llama 3.1 8B trên dữ liệu đã được mã hóa đồng cấu, đạt tốc độ xử lý 1.7 tokens mỗi giây, mở ra hướng đi mới cho AI bảo mật.",
+      "why": "Đây là bước tiến lớn trong việc đảm bảo quyền riêng tư cho các ứng dụng AI, cho phép xử lý dữ liệu nhạy cảm mà không cần giải mã, giảm thiểu rủi ro lộ thông tin.",
+      "source": "Hacker News",
+      "url": "https://bel.belfortlabs.com/",
+      "tags": [
+        "bảo mật AI",
+        "mã hóa đồng cấu",
+        "LLM"
+      ]
+    },
+    {
+      "headline": "LLM Được Khởi Tạo Trọng Số Ban Đầu Bằng Gemini 4",
+      "summary": "Một nhà phát triển đã xây dựng một mô hình ngôn ngữ lớn (LLM) mà trong đó, Gemini 4 tự viết các trọng số khởi tạo ban đầu dưới dạng mã.",
+      "why": "Cho thấy tiềm năng của AI trong việc tự động hóa và tối ưu hóa quá trình thiết kế và huấn luyện mô hình, có thể dẫn đến các kiến trúc AI mới lạ và hiệu quả hơn.",
+      "source": "Hacker News",
+      "url": "https://weights-as-code.pages.dev/",
+      "tags": [
+        "meta-learning",
+        "kiến trúc AI",
+        "phát triển mô hình"
+      ]
+    },
+    {
+      "headline": "Cloudflare Mở Mã Nguồn Các Mô Hình Trích Xuất Clairic System One",
+      "summary": "Cloudflare đã công bố mở mã nguồn các mô hình trích xuất từ hệ thống Clairic System One của họ, cung cấp khả năng phân tích và trích xuất thông tin từ nhiều loại dữ liệu.",
+      "why": "Cung cấp các công cụ mạnh mẽ, miễn phí cho các nhà nghiên cứu và đội ngũ phát triển để xây dựng các giải pháp xử lý tài liệu thông minh, thúc đẩy đổi mới trong lĩnh vực RAG và phân tích dữ liệu.",
+      "source": "Hacker News",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "tags": [
+        "mã nguồn mở",
+        "trích xuất thông tin",
+        "RAG"
+      ]
+    }
+  ],
+  "business": [
+    {
+      "headline": "Aries Global Huy Động 500 Triệu USD Để Thúc Đẩy Chuyển Đổi AI Trong Doanh Nghiệp B2B",
+      "summary": "Aries Global, một startup AI rollup, đã nhận được khoản tài trợ phi pha loãng 500 triệu USD từ General Catalyst, nhằm mục tiêu mua lại và triển khai AI cho các doanh nghiệp công nghệ B2B.",
+      "why": "Cho thấy xu hướng mạnh mẽ của việc hợp nhất và ứng dụng AI chiến lược trong các doanh nghiệp B2B, là tín hiệu cho các nhà sáng lập và quản lý về tiềm năng tăng trưởng và cơ hội M&A trong ngành.",
+      "source": "Tech.eu",
+      "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/",
+      "tags": [
+        "gọi vốn",
+        "M&A",
+        "AI doanh nghiệp",
+        "đầu tư"
+      ]
+    },
+    {
+      "headline": "Navitas Sẽ Mua Lại Startup Điện Trung Tâm Dữ Liệu AI Claros Với 232.8 Triệu USD",
+      "summary": "Navitas đã đồng ý mua lại Claros, một startup chuyên về điện cho trung tâm dữ liệu AI, với giá khoảng 232.8 triệu USD bằng tiền mặt và cổ phiếu.",
+      "why": "Phản ánh sự tăng trưởng và tầm quan trọng của cơ sở hạ tầng hỗ trợ AI, tạo ra cơ hội cho các startup trong lĩnh vực phần cứng và dịch vụ liên quan đến trung tâm dữ liệu.",
+      "source": "Trovereport",
+      "url": "https://www.trovereport.com/p/deals",
+      "tags": [
+        "M&A",
+        "cơ sở hạ tầng AI",
+        "trung tâm dữ liệu"
+      ]
+    },
+    {
+      "headline": "Qisuan Guangqi (Trung Quốc) Huy Động Hơn 500 Triệu RMB Cho Điện Toán Quang Học AI",
+      "summary": "Công ty Qisuan Guangqi của Trung Quốc đã huy động hơn 500 triệu RMB (khoảng 70 triệu USD) cho phương pháp điện toán quang học mới trong AI.",
+      "why": "Cho thấy sự quan tâm lớn vào các phương pháp điện toán AI thay thế, có thể mang lại hiệu suất cao hơn và tiết kiệm năng lượng, là lĩnh vực tiềm năng cho đầu tư và R&D.",
+      "source": "InforCapital",
+      "url": "https://inforcapital.com/news/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripikai-ziina-more/",
+      "tags": [
+        "gọi vốn",
+        "điện toán AI",
+        "phần cứng AI"
+      ]
+    },
+    {
+      "headline": "CommerzVentures Ra Mắt Quỹ 50 Triệu Euro Cho AI và Fintech Giai Đoạn Đầu",
+      "summary": "CommerzVentures đã thành lập một quỹ mới trị giá 50 triệu Euro để đầu tư vào các startup AI và fintech ở giai đoạn đầu.",
+      "why": "Tạo thêm cơ hội tài trợ cho các startup AI và fintech tại châu Âu, là thông tin quan trọng cho các nhà sáng lập đang tìm kiếm vốn đầu tư.",
+      "source": "AI Funding Tracker",
+      "url": "https://aifundingtracker.com/ai-funding-news-november-24-2026/",
+      "tags": [
+        "gọi vốn",
+        "đầu tư mạo hiểm",
+        "Fintech AI"
+      ]
+    }
+  ],
+  "society": [
+    {
+      "headline": "OpenAI Nhấn Mạnh Tầm Quan Trọng Của Con Người Trong Kiểm Soát Tương Lai AI",
+      "summary": "OpenAI đưa ra tuyên bố về sự cần thiết của việc con người phải duy trì quyền kiểm soát đối với sự phát triển và ứng dụng của trí tuệ nhân tạo.",
+      "why": "Đây là một lời nhắc nhở quan trọng về trách nhiệm đạo đức và xã hội khi phát triển AI, đặc biệt đối với các nhà quản lý và hoạch định chính sách cần xem xét các khung pháp lý và quy định.",
+      "source": "Hacker News",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "tags": [
+        "đạo đức AI",
+        "quản trị AI",
+        "chính sách"
+      ]
+    },
+    {
+      "headline": "Thảo Luận Về An Toàn Khi AI Coding Agent Chạy Lệnh Trên Máy Tính Cá Nhân",
+      "summary": "Bài viết phân tích rủi ro bảo mật khi cho phép các AI coding agent chạy lệnh trên máy tính với quyền truy cập của người dùng, nhấn mạnh sự cần thiết của việc đọc kỹ từng lệnh.",
+      "why": "Đặt ra vấn đề an ninh mạng và quyền riêng tư nghiêm trọng cho các nhà phát triển và doanh nghiệp sử dụng AI agent, đòi hỏi các quy trình kiểm soát chặt chẽ và giải pháp bảo mật tiên tiến.",
+      "source": "AI Use Cases",
+      "url": "https://aiusecases.dev/guides/is-it-safe-to-let-a-coding-agent-run-commands/",
+      "tags": [
+        "an ninh mạng",
+        "bảo mật",
+        "AI agent",
+        "rủi ro"
+      ]
+    }
+  ],
+  "opensource": [
+    {
+      "headline": "Dify: Nền Tảng Cộng Tác Xây Dựng Workflow Agentic và RAG",
+      "why": "Cung cấp một giải pháp toàn diện, mã nguồn mở để các đội ngũ phát triển nhanh chóng xây dựng và triển khai các ứng dụng AI phức tạp từ prototype đến production.",
+      "source": "GitHub Trending",
+      "url": "https://github.com/langgenius/dify",
+      "stars": "162216"
+    },
+    {
+      "headline": "n8n: Nền Tảng Tự Động Hóa Workflow Với Khả Năng AI Tích Hợp",
+      "why": "Giúp các nhà quản lý và đội ngũ vận hành tự động hóa các quy trình kinh doanh phức tạp bằng cách kết hợp xây dựng trực quan với mã tùy chỉnh và AI, tiết kiệm thời gian và nguồn lực.",
+      "source": "GitHub Trending",
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": "212705"
+    },
+    {
+      "headline": "Superpowers: Framework Kỹ Năng Agentic Cho Phát Triển Phần Mềm",
+      "why": "Cung cấp một phương pháp luận và framework để xây dựng các AI agent có khả năng thực hiện nhiều tác vụ, giúp tăng tốc quá trình phát triển phần mềm và tự động hóa các công việc lặp lại.",
+      "source": "GitHub Trending",
+      "url": "https://github.com/obra/superpowers",
+      "stars": "331241"
+    },
+    {
+      "headline": "Firecrawl: Hạ Tầng Tri Thức Kết Nối AI Agent Với Web",
+      "why": "Giải quyết bài toán cung cấp dữ liệu chất lượng cao từ web cho các AI agent, giúp chúng 'thông minh' hơn và đưa ra quyết định chính xác hơn trong các ứng dụng RAG.",
+      "source": "GitHub Trending",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": "214101"
+    },
+    {
+      "headline": "Open-WebUI: Giao Diện AI Thân Thiện Với Người Dùng (Hỗ Trợ Ollama, OpenAI API)",
+      "why": "Cung cấp một giao diện dễ sử dụng để tương tác với nhiều mô hình AI khác nhau, giúp các đội ngũ dễ dàng thử nghiệm và triển khai các ứng dụng AI nội bộ.",
+      "source": "GitHub Trending",
+      "url": "https://github.com/open-webui/open-webui",
+      "stars": "159948"
+    }
+  ],
+  "model_updates": [],
+  "trending_board": {
+    "repos": [
+      {
+        "repo": "elementalsouls/Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-05-05",
+        "stars_total": 30867,
+        "gained": {
+          "day": 1590,
+          "month": 24242
+        },
+        "rank": {
+          "day": 1,
+          "month": 17
+        },
+        "pct": {
+          "day": 5.4,
+          "month": 365.9
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "pingdotgg/t3code",
+        "url": "https://github.com/pingdotgg/t3code",
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "language": "TypeScript",
+        "license": "MIT",
+        "created_at": "2026-02-08",
+        "stars_total": 85616,
+        "gained": {
+          "month": 51651
+        },
+        "rank": {
+          "month": 4
+        },
+        "pct": {
+          "month": 152.1
+        },
+        "cats": [
+          "agent",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-01-23",
+        "stars_total": 78581,
+        "gained": {
+          "day": 754,
+          "week": 4887
+        },
+        "rank": {
+          "day": 10,
+          "week": 6
+        },
+        "pct": {
+          "day": 1.0,
+          "week": 6.6
+        },
+        "cats": [
+          "agent",
+          "skills"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "Ebony-Vinyl/dsh-our-free-model",
+        "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+        "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+        "language": "JavaScript",
+        "license": "NOASSERTION",
+        "created_at": "2026-09-24",
+        "stars_total": 91883,
+        "gained": {
+          "month": 40507
+        },
+        "rank": {
+          "month": 9
+        },
+        "pct": {
+          "month": 78.8
+        },
+        "cats": [
+          "agent",
+          "skills"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "google-labs-code/stitch-skills",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "created_at": "2026-01-16",
+        "stars_total": 15062,
+        "gained": {
+          "day": 468,
+          "week": 2555,
+          "month": 6043
+        },
+        "rank": {
+          "day": 11,
+          "week": 2,
+          "month": 15
+        },
+        "pct": {
+          "day": 3.2,
+          "week": 20.4,
+          "month": 67.0
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "license": "MIT",
+        "created_at": "2025-10-09",
+        "stars_total": 331241,
+        "gained": {
+          "day": 1020
+        },
+        "rank": {
+          "day": 2
+        },
+        "pct": {
+          "day": 0.3
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "cloudflare/security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "license": "MIT",
+        "created_at": "2026-06-18",
+        "stars_total": 80884,
+        "gained": {
+          "month": 26065
+        },
+        "rank": {
+          "month": 2
+        },
+        "pct": {
+          "month": 47.5
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "cathrynlavery/diagram-design",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "language": "HTML",
+        "license": "MIT",
+        "created_at": "2026-04-16",
+        "stars_total": 76723,
+        "gained": {
+          "day": 893
+        },
+        "rank": {
+          "day": 9
+        },
+        "pct": {
+          "day": 1.2
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "created_at": "2024-04-15",
+        "stars_total": 214101,
+        "gained": {
+          "day": 814
+        },
+        "rank": {
+          "day": 6
+        },
+        "pct": {
+          "day": 0.4
+        },
+        "cats": [
+          "agent"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "zhouxiaoka/autoclip",
+        "url": "https://github.com/zhouxiaoka/autoclip",
+        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2025-07-08",
+        "stars_total": 19889,
+        "gained": {
+          "day": 796
+        },
+        "rank": {
+          "day": 16
+        },
+        "pct": {
+          "day": 4.2
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "coding",
+          "local",
+          "media",
+          "voice"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust",
+        "license": "Apache-2.0",
+        "created_at": "2025-11-16",
+        "stars_total": 119951,
+        "gained": {
+          "month": 22149
+        },
+        "rank": {
+          "month": 12
+        },
+        "pct": {
+          "month": 22.6
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "kajisho5/ffmpeg-skill",
+        "url": "https://github.com/kajisho5/ffmpeg-skill",
+        "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-09-03",
+        "stars_total": 13225,
+        "gained": {
+          "week": 2904,
+          "month": 8776
+        },
+        "rank": {
+          "week": 15,
+          "month": 18
+        },
+        "pct": {
+          "week": 28.1,
+          "month": 197.3
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "skills",
+          "coding",
+          "local",
+          "media",
+          "voice"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "Nutlope/hallmark",
+        "url": "https://github.com/Nutlope/hallmark",
+        "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+        "language": "CSS",
+        "license": "MIT",
+        "created_at": "2026-04-27",
+        "stars_total": 63967,
+        "gained": {
+          "month": 20258
+        },
+        "rank": {
+          "month": 1
+        },
+        "pct": {
+          "month": 46.3
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "jingyaogong/minimind",
+        "url": "https://github.com/jingyaogong/minimind",
+        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2024-07-27",
+        "stars_total": 74064,
+        "gained": {
+          "day": 696
+        },
+        "rank": {
+          "day": 4
+        },
+        "pct": {
+          "day": 0.9
+        },
+        "cats": [],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "description": "Public repository for Agent Skills",
+        "language": "Python",
+        "license": "",
+        "created_at": "2025-09-22",
+        "stars_total": 203014,
+        "gained": {
+          "month": 17538
+        },
+        "rank": {
+          "month": 5
+        },
+        "pct": {
+          "month": 9.5
+        },
+        "cats": [
+          "agent",
+          "skills"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "yetone/magpie",
+        "url": "https://github.com/yetone/magpie",
+        "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+        "language": "Go",
+        "license": "MIT",
+        "created_at": "2026-09-23",
+        "stars_total": 44091,
+        "gained": {
+          "month": 17361
+        },
+        "rank": {
+          "month": 11
+        },
+        "pct": {
+          "month": 64.9
+        },
+        "cats": [
+          "agent",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "HKUDS/CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2026-03-08",
+        "stars_total": 69126,
+        "gained": {
+          "day": 617
+        },
+        "rank": {
+          "day": 3
+        },
+        "pct": {
+          "day": 0.9
+        },
+        "cats": [
+          "agent"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "created_at": "2026-03-10",
+        "stars_total": 93718,
+        "gained": {
+          "month": 17156
+        },
+        "rank": {
+          "month": 16
+        },
+        "pct": {
+          "month": 22.4
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "skills",
+          "coding",
+          "media"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "mjmirza/app-store-compliance",
+        "url": "https://github.com/mjmirza/app-store-compliance",
+        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+        "language": "Shell",
+        "license": "NOASSERTION",
+        "created_at": "2026-06-06",
+        "stars_total": 9993,
+        "gained": {
+          "day": 569
+        },
+        "rank": {
+          "day": 12
+        },
+        "pct": {
+          "day": 6.0
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "thedotmack/claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "created_at": "2025-08-31",
+        "stars_total": 121036,
+        "gained": {
+          "month": 14470
+        },
+        "rank": {
+          "month": 6
+        },
+        "pct": {
+          "month": 13.6
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding",
+          "rag"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "backnotprop/plannotator",
+        "url": "https://github.com/backnotprop/plannotator",
+        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "created_at": "2025-12-28",
+        "stars_total": 15976,
+        "gained": {
+          "week": 1258,
+          "month": 6094
+        },
+        "rank": {
+          "week": 1,
+          "month": 8
+        },
+        "pct": {
+          "week": 8.5,
+          "month": 61.7
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "vercel-labs/agent-browser",
+        "url": "https://github.com/vercel-labs/agent-browser",
+        "description": "Browser automation CLI for AI agents",
+        "language": "Rust",
+        "license": "Apache-2.0",
+        "created_at": "2026-01-11",
+        "stars_total": 54889,
+        "gained": {
+          "month": 9950
+        },
+        "rank": {
+          "month": 19
+        },
+        "pct": {
+          "month": 22.1
+        },
+        "cats": [
+          "agent"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "n8n-io/nod",
+        "url": "https://github.com/n8n-io/nod",
+        "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "created_at": "2026-09-25",
+        "stars_total": 5806,
+        "gained": {
+          "week": 2264
+        },
+        "rank": {
+          "week": 4
+        },
+        "pct": {
+          "week": 63.9
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "local"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "AgriciDaniel/claude-seo",
+        "url": "https://github.com/AgriciDaniel/claude-seo",
+        "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-02-07",
+        "stars_total": 33767,
+        "gained": {
+          "month": 8860
+        },
+        "rank": {
+          "month": 14
+        },
+        "pct": {
+          "month": 35.6
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding",
+          "local"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "Tracer-Cloud/opensre",
+        "url": "https://github.com/Tracer-Cloud/opensre",
+        "description": "The open-source agent for CI/CD reliability.",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2026-01-13",
+        "stars_total": 17159,
+        "gained": {
+          "day": 316
+        },
+        "rank": {
+          "day": 13
+        },
+        "pct": {
+          "day": 1.9
+        },
+        "cats": [
+          "agent",
+          "local"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "license": "Apache-2.0",
+        "created_at": "2026-05-18",
+        "stars_total": 57615,
+        "gained": {
+          "week": 1889
+        },
+        "rank": {
+          "week": 5
+        },
+        "pct": {
+          "week": 3.4
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "obsidianmd/obsidian-skills",
+        "url": "https://github.com/obsidianmd/obsidian-skills",
+        "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+        "language": "Shell",
+        "license": "MIT",
+        "created_at": "2026-01-02",
+        "stars_total": 55480,
+        "gained": {
+          "week": 1722
+        },
+        "rank": {
+          "week": 13
+        },
+        "pct": {
+          "week": 3.2
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "meta/astryx",
+        "url": "https://github.com/meta/astryx",
+        "description": "An open source design system that's fully customizable and agent ready",
+        "language": "TypeScript",
+        "license": "MIT",
+        "created_at": "2026-01-09",
+        "stars_total": 34220,
+        "gained": {
+          "week": 1655
+        },
+        "rank": {
+          "week": 10
+        },
+        "pct": {
+          "week": 5.1
+        },
+        "cats": [
+          "agent"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-09-13",
+        "stars_total": 10837,
+        "gained": {
+          "month": 6570
+        },
+        "rank": {
+          "month": 7
+        },
+        "pct": {
+          "month": 154.0
+        },
+        "cats": [
+          "agent",
+          "skills"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "cursor/plugins",
+        "url": "https://github.com/cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "license": "",
+        "created_at": "2026-01-23",
+        "stars_total": 20733,
+        "gained": {
+          "day": 231
+        },
+        "rank": {
+          "day": 5
+        },
+        "pct": {
+          "day": 1.1
+        },
+        "cats": [
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "GoogleChrome/modern-web-guidance-src",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+        "description": "Keep your coding agent up to date with the latest web best practices",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "created_at": "2026-01-27",
+        "stars_total": 12145,
+        "gained": {
+          "week": 1547
+        },
+        "rank": {
+          "week": 3
+        },
+        "pct": {
+          "week": 14.6
+        },
+        "cats": [
+          "agent",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "tradermonty/claude-trading-skills",
+        "url": "https://github.com/tradermonty/claude-trading-skills",
+        "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2025-10-19",
+        "stars_total": 9296,
+        "gained": {
+          "week": 1300
+        },
+        "rank": {
+          "week": 8
+        },
+        "pct": {
+          "week": 16.3
+        },
+        "cats": [
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "openvinotoolkit/openvino",
+        "url": "https://github.com/openvinotoolkit/openvino",
+        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "language": "C++",
+        "license": "Apache-2.0",
+        "created_at": "2018-10-15",
+        "stars_total": 13390,
+        "gained": {
+          "day": 165
+        },
+        "rank": {
+          "day": 8
+        },
+        "pct": {
+          "day": 1.2
+        },
+        "cats": [
+          "local",
+          "media",
+          "voice"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "ChromeDevTools/chrome-devtools-mcp",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "created_at": "2025-09-11",
+        "stars_total": 60046,
+        "gained": {
+          "week": 1006
+        },
+        "rank": {
+          "week": 7
+        },
+        "pct": {
+          "week": 1.7
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "dream-num/univer",
+        "url": "https://github.com/dream-num/univer",
+        "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "created_at": "2022-09-29",
+        "stars_total": 32286,
+        "gained": {
+          "week": 975
+        },
+        "rank": {
+          "week": 14
+        },
+        "pct": {
+          "week": 3.1
+        },
+        "cats": [
+          "agent"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "ag-ui-protocol/ag-ui",
+        "url": "https://github.com/ag-ui-protocol/ag-ui",
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "language": "TypeScript",
+        "license": "MIT",
+        "created_at": "2025-05-07",
+        "stars_total": 22335,
+        "gained": {
+          "week": 947
+        },
+        "rank": {
+          "week": 9
+        },
+        "pct": {
+          "week": 4.4
+        },
+        "cats": [
+          "agent"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "milind-soni/OpenMausBot",
+        "url": "https://github.com/milind-soni/OpenMausBot",
+        "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "created_at": "2026-08-11",
+        "stars_total": 29589,
+        "gained": {
+          "month": 20304
+        },
+        "rank": {
+          "month": 3
+        },
+        "pct": {
+          "month": 218.7
+        },
+        "cats": [
+          "agent",
+          "coding",
+          "local"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "HKUDS/DeepTutor",
+        "url": "https://github.com/HKUDS/DeepTutor",
+        "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2025-12-28",
+        "stars_total": 64735,
+        "gained": {
+          "month": 12526
+        },
+        "rank": {
+          "month": 10
+        },
+        "pct": {
+          "month": 24.0
+        },
+        "cats": [
+          "agent",
+          "rag"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      }
+    ],
+    "cats": [
+      {
+        "key": "agent",
+        "label": "Agent"
+      },
+      {
+        "key": "mcp",
+        "label": "MCP"
+      },
+      {
+        "key": "skills",
+        "label": "Skills / Plugin"
+      },
+      {
+        "key": "coding",
+        "label": "Coding agent"
+      },
+      {
+        "key": "rag",
+        "label": "RAG / Memory"
+      },
+      {
+        "key": "local",
+        "label": "Chạy local"
+      },
+      {
+        "key": "media",
+        "label": "Ảnh / Video"
+      },
+      {
+        "key": "voice",
+        "label": "Giọng nói"
+      },
+      {
+        "key": "train",
+        "label": "Train / Fine-tune"
+      }
+    ],
+    "agentic": [
+      "agent",
+      "coding",
+      "mcp"
+    ]
+  },
+  "insight": null,
+  "sources_count": {
+    "raw": 172,
+    "brave": 51,
+    "reddit": 0,
+    "hackernews": 9,
+    "rss": 41,
+    "huggingface": 8,
+    "github": 10,
+    "openrouter": 28
+  }
+}
