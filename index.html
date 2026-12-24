@@ -3971,7 +3971,7 @@
             const data = await r.json();
             renderNews(data);
             currentNewsDate = data.date;
-            metaDiv.textContent = `Cập nhật ${formatDate(data.date)} · ${data.weekday || ''}`;
+            metaDiv.textContent = `Cập nhật ${formatDate(data.date)} · ${data.weekday || ''}` + (data.backfilled_at ? ` · Cập nhật lại ngày ${formatDate(data.backfilled_at.substring(0, 10))}` : '');
         } catch (e) {
             contentDiv.innerHTML = `<div class="news-error">⚠️ Không tải được tin tức: ${e.message}<br><span style="font-size:11px;color:#888;">Tin tức tự cập nhật 8:00 AM hàng ngày qua GitHub Actions.</span></div>`;
         }
