@@ -1,128 +1,407 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T10:58:30.355477+07:00",
+  "updated_at": "2026-12-05T08:00:00+07:00",
+  "backfilled_at": "2026-12-24T16:49:56+07:00",
   "weekday": "Saturday",
   "top_story": {
-    "headline": "Kling AI huy động 2.8 tỷ USD từ Alibaba và Tencent",
-    "summary": "Kuaishou vừa huy động thành công 2.8 tỷ USD cho Kling AI với sự hậu thuẫn từ hai ông lớn công nghệ Trung Quốc là Alibaba và Tencent, đánh dấu một trong những vòng gọi vốn lớn nhất trong mảng video generative.",
-    "why": "Cuộc đua video AI đang bước vào giai đoạn dồn vốn khốc liệt; nguồn lực tài chính khủng này đảm bảo Kling tiếp tục duy trì vị thế dẫn đầu về chất lượng mô hình, ảnh hưởng trực tiếp đến công cụ mà các production house đang sử dụng.",
-    "source": "Reuters",
-    "url": "https://www.reuters.com/technology/artificial-intelligence/",
+    "headline": "Phóng viên dựng bác sĩ ảo bán thực phẩm bổ sung trong 20 phút",
+    "summary": "Một cây bút của The Guardian tự tạo \"bác sĩ Emma\", một avatar AI mặc đồ y tế, nói giọng đáng tin và giới thiệu thực phẩm bổ sung cho cửa hàng online mà người viết mới dựng sáng hôm đó. Bài cũng cho biết từ tháng 8, Instagram bắt đầu tự gắn nhãn một số tài khoản sáng tạo dùng AI.",
+    "why": "Trước khi mua theo lời \"bác sĩ\" trên mạng, hãy kiểm tra người đó có tên thật và nơi hành nghề tra được không, và nhắc bố mẹ làm vậy. Nếu bạn làm quảng cáo, đừng dựng nhân vật y khoa giả: mất niềm tin khó gỡ hơn nhiều so với doanh số thu được.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
     "tags": [
-      "Kling AI",
-      "Funding",
-      "Video AI"
+      "deepfake",
+      "quảng cáo",
+      "sức khỏe"
     ]
   },
   "quick_hits": [
     {
-      "headline": "Startup AI lập trình Cognition gọi vốn thành công 3 tỷ USD, đạt định giá 78 tỷ USD",
-      "why": "Định giá kỷ lục cho thấy dòng tiền institutional vẫn đổ mạnh vào các công cụ AI agent tự động hóa dev workflow.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round",
-      "tags": [
-        "Cognition",
-        "Funding",
-        "Agent"
-      ]
-    },
-    {
-      "headline": "NVIDIA công bố loạt mô hình mở Nemotron 4 Super tại GTC Washington",
-      "why": "Cung cấp thêm lựa chọn open-weight mạnh mẽ cho doanh nghiệp tự host hạ tầng AI để bảo mật dữ liệu nội bộ.",
+      "headline": "Nvidia công bố Nemotron 4 Super và một model ra quyết định",
+      "why": "Nvidia nhấn thông điệp \"tự sở hữu trí tuệ của mình\" trong bối cảnh kiểm soát xuất khẩu siết hơn. Nếu doanh nghiệp bạn ngại phụ thuộc API nước ngoài, hãy đưa model mở vào danh sách thử và đọc kỹ giấy phép.",
       "source": "Tom's Hardware",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
       "tags": [
         "Nvidia",
-        "Open Weight",
-        "Nemotron"
+        "model mở"
       ]
     },
     {
-      "headline": "Baseten huy động 3 tỷ USD Series G định giá 30 tỷ USD cho hạ tầng AI",
-      "why": "Hạ tầng phục vụ inference và scale mô hình lớn tiếp tục nhận được định giá khủng, phản ánh nhu cầu triển khai thực tế của enterprise.",
-      "source": "Urgent",
-      "url": "https://urgent.news/2026/12/04/the-weeks-10-biggest-funding-rounds-pair-of-3b-ai-megadeals-lead-busy",
+      "headline": "Trợ lý Dot tự báo tìm được kết quả toán mới cho người dùng",
+      "why": "Người dùng kể Dot, được giao theo dõi vài bài toán, đã gửi một mã 633 từ cho A(32,12,15), hơn mức 630 trong bảng Brouwer. Đây là lời kể cá nhân; nếu bạn giao việc nền cho agent, hãy luôn có bước tự kiểm lại kết quả.",
+      "source": "echo.ls (blog cá nhân, qua Hacker News)",
+      "url": "https://echo.ls/dots-cwc/",
       "tags": [
-        "Baseten",
-        "Infrastructure",
-        "Funding"
+        "agent",
+        "toán học"
       ]
-    }
-  ],
-  "production": [
+    },
     {
-      "headline": "Kandinsky Lab ra mắt Super-Resolution 2.0 cho cả ảnh và video",
-      "summary": "Bộ công cụ bao gồm ImageSR 2.0 và Video SR 2.0 hỗ trợ nâng cấp độ phân giải khung hình lên x2, x2.25 hoặc x4.",
-      "why": "Giúp các editor và post-house tiết kiệm thời gian render và upscale source material chất lượng thấp trực tiếp trong pipeline.",
-      "source": "Kombitz",
-      "url": "https://www.kombitz.com/2026/11/28/ai-image-video-model-news-roundup-november-28-2026/",
+      "headline": "Nhà nghiên cứu nói Claude vẫn dính các kiểu jailbreak cũ",
+      "why": "Tác giả bài viết trên IEEE Spectrum cho rằng Anthropic chưa phản hồi thỏa đáng các báo cáo lỗ hổng. Nếu bạn đưa chatbot ra cho khách dùng, đừng coi bộ lọc của hãng là đủ: tự thử các kiểu tấn công đã biết và giới hạn quyền của bot.",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "tags": [
-        "Super Resolution",
-        "Post Production",
-        "Video AI"
+        "bảo mật",
+        "Claude"
       ]
     }
   ],
-  "vietnam": [],
+  "production": [],
+  "vietnam": [
+    {
+      "headline": "Hơn 200 cán bộ, giáo viên Nghệ An tập làm học liệu bằng AI agent",
+      "why": "Chương trình của FPT School Vinh cho giáo viên thực hành vibe coding để làm học liệu và trò chơi tương tác, kèm nội dung kiểm thử và an toàn thông tin. Nếu bạn đi dạy hoặc đào tạo nội bộ, hãy thử làm một bài tập tương tác nhỏ và đừng đưa dữ liệu học sinh vào công cụ chưa được duyệt.",
+      "source": "Vietnam.vn",
+      "url": "https://www.vietnam.vn/fpt-school-vinh-tap-huan-ung-dung-ai-agent-va-vibe-coding-thiet-ke-hoc-lieu-so"
+    }
+  ],
   "research": [
     {
-      "headline": "Nghiên cứu MIT về hệ thống đánh giá thời điểm AI hỗ trợ hiệu quả cho con người",
-      "summary": "Hệ thống mới của MIT giúp xác định chính xác khi nào sự trợ giúp từ AI thực sự cải thiện hiệu suất công việc và khi nào nó làm giảm năng lực con người.",
-      "why": "Giúp các manager thiết kế quy trình phối hợp người-AI hợp lý, tránh tình trạng phụ thuộc mù quáng vào công cụ.",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/topic/artificial-intelligence2",
+      "headline": "OpenAI và Anthropic chỉ góp mặt trong 0,3% bài NeurIPS",
+      "summary": "Theo Nature, hội nghị AI lớn NeurIPS sắp trình bày gần 8.000 bài, gấp hơn 13 lần mười năm trước, nhưng người của hai hãng dẫn đầu chỉ đứng tên trong 0,3%.",
+      "why": "Nếu chỉ đọc bài công bố để đoán công nghệ mạnh nhất đang đi đâu, bạn có thể đang thiếu một mảng lớn. Hãy tự thử sản phẩm song song với việc theo dõi nghiên cứu.",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-02726-8",
       "tags": [
-        "MIT Research",
-        "Human-AI Interaction",
-        "Productivity"
+        "NeurIPS",
+        "nghiên cứu mở"
+      ]
+    },
+    {
+      "headline": "Anthropic công bố đường cong huấn luyện nền của Claude",
+      "summary": "Đường cong đi từ Claude 1 đến ba model nội bộ chưa phát hành. Ba bản Sonnet 3.5, 3.6, 3.7 có sai số huấn luyện nền gần như nhau, nhưng điểm năng lực (theo phiên bản Epoch Capabilities Index của Anthropic) đi từ 130 lên 133 rồi 140 nhờ khâu tinh chỉnh sau đó được cải thiện.",
+      "why": "Khi chọn model, đừng suy từ quy mô hay một chỉ số huấn luyện. Hãy đo trên đúng việc của bạn.",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "tags": [
+        "Anthropic",
+        "huấn luyện"
+      ]
+    },
+    {
+      "headline": "Mô phỏng cả thành phố Seoul từ một câu hỏi bằng lời",
+      "summary": "Seoul World Model 2 nhận câu hỏi tự nhiên, dựa vào dữ liệu địa hình và công trình để suy ra kịch bản, rồi tự chọn góc quay từ mặt đất lên trên không.",
+      "why": "Nếu bạn làm phim, game hay quy hoạch, đây là hướng đáng theo dõi để dựng thử cảnh ngập lụt hay cây đổ trên địa điểm có thật.",
+      "source": "HuggingFace Papers",
+      "url": "https://huggingface.co/papers/2612.05086",
+      "tags": [
+        "world model",
+        "video"
+      ]
+    },
+    {
+      "headline": "Bài đo mới: agent nhìn màn hình có nhanh bằng người không",
+      "summary": "ScreenSpot-Efficiency gồm 9.160 tác vụ lấy từ bản ghi màn hình thật, đo cả việc tìm đúng nút bấm lẫn thời gian, có đối chiếu với con người.",
+      "why": "Trước khi giao thao tác máy tính cho agent, hãy đo cả thời gian hoàn thành, không chỉ tỷ lệ làm đúng.",
+      "source": "HuggingFace Papers",
+      "url": "https://huggingface.co/papers/2611.41659",
+      "tags": [
+        "agent",
+        "benchmark"
+      ]
+    },
+    {
+      "headline": "Agent lập trình giữ lại mỗi lần sửa lỗi để làm tốt hơn",
+      "summary": "USDCraft v2 tạo đồ vật 3D cho mô phỏng robot. Mỗi cách sửa lỗi mô phỏng được lưu vào khung vận hành để áp dụng cho các đồ vật làm sau.",
+      "why": "Ý này dùng được ngay trong công việc: mỗi lỗi AI mắc, hãy ghi thành quy tắc hoặc bước kiểm tra trong quy trình, đừng chỉ sửa một lần rồi quên.",
+      "source": "HuggingFace Papers",
+      "url": "https://huggingface.co/papers/2612.03411",
+      "tags": [
+        "3D",
+        "robot",
+        "agent"
       ]
     }
   ],
   "business": [
     {
-      "headline": "Làn sóng M&A và gọi vốn AI tiếp tục bùng nổ cuối năm 2026",
-      "summary": "Thị trường chứng kiến hàng loạt thương vụ megadeal hàng tỷ USD tập trung vào các công cụ coding agent và hạ tầng.",
-      "why": "Định hướng rõ ràng cho các founder và nhà đầu tư về những ngóc ngách công nghệ đang được thị trường rót vốn mạnh nhất.",
-      "source": "AI Funding Tracker",
-      "url": "https://aifundingtracker.com/ai-mergers-and-acquisition-statistics/",
+      "headline": "Doanh thu quy năm của OpenAI đi ngang ở mức 50 tỷ USD",
+      "summary": "Theo Wall Street Journal được The Guardian dẫn lại, doanh thu quy năm của OpenAI cuối tháng 11 là 50 tỷ USD, gần như đi ngang so với hai tháng trước và thấp hơn gần một phần năm so với dự báo nội bộ cho quý 4. Nguyên nhân chính được nêu là GPT-6.2 ra mắt kém hấp dẫn.",
+      "why": "Nếu sản phẩm của bạn sống nhờ một nhà cung cấp AI, hãy chuẩn bị phương án đổi model và tính trước trường hợp giá hoặc điều khoản thay đổi.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
       "tags": [
-        "Business",
-        "M&A",
-        "Venture Capital"
+        "OpenAI",
+        "thị trường"
+      ]
+    },
+    {
+      "headline": "Cognition gọi hơn 3 tỷ USD, định giá 78 tỷ USD",
+      "summary": "Hãng làm agent lập trình cho doanh nghiệp là một trong hai thương vụ 3 tỷ USD dẫn đầu tuần. Cùng danh sách, Discovery Loop nhận 1,2 tỷ USD vốn hạt giống cho AI hỗ trợ nhà nghiên cứu và kỹ sư.",
+      "why": "Nếu bạn quản lý đội phần mềm, nên thử agent lập trình trên một dự án nhỏ có đo lường, rồi mới quyết định chuyện tuyển dụng.",
+      "source": "Crunchbase News (qua urgent.news)",
+      "url": "https://urgent.news/2026/12/04/the-weeks-10-biggest-funding-rounds-pair-of-3b-ai-megadeals-lead-busy",
+      "tags": [
+        "gọi vốn",
+        "agent lập trình"
+      ]
+    },
+    {
+      "headline": "Vốn biotech cao nhất bốn năm nhưng dồn vào ít thương vụ",
+      "summary": "Theo Crunchbase, startup biotech toàn cầu đã gọi hơn 45 tỷ USD từ đầu 2026, khoảng một phần ba vào các công ty giao giữa AI và sinh học. Số vòng gọi vốn lại đang hướng tới mức thấp nhiều năm.",
+      "why": "Tổng vốn lớn không có nghĩa là dễ gọi. Nếu bạn là startup nhỏ, hãy lập kế hoạch dòng tiền với giả định vòng tiếp theo đến chậm.",
+      "source": "Startupcorners",
+      "url": "https://startupcorners.com/digest/funding-digest-2026-12-05",
+      "tags": [
+        "biotech",
+        "gọi vốn"
+      ]
+    },
+    {
+      "headline": "Nhà sáng lập Unacademy làm lại với startup AI tiêu dùng",
+      "summary": "Theo nguồn tin của Inc42, Gaurav Munjal gọi được 11 triệu USD cho Magic Inc, định giá sau vốn 55 triệu USD, do Peak XV dẫn đầu. Vài tuần trước, Unacademy được upGrad mua với giá hơn 200 triệu USD, giảm hơn 90% so với đỉnh.",
+      "why": "Với founder: một lần định giá rơi sâu chưa chắc đóng cửa lần sau. Uy tín với nhà đầu tư và đồng sáng lập là tài sản cần giữ.",
+      "source": "Inc42",
+      "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+      "tags": [
+        "Ấn Độ",
+        "founder"
       ]
     }
   ],
   "society": [
     {
-      "headline": "Các tiểu bang Mỹ đẩy mạnh quy định an toàn AI khi chính phủ liên bang trì hoãn",
-      "summary": "Nhiều địa phương tại Mỹ tự xây dựng khung pháp lý bảo vệ người dùng trước rủi ro từ công nghệ tự động hóa khi thiếu vắng bộ luật chung.",
-      "why": "Tạo tiền lệ quan trọng cho cách các quốc gia và khu vực khác quản lý rủi ro pháp lý khi ứng dụng AI vào đời sống.",
+      "headline": "Giám đốc MI6 cảnh báo rủi ro AI có thể thành thảm họa",
+      "summary": "Phát biểu tại Doha, bà Blaise Metreweli nêu nguy cơ Nga tăng dùng chiến tranh nhận thức và kêu gọi các chính phủ phương Tây bắt tay với các hãng công nghệ Mỹ cùng Trung Quốc để kìm đà tăng theo cấp số nhân của AI. Đây sẽ là trọng tâm đề xuất Anh chuẩn bị cho nhiệm kỳ chủ tịch G20 năm tới.",
+      "why": "Chiến tranh nhận thức nhắm vào chính người đọc tin. Tập thói quen tìm nguồn gốc trước khi chia sẻ nội dung gây phẫn nộ.",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
       "tags": [
-        "Regulation",
-        "Policy",
-        "AI Safety"
+        "an ninh",
+        "chính sách"
+      ]
+    },
+    {
+      "headline": "Nhà đầu tư của Anthropic kêu gọi tạm dừng huấn luyện model",
+      "summary": "Jaan Tallinn, đồng sáng lập Skype, nói với BBC rằng nếu không ngăn AI vượt khỏi kiểm soát của con người, ông cho rằng nhân loại có thể tuyệt diệt trong vài năm tới. Ông cho rằng chưa chính phủ nào nhận ra điều sắp diễn ra.",
+      "why": "Đây là quan điểm của một người, không phải dự báo đã được chứng minh. Đáng theo dõi là các chính phủ có biến lời cảnh báo thành quy định cụ thể hay không.",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "tags": [
+        "an toàn AI",
+        "quy định"
+      ]
+    },
+    {
+      "headline": "Nợ trí tuệ: ai trả giá khi ta ngừng rèn chuyên môn",
+      "summary": "Bài luận trên Noema của giảng viên James O'Sullivan mượn khái niệm nợ kỹ thuật để hỏi điều gì xảy ra khi con người và tổ chức thôi vun đắp hiểu biết thật.",
+      "why": "Chọn một kỹ năng cốt lõi và vẫn tự làm không có AI đều đặn. Với quản lý, hãy giữ chỗ cho người mới được học qua việc thật.",
+      "source": "Noema",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "tags": [
+        "kỹ năng",
+        "giáo dục"
       ]
     }
   ],
-  "opensource": [
+  "opensource": [],
+  "model_updates": [
     {
-      "headline": "langgenius/dify - Nền tảng xây dựng Agentic workflow và RAG pipeline",
-      "why": "Công cụ mã nguồn mở cực tốt giúp product team chuyển từ prototype sang production mà không phải xây dựng lại toàn bộ tech stack.",
-      "source": "GitHub Trending",
-      "url": "https://github.com/langgenius/dify",
-      "stars": "162,433"
+      "headline": "[OpenRouter NEW] Anthropic: Claude Mythos 5.2 · $8.00/$40.00 per M tok",
+      "event": "new",
+      "summary": "$8/$40 mỗi triệu token. Cùng model với Claude Fable 5.2, dành cho tổ chức đã qua chương trình xác minh, phục vụ phòng thủ an ninh mạng.",
+      "why": "Đội bảo mật cần đăng ký xác minh trước khi đưa vào kế hoạch.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/anthropic/claude-mythos-5.2",
+      "tags": [
+        "new",
+        "bảo mật"
+      ]
     },
     {
-      "headline": "n8n-io/n8n - Tự động hóa workflow tích hợp sẵn AI capabilities",
-      "why": "Giải pháp self-host tiện lợi để các team tự động hóa các quy trình vận hành và kết nối API mà không tốn nhiều công code.",
-      "source": "GitHub Trending",
-      "url": "https://github.com/n8n-io/n8n",
-      "stars": "213,122"
+      "headline": "[OpenRouter NEW] Anthropic: Claude Mythos 5.1 · $10.00/$50.00 per M tok",
+      "event": "new",
+      "summary": "$10/$50 mỗi triệu token. Cùng model với Fable 5.1, cho tổ chức đã xác minh.",
+      "why": "Bản 5.2 có giá thấp hơn, nên so trước khi chọn bản này.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/anthropic/claude-mythos-5.1",
+      "tags": [
+        "new",
+        "bảo mật"
+      ]
+    },
+    {
+      "headline": "[OpenRouter NEW] Anthropic: Claude Mythos 5 · $10.00/$50.00 per M tok",
+      "event": "new",
+      "summary": "$10/$50 mỗi triệu token. Cùng model với Claude Fable 5, cho tổ chức đã xác minh.",
+      "why": "Chủ yếu hữu ích nếu quy trình của bạn đã được kiểm định trên đúng phiên bản này.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/anthropic/claude-mythos-5",
+      "tags": [
+        "new",
+        "bảo mật"
+      ]
+    },
+    {
+      "headline": "[OpenRouter NEW] OpenAI: GPT-5.6 Cyber · $12.50/$75.00 per M tok",
+      "event": "new",
+      "summary": "$12,50/$75 mỗi triệu token. Model an ninh mạng cho người phòng thủ được phê duyệt, nhận chữ và ảnh.",
+      "why": "Chỉ dùng cho kiểm thử có ủy quyền rõ ràng.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/openai/gpt-5.6-cyber",
+      "tags": [
+        "new",
+        "bảo mật"
+      ]
+    },
+    {
+      "headline": "[OpenRouter NEW] Qwen: Qwen4 35B A3B · $0.06/$0.36 per M tok",
+      "event": "new",
+      "summary": "$0,06/$0,36 mỗi triệu token. Model đa phương thức trọng số mở, hợp cho lập trình và agent.",
+      "why": "Đáng thử cho việc khối lượng lớn cần tiết kiệm chi phí.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/qwen/qwen4-35b-a3b",
+      "tags": [
+        "new",
+        "giá rẻ"
+      ]
+    },
+    {
+      "headline": "[OpenRouter NEW] Tinsel Alpha · $0.00/$0.00 per M tok",
+      "event": "new",
+      "summary": "Miễn phí. Model nhỏ ẩn danh cho tác vụ lập trình và gọi công cụ số lượng lớn.",
+      "why": "Vì là model ẩn danh, đừng gửi mã nguồn hay dữ liệu khách hàng nếu chưa rõ chính sách lưu dữ liệu.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/stealth/tinsel-alpha",
+      "tags": [
+        "new",
+        "miễn phí"
+      ]
+    },
+    {
+      "headline": "[OpenRouter NEW] TNG: DeepSeek R1T2 Chimera · $1.00/$2.62 per M tok",
+      "event": "new",
+      "summary": "$1/$2,62 mỗi triệu token. Model 671 tỷ tham số ghép từ các checkpoint R1-0528, R1 và V3-0324 của DeepSeek.",
+      "why": "Mới xuất hiện trong danh mục, nên so giá và chất lượng với các bản DeepSeek mới hơn trước khi dùng.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/tngtech/deepseek-r1t2-chimera",
+      "tags": [
+        "new"
+      ]
+    },
+    {
+      "headline": "[OpenRouter DEPRECATED] Magnum v4 72B removed",
+      "event": "deprecated",
+      "summary": "Model không còn trên OpenRouter.",
+      "why": "Đổi sang model khác nếu cấu hình của bạn còn gọi tên này.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/anthracite-org/magnum-v4-72b",
+      "tags": [
+        "deprecated"
+      ]
+    },
+    {
+      "headline": "[OpenRouter DEPRECATED] Mancer: Weaver (alpha) removed",
+      "event": "deprecated",
+      "summary": "Model không còn trên OpenRouter.",
+      "why": "Kiểm tra và thay trong các luồng đang chạy.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/mancer/weaver",
+      "tags": [
+        "deprecated"
+      ]
+    },
+    {
+      "headline": "[OpenRouter DEPRECATED] ReMM SLERP 13B removed",
+      "event": "deprecated",
+      "summary": "Model không còn trên OpenRouter.",
+      "why": "Chuyển người dùng sang model thay thế.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/undi95/remm-slerp-l2-13b",
+      "tags": [
+        "deprecated"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] inclusionAI: Ling 3.1 Flash ↑$0.30/↑$0.90 per M tok",
+      "event": "price",
+      "summary": "Đầu vào $0,07 lên $0,30, đầu ra $0,22 lên $0,90 mỗi triệu token.",
+      "why": "Tính lại chi phí ngay nếu đang dùng cho việc khối lượng lớn.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/inclusionai/ling-3.1-flash",
+      "tags": [
+        "price"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] OpenAI: gpt-oss-120b ↑$0.09/↑$0.36 per M tok",
+      "event": "price",
+      "summary": "Đầu vào $0,03 lên $0,09, đầu ra $0,19 lên $0,36 mỗi triệu token.",
+      "why": "So lại với Qwen4 35B A3B hoặc model rẻ khác trên bài thử của bạn.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/openai/gpt-oss-120b",
+      "tags": [
+        "price"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] DeepSeek: DeepSeek V3.2 ↓$0.26/↑$0.80 per M tok",
+      "event": "price",
+      "summary": "Đầu vào giữ $0,26, đầu ra từ $0,38 lên $0,80 mỗi triệu token.",
+      "why": "Ảnh hưởng nhiều nhất đến tác vụ sinh văn bản dài.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/deepseek/deepseek-v3.2",
+      "tags": [
+        "price"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] DeepSeek: DeepSeek V4 Flash Latest ↑$0.05/↑$0.27 per M tok",
+      "event": "price",
+      "summary": "Đầu vào $0,04 lên $0,05, đầu ra $0,13 lên $0,27 mỗi triệu token.",
+      "why": "Đặt cảnh báo ngân sách nếu bạn gọi qua alias \"latest\".",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/~deepseek/deepseek-v4-flash-latest",
+      "tags": [
+        "price"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] DeepSeek: DeepSeek V4 Flash 0731 ↓$0.05/↑$0.27 per M tok",
+      "event": "price",
+      "summary": "Đầu vào $0,13 xuống $0,05, đầu ra $0,23 lên $0,27 mỗi triệu token.",
+      "why": "Có lợi cho việc đọc tài liệu dài mà trả lời ngắn.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/deepseek/deepseek-v4-flash-0731",
+      "tags": [
+        "price"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Tencent: Hy4 ↑$0.83/↑$2.50 per M tok",
+      "event": "price",
+      "summary": "Đầu vào $0,42 lên $0,83, đầu ra $1,25 lên $2,50 mỗi triệu token.",
+      "why": "Xem lại lựa chọn nếu bạn dùng Hy4 vì giá.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/tencent/hy4",
+      "tags": [
+        "price"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] MiniMax: MiniMax M3.1 Flash ↑$0.15/↑$0.60 per M tok",
+      "event": "price",
+      "summary": "Đầu vào $0,07 lên $0,15, đầu ra $0,30 lên $0,60 mỗi triệu token.",
+      "why": "Cập nhật dự toán cho các luồng tự động đang dùng model này.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/minimax/minimax-m3.1-flash",
+      "tags": [
+        "price"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] MoonshotAI: Kimi K2.6 ↑$0.95/↑$4.00 per M tok",
+      "event": "price",
+      "summary": "Đầu vào $0,65 lên $0,95, đầu ra $3,41 lên $4,00 mỗi triệu token.",
+      "why": "Kiểm tra xem chất lượng có còn xứng với mức giá mới cho việc của bạn.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/moonshotai/kimi-k2.6",
+      "tags": [
+        "price"
+      ]
     }
   ],
-  "model_updates": [],
   "trending_board": {
     "repos": [
       {
@@ -150,11 +429,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Claude-BugHunter — AI hỗ trợ săn lỗ hổng",
+        "intro": "Bộ kỹ năng cho Claude Code phục vụ săn lỗi bảo mật và kiểm thử tấn công (red team), tổng hợp kỹ thuật từ các báo cáo lỗ hổng đã công bố. Bạn mô tả thứ đang kiểm thử bằng lời thường, kỹ năng phù hợp sẽ tự được nạp, kèm cả hướng dẫn phân loại và viết báo cáo.",
+        "for_who": "Chuyên gia bảo mật, người săn bug bounty và đội red team được ủy quyền.",
+        "try_it": "Cài dưới dạng plugin ngay trong Claude Code theo README; tài khoản HackerOne là tùy chọn.",
+        "caveat": "Đây là công cụ tấn công, chỉ được dùng trên hệ thống mình sở hữu hoặc được cho phép rõ ràng, nếu không có thể vi phạm pháp luật."
       },
       {
         "repo": "stablyai/orca",
@@ -177,11 +456,11 @@
           "agent",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Orca — điều phối cả đội bot AI",
+        "intro": "Orca là ứng dụng mã nguồn mở để bạn chạy và quản lý nhiều trợ lý lập trình AI cùng lúc, dùng chính Claude Code hay Codex của bạn. Một agent có thể chia việc lớn cho các agent phụ làm song song rồi gom kết quả về. Bạn cũng có thể giao việc qua Slack hoặc điện thoại và xem lại những thay đổi AI đã làm.",
+        "for_who": "Dev và quản lý nhóm kỹ thuật muốn giao nhiều việc cho AI cùng lúc mà vẫn kiểm soát được kết quả.",
+        "try_it": "Tải Orca bản desktop hoặc di động và kết nối với Claude Code hay Codex bạn đang dùng.",
+        "caveat": "Bạn cần tự có gói thuê bao hoặc quyền dùng các công cụ AI, và nên xem kỹ quyền truy cập khi để bot làm việc trên mã nguồn hay máy từ xa."
       },
       {
         "repo": "obra/superpowers",
@@ -208,11 +487,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Superpowers — quy trình làm việc cho AI code",
+        "intro": "Bộ kỹ năng và phương pháp giúp AI viết code làm việc bài bản hơn thay vì lao vào viết ngay. AI sẽ hỏi rõ mục tiêu, trình bản thiết kế để bạn duyệt, lập kế hoạch, rồi chia việc cho các AI phụ thực hiện và kiểm tra.",
+        "for_who": "Dev và người làm sản phẩm thường giao việc lập trình cho trợ lý AI.",
+        "try_it": "Trong Claude Code, cài plugin Superpowers từ kho plugin chính thức; các công cụ khác có hướng dẫn riêng trong README.",
+        "caveat": "AI có thể tự chạy khá lâu nên cần để ý chi phí sử dụng và vẫn phải xem lại kết quả."
       },
       {
         "repo": "pingdotgg/t3code",
@@ -265,11 +544,11 @@
           "agent",
           "skills"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "last30days — nắm dư luận 30 ngày qua",
+        "intro": "Đây là kỹ năng cài thêm cho trợ lý AI, giúp tìm một chủ đề cùng lúc trên Reddit, X, YouTube, Hacker News, Polymarket và web. Kết quả được xếp hạng theo mức tương tác thật như lượt bình chọn, thích, xem, rồi AI tổng hợp thành một bản tóm tắt.",
+        "for_who": "Người đi làm, manager hay creative cần biết nhanh người ta đang bàn gì về một người, công ty hoặc xu hướng trước khi họp hay lên ý tưởng.",
+        "try_it": "Cài vào Claude Code, Codex, Cursor, Gemini CLI hoặc công cụ hỗ trợ Agent Skills theo lệnh trong README; Reddit, HN, Polymarket và GitHub dùng được ngay, còn X, YouTube, TikTok cần thiết lập thêm.",
+        "caveat": "Công cụ có thu thập dữ liệu và có thể dùng key hoặc phiên đăng nhập trình duyệt của bạn, nên chỉ dùng với tài khoản, hệ thống mình sở hữu hoặc được phép, đúng điều khoản từng nền tảng; lượt tương tác cao cũng không đảm bảo thông tin đúng."
       },
       {
         "repo": "HKUDS/CLI-Anything",
@@ -294,11 +573,11 @@
         "cats": [
           "agent"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "CLI-Anything — giúp AI điều khiển phần mềm",
+        "intro": "Phần lớn phần mềm được làm cho người bấm chuột, còn dự án này tạo thêm \"cửa dòng lệnh\" để trợ lý AI có thể tự thao tác. Cộng đồng đóng góp các bộ lệnh cho nhiều ứng dụng và gom về một kho chung là CLI-Hub để duyệt và cài đặt. Các demo cho thấy AI dùng chúng để làm bản vẽ CAD, cảnh 3D, sơ đồ hay phụ đề.",
+        "for_who": "Dev và người thích tự động hóa muốn AI làm việc trực tiếp trên các phần mềm quen thuộc.",
+        "try_it": "Chạy `pip install cli-anything-hub`, rồi dùng `cli-hub install <tên>` để cài bộ lệnh bạn cần.",
+        "caveat": "Nhiều bộ lệnh do cộng đồng đóng góp, nên kiểm tra và sao lưu dữ liệu trước khi cho AI thao tác trên phần mềm thật."
       },
       {
         "repo": "google-labs-code/stitch-skills",
@@ -326,11 +605,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "stitch-skills — kỹ năng thiết kế với Stitch",
+        "intro": "Thư viện kỹ năng giúp trợ lý AI viết code làm việc với Google Stitch, công cụ thiết kế giao diện của Google. Các kỹ năng được chia thành nhóm thiết kế, xây dựng và tiện ích, kết nối qua máy chủ Stitch MCP.",
+        "for_who": "Designer, dev và người làm sản phẩm đang dùng Stitch cùng các trợ lý như Claude Code, Cursor hay Gemini CLI.",
+        "try_it": "Tạo API key tại stitch.withgoogle.com, thêm máy chủ Stitch MCP vào trợ lý AI, rồi nhờ chính trợ lý cài kỹ năng theo câu lệnh mẫu trong README.",
+        "caveat": "Phải có tài khoản và xác thực với dịch vụ Stitch, và nhớ không đưa API key lên git."
       },
       {
         "repo": "cathrynlavery/diagram-design",
@@ -354,11 +633,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "diagram-design — vẽ sơ đồ đẹp bằng lời",
+        "intro": "Kỹ năng cho trợ lý AI để vẽ sơ đồ từ mô tả bằng lời thường, xuất thành một file HTML mở bằng cách nhấp đúp. Nó còn có thể lấy màu và font từ website của bạn để sơ đồ đúng nhận diện thương hiệu.",
+        "for_who": "Manager, creative, người làm sản phẩm và dev hay cần sơ đồ cho tài liệu hoặc bài thuyết trình.",
+        "try_it": "Chạy lệnh npx skills add cathrynlavery/diagram-design rồi bảo trợ lý AI vẽ sơ đồ bạn cần.",
+        "caveat": "Nên cài từ đúng kho chính thức và đọc PRIVACY.md để biết kỹ năng gửi gì qua mạng."
       },
       {
         "repo": "mattpocock/skills",
@@ -381,11 +660,11 @@
           "agent",
           "skills"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Skills — bộ kỹ năng cho AI viết code",
+        "intro": "Tác giả chia sẻ các \"kỹ năng\" (bản hướng dẫn cho trợ lý AI) mà anh dùng hằng ngày để làm phần mềm nghiêm túc. Chúng nhỏ, dễ sửa, ghép được với nhau và nhằm khắc phục các lỗi thường gặp, chẳng hạn AI làm không đúng ý bạn.",
+        "for_who": "Dev đang dùng Claude Code, Codex, Copilot, Gemini CLI hoặc công cụ tương tự.",
+        "try_it": "Cài dạng plugin hoặc qua skills.sh theo README, rồi chạy `/setup-matt-pocock-skills` một lần cho mỗi dự án.",
+        "caveat": "Đây là cách làm việc theo kinh nghiệm cá nhân của tác giả, bạn có thể cần chỉnh cho hợp với nhóm mình."
       },
       {
         "repo": "zhouxiaoka/autoclip",
@@ -412,11 +691,11 @@
           "media",
           "voice"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "AutoClip — cắt video dài thành clip ngắn",
+        "intro": "Ứng dụng mã nguồn mở nhận link, file video hoặc bản phát lại livestream, rồi dùng AI tìm đoạn hay, bám theo người nói, chèn phụ đề và tạo ảnh bìa. Clip xuất ra phù hợp cho TikTok, Shorts, Reels và nhiều nền tảng khác.",
+        "for_who": "Creative, người làm podcast, marketer và streamer muốn tái sử dụng video dài.",
+        "try_it": "Trên macOS chạy brew install --cask autoclip và xem dự án mẫu không cần key; khi xử lý video của mình thì dùng API key hoặc chạy offline với Ollama/LM Studio cùng Whisper.",
+        "caveat": "Dịch vụ AI trên cloud có thể tính phí, và bạn chỉ nên cắt, đăng lại video mà mình có quyền sử dụng."
       },
       {
         "repo": "anthropics/skills",
@@ -496,11 +775,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Cursor Plugins — kho tiện ích chính thức",
+        "intro": "Kho này chứa quy chuẩn plugin và các plugin chính thức của Cursor, một công cụ lập trình có AI. Các plugin bổ sung khả năng như rà soát code, chia việc cho nhiều agent chạy song song hay lập kế hoạch luyện tập kỹ năng.",
+        "for_who": "Người dùng Cursor, đặc biệt là dev và nhóm muốn chuẩn hóa quy trình làm việc với AI.",
+        "try_it": "Chọn plugin trong danh sách và cài vào Cursor, xem README để biết cách làm.",
+        "caveat": "Thông tin kho không ghi giấy phép, nên kiểm tra trước khi sao chép hoặc dùng lại mã."
       },
       {
         "repo": "google/elephant-goldfish-model",
@@ -551,11 +830,11 @@
           "agent",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Awesome DESIGN.md — mẫu phong cách giao diện",
+        "intro": "Đây là bộ sưu tập các file văn bản mô tả phong cách thiết kế (màu sắc, quy tắc, thành phần) được phân tích từ website của nhiều thương hiệu. Bạn chép một file DESIGN.md vào dự án rồi bảo AI dựng trang theo đó, giúp giao diện đồng nhất hơn. Không cần Figma hay công cụ đặc biệt.",
+        "for_who": "Designer, creative và người làm web bằng AI muốn có điểm xuất phát đẹp và nhất quán.",
+        "try_it": "Chọn một file DESIGN.md, chép vào thư mục gốc dự án và yêu cầu AI \"làm cho tôi một trang theo phong cách này\".",
+        "caveat": "Đây là bản phân tích phong cách của thương hiệu khác, nên tránh sao chép nhận diện của họ cho sản phẩm thương mại."
       },
       {
         "repo": "vercel-labs/agent-browser",
@@ -609,11 +888,11 @@
           "media",
           "voice"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "ffmpeg-skill — bảo AI dựng video",
+        "intro": "Bộ công cụ giúp các AI viết code như Claude Code, Cursor, Codex chỉnh video bằng FFmpeg ngay trên máy bạn. Bạn yêu cầu cắt, thêm phụ đề, đổi khung dọc, cân âm lượng hay xuất cho từng nền tảng, AI thực hiện rồi tự kiểm tra kết quả.",
+        "for_who": "Creative và người làm nội dung đã quen dùng trợ lý AI, muốn xử lý các việc dựng lặp đi lặp lại.",
+        "try_it": "Làm theo mục Quick start trong README, chạy bằng FFmpeg trên máy, công cụ không cần cloud hay API key riêng.",
+        "caveat": "Dự án còn rất mới, và trợ lý AI bạn dùng để ra lệnh vẫn có thể cần tài khoản trả phí và gửi dữ liệu lên mạng."
       },
       {
         "repo": "ZhuLinsen/daily_stock_analysis",
@@ -716,11 +995,11 @@
         "cats": [
           "agent"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "TradingAgents — nhóm AI nghiên cứu tài chính",
+        "intro": "Bạn gõ câu hỏi tài chính, một agent chính lập kế hoạch và có thể giao cho các agent chuyên về cổ phiếu, vĩ mô, định lượng hay rủi ro. Câu trả lời ghi nguồn cho từng con số và có thể xuất thành báo cáo PDF.",
+        "for_who": "Nhà nghiên cứu, người làm tài chính và người tò mò về cách nhiều AI phối hợp phân tích.",
+        "try_it": "Cài bằng `npm i -g @tauric/tradingagents` và kết nối một nguồn mô hình (API key, tài khoản ChatGPT hoặc mô hình tự chạy).",
+        "caveat": "Dữ liệu hồ sơ, báo cáo tài chính và tin tức cần key của Tauric khi dùng mô hình từ nhà cung cấp khác, và kết quả chỉ để tham khảo, không phải lời khuyên đầu tư."
       },
       {
         "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -876,11 +1155,11 @@
         "cats": [
           "agent"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "OpenUI — AI trả lời bằng giao diện",
+        "intro": "Thay vì chỉ trả lời bằng chữ, OpenUI giúp AI dựng ra biểu đồ, biểu mẫu hay bảng ngay trong lúc đang trả lời. Bạn quy định những thành phần AI được phép dùng, và kết quả có thể hiển thị trên web, ứng dụng di động hoặc các nền tảng chat như Slack, Teams, Telegram.",
+        "for_who": "Dev và quản lý sản phẩm đang làm chatbot hoặc trợ lý AI muốn trải nghiệm trực quan hơn.",
+        "try_it": "Vào Playground để xem thử, hoặc tạo ứng dụng mẫu theo mục Quick Start trong README.",
+        "caveat": "Dự án cho biết không có đồng tiền mã hóa nào chính thức, nên mọi token mang tên OpenUI đều không liên quan."
       }
     ],
     "cats": [

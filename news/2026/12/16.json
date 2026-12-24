@@ -1,128 +1,345 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T17:00:21.902300+07:00",
+  "updated_at": "2026-12-16T08:00:00+07:00",
+  "backfilled_at": "2026-12-24T17:13:49+07:00",
   "weekday": "Wednesday",
   "top_story": {
-    "headline": "OpenAI ra mắt GPT-6.3 Astra, bước đột phá mới về khả năng tương tác",
-    "summary": "OpenAI chính thức công bố mô hình cờ đầu GPT-6.3 Astra, mang đến những cải tiến vượt trội về năng lực lập trình, sử dụng máy tính và điều hướng tác vụ tự động.",
-    "why": "Cung cấp năng lực agent tự động mạnh mẽ hơn, giúp team product tối ưu hóa quy trình làm việc từ code đến vận hành hệ thống.",
-    "source": "OpenAI",
-    "url": "https://openai.com/index/gpt-6-astra/",
+    "headline": "Meta ra Muse Video 2 và Muse Image 2, mở qua API",
+    "summary": "Từ ngày 16/12, Meta đưa hai model tạo ảnh và video mới lên API. Muse Video 2 tạo được video dài tới 30 giây kèm âm thanh đồng bộ, hỗ trợ nối cảnh và kể chuyện nhiều cảnh, giữ nhân vật và phong cách theo ảnh tham chiếu. Mọi sản phẩm đầu ra đều được gắn watermark ẩn Content Seal.",
+    "why": "Cho creative: hãy thử một kịch bản nhiều cảnh có cùng nhân vật và kiểm tra độ nhất quán trước khi nhận việc cho khách. Nên nói rõ với khách rằng file có dấu nhận diện AI.",
+    "source": "TokenPost",
+    "url": "https://www.tokenpost.com/news/technology/76921",
     "tags": [
-      "OpenAI",
-      "GPT-6.3",
-      "LLM",
-      "Agent"
+      "video AI",
+      "Meta",
+      "sản xuất nội dung"
     ]
   },
   "quick_hits": [
     {
-      "headline": "PixVerse V7 ra mắt với tốc độ xử lý nhanh hơn và chi phí tối ưu",
-      "why": "Giúp production team giảm chi phí render và tăng tốc độ thử nghiệm ý tưởng video AI.",
-      "source": "Bastille Post",
-      "url": "https://www.bastillepost.com/global/article/6457314-pixverse-unveils-v7-frontier-ai-video-model-with-greater-speed-precision-and-lower-cost-2",
+      "headline": "Nhóm Go bàn chuyện đóng góp mã nguồn thời LLM",
+      "why": "Cho manager: dự án Go cho biết lượng đóng góp do LLM sinh ra đang làm người bảo trì quá tải. Nếu đội bạn dùng agent viết mã, hãy tính cả giờ review và quy định người gửi phải tự hiểu phần mã mình nộp.",
+      "source": "Go Blog",
+      "url": "https://go.dev/blog/llm-era",
       "tags": [
-        "Video AI",
-        "PixVerse"
+        "lập trình",
+        "quy trình"
       ]
     },
     {
-      "headline": "DeepSeek công bố mô hình V4.1 Flash đồng huấn luyện trên chip Huawei Ascend",
-      "why": "Mở ra lựa chọn phần cứng mới và tối ưu chi phí hạ tầng cho các doanh nghiệp tự host LLM.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/",
+      "headline": "Anthropic, OpenAI, Meta chặn mạng lưới Nga dùng AI dụ người nhập ngũ",
+      "why": "Ba hãng cho biết một công ty ở Moscow dùng AI và mạng xã hội nhắm vào người tìm việc ở các nước nghèo, dụ họ sang Nga. Anthropic cho rằng ít nhất 15 người đã sang và có thể đã nhập ngũ vì bị lừa. Nếu bạn hoặc người quen nhận lời mời việc lương cao ở nước ngoài qua mạng, hãy kiểm tra công ty tuyển dụng qua kênh độc lập trước khi trả lời.",
+      "source": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/93057",
       "tags": [
-        "DeepSeek",
-        "Hardware",
-        "Open Source"
+        "thông tin sai lệch",
+        "an ninh"
       ]
     },
     {
-      "headline": "Google tích hợp tự động hóa kỹ năng AI trực tiếp vào trình duyệt Chrome",
-      "why": "Giúp người dùng cá nhân hóa và tự động hóa các tác vụ lặp đi lặp lại hàng ngày ngay trên trình duyệt.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "headline": "Chính quyền Trump lập sáng kiến theo dõi AI làm thay đổi kinh tế, việc làm",
+      "why": "Cho cá nhân: nếu chương trình này công bố số liệu, đó sẽ là nguồn đáng theo dõi để biết nghề nào đang đổi nhanh, thay vì đoán theo tin giật gân.",
+      "source": "AP News",
+      "url": "https://apnews.com/article/trump-ai-jobs-nvidia-hacks-278819ecc55d96fa621cc0d75a5e80cc",
       "tags": [
-        "Google",
-        "Chrome",
-        "Productivity"
+        "việc làm",
+        "chính sách"
+      ]
+    },
+    {
+      "headline": "Google sẽ cho trường học tắt tính năng AI trong công cụ tìm kiếm",
+      "why": "Đây là một phần thỏa thuận dàn xếp 1 tỷ USD với Ủy ban Thương mại Liên bang Mỹ (FTC). Cho phụ huynh và giáo viên: quyền tắt AI là điều nên hỏi khi trường chọn công cụ số cho học sinh.",
+      "source": "AP News",
+      "url": "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27",
+      "tags": [
+        "giáo dục",
+        "Google"
+      ]
+    },
+    {
+      "headline": "Hạ nghị sĩ Mỹ trình dự luật lập ủy ban an toàn AI độc lập",
+      "why": "Đây mới là dự luật, do Hạ nghị sĩ Rob Menendez giới thiệu ngày 15/12. Nếu công ty bạn phụ thuộc model của hãng Mỹ, nên theo dõi vì quy định mới có thể ảnh hưởng lịch ra mắt và điều khoản sử dụng.",
+      "source": "Govly",
+      "url": "https://app.govly.com/public/signals/277548",
+      "tags": [
+        "luật AI",
+        "Mỹ"
+      ]
+    },
+    {
+      "headline": "Gemini trên Mac cho người dùng miễn phí giao việc trên máy tính",
+      "why": "Tính năng điều khiển máy tính đang mở cho tài khoản cá nhân từ 18 tuổi tại Mỹ, Ấn Độ, Nhật, Hàn, chưa nhắc tới Việt Nam. Khi dùng được, hãy bắt đầu với việc lặp lại ít rủi ro và chỉ cấp quyền cho đúng ứng dụng cần thiết.",
+      "source": "Google Gemini Release Notes",
+      "url": "https://gemini.google/release-notes/",
+      "tags": [
+        "agent",
+        "năng suất"
       ]
     }
   ],
   "production": [
     {
-      "headline": "PixVerse V7 công bố model video thế hệ mới",
-      "summary": "Cải thiện tốc độ, độ chính xác hình ảnh và tối ưu chi phí cho nhà sáng tạo nội dung.",
-      "why": "Giảm thiểu thời gian chờ đợi render, giúp creative team dễ dàng duyệt concept video trong thời gian ngắn.",
-      "source": "Bastille Post",
-      "url": "https://www.bastillepost.com/global/article/6457314-pixverse-unveils-v7-frontier-ai-video-model-with-greater-speed-precision-and-lower-cost-2",
+      "headline": "Google ra Gemini Decision 2, model chấm điểm đa phương tiện",
+      "summary": "Model chấm điểm văn bản, ảnh, âm thanh, video và PDF trong vài mili giây, giá 0,10 USD mỗi triệu token đầu vào, không tính phí đầu ra. Google cho biết điểm Artificial Analysis Decision Index tăng 13 điểm.",
+      "why": "Cho creative và manager: đáng thử để lọc hàng loạt ảnh, clip theo tiêu chí của thương hiệu trước khi người duyệt xem. Hãy so với phán đoán của đội trên một bộ mẫu rồi mới tin.",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "tags": [
-        "Video Generation",
-        "PixVerse",
-        "Workflow"
+        "Gemini",
+        "kiểm duyệt nội dung"
       ]
     }
   ],
   "vietnam": [],
   "research": [
     {
-      "headline": "Phát hiện dấu hiệu sử dụng thuốc chống trầm cảm qua nhịp thở khi ngủ",
-      "summary": "Mô hình AI từ MIT CSAIL có khả năng nhận biết thay đổi lâm sàng thông qua hô hấp trong lúc ngủ.",
-      "why": "Gợi ý tiềm năng ứng dụng công nghệ cảm biến phi xâm lấn vào các giải pháp chăm sóc sức khỏe thông minh.",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/topic/artificial-intelligence2",
+      "headline": "Agent AI vượt mốc tham chiếu ở 30 trên 41 bài toán vật lý mở",
+      "summary": "Bộ đánh giá OpenPhysics-Bench giao cho agent 50 đề tài nghiên cứu, mỗi đề tài có 6 giờ, và dùng chương trình để kiểm tra kết quả. Agent làm tốt hơn mốc đã biết ở 30 trong 41 bài toán còn mở.",
+      "why": "Điểm đáng học là cách đo: giao việc khó cho agent thì phải có cách kiểm tra tự động, không chỉ tin vào báo cáo của nó.",
+      "source": "HuggingFace Papers",
+      "url": "https://huggingface.co/papers/2612.18501",
       "tags": [
-        "Healthcare",
-        "MIT",
-        "Machine Learning"
+        "agent",
+        "khoa học"
+      ]
+    },
+    {
+      "headline": "Nhà toán học MIT kiểm tra độc lập loạt chứng minh có Claude tham gia",
+      "summary": "Andrew Sutherland dùng Claude Code chạy nhiều bộ kiểm tra độc lập trên chứng minh của 41 mệnh đề do Levent Alpöge công bố ngày 7/12. Tất cả đều đạt, sau khi ông sửa 12 chỗ trong bản biên tập lại để các bộ kiểm tra chạy được.",
+      "why": "Cho người tò mò: Lean là ngôn ngữ để máy soát từng bước chứng minh. Khi nghe AI giải được toán khó, hãy hỏi đã có ai kiểm tra độc lập chưa.",
+      "source": "MIT (Andrew Sutherland)",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "tags": [
+        "toán học",
+        "kiểm chứng"
+      ]
+    },
+    {
+      "headline": "HiDream Video nhắm tới video đúng vật lý và nhân quả hơn",
+      "summary": "Model tạo video 1080p dài 5 đến 20 giây kèm âm thanh, chú trọng để sự việc diễn ra có trước có sau hợp lý. Nhóm tác giả cho biết nó đứng đầu bảng VBench với 89,74 điểm.",
+      "why": "Cho creative: khi so các công cụ video, hãy thử cảnh có va chạm, đổ vỡ, rót nước. Hình đẹp chưa chắc chuyển động đã đúng.",
+      "source": "HuggingFace Papers",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "tags": [
+        "video AI"
+      ]
+    },
+    {
+      "headline": "NexTron huấn luyện model lớn mà bớt phụ thuộc bộ nhớ GPU",
+      "summary": "Hệ thống để trạng thái model ở RAM máy chủ, GPU chỉ giữ phần đang tính. Nhóm tác giả thử trên 14 model mở, từ 4 tỷ đến 2,8 nghìn tỷ tham số.",
+      "why": "Nếu kết quả được lặp lại, chi phí huấn luyện và tinh chỉnh model có thể giảm nhờ phần mềm chứ không chỉ nhờ mua thêm chip.",
+      "source": "HuggingFace Papers",
+      "url": "https://huggingface.co/papers/2612.20313",
+      "tags": [
+        "hạ tầng",
+        "huấn luyện"
+      ]
+    },
+    {
+      "headline": "Dạy robot hiểu chiều sâu để bớt gắp trượt",
+      "summary": "AuxGeoWAM bắt model đoán thêm vị trí 3D của tay gắp và đồ vật trong lúc học thao tác. Lệch vài cm chiều sâu cũng đủ làm robot gắp hụt hoặc đặt sai chỗ.",
+      "why": "Cho người tò mò: nhìn ảnh giỏi chưa đủ để làm việc ngoài đời thật, máy còn phải nắm được khoảng cách.",
+      "source": "HuggingFace Papers",
+      "url": "https://huggingface.co/papers/2612.21728",
+      "tags": [
+        "robot"
       ]
     }
   ],
   "business": [
     {
-      "headline": "Thị trường M&A AI sôi động với các thương vụ sáp nhập chiến lược",
-      "summary": "Các tập đoàn lớn liên tục đẩy mạnh đầu tư và thâu tóm các start-up AI tiềm năng để củng cố hệ sinh thái.",
-      "why": "Định hình lại cấu trúc thị trường công nghệ, tạo áp lực cạnh tranh lớn cho các doanh nghiệp vừa và nhỏ.",
-      "source": "Aperture Tracker",
-      "url": "https://www.aperturetracker.com/exits",
+      "headline": "Fintech AI Ramp gọi 3 tỷ USD, được định giá 78 tỷ USD",
+      "summary": "Theo Reuters, công ty công nghệ tài chính dùng AI này công bố vòng vốn mới hôm thứ Tư.",
+      "why": "Cho founder: tiền lớn đang chảy vào ứng dụng AI gắn với một nghiệp vụ cụ thể như tài chính doanh nghiệp. Hãy hỏi sản phẩm của bạn đang nắm quy trình nào của khách.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/ramps-valuation-soars-78-billion-investors-bet-big-ai-fintech-2026-12-16/",
       "tags": [
-        "Business",
-        "M&A",
-        "Startups"
+        "gọi vốn",
+        "fintech"
+      ]
+    },
+    {
+      "headline": "Gói AI giữ nguyên giá nhưng có thể làm được ít việc hơn",
+      "summary": "Trang ThePricer phân tích hạn mức sử dụng và cho rằng gói 20 USD có thể giữ nguyên giá mà lượng việc làm được giảm. Trang này cũng nêu trợ lý mới của OpenAI có thể tốn tới 20 USD mỗi phút ở mức nhanh nhất khi hết hạn mức.",
+      "why": "Cho cá nhân và doanh nghiệp: đừng chỉ nhìn giá thuê bao. Hãy ghi lại số việc làm được mỗi tuần, đặt trần chi phí và có sẵn một công cụ dự phòng.",
+      "source": "ThePricer",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "tags": [
+        "giá",
+        "chi phí"
       ]
     }
   ],
   "society": [
     {
-      "headline": "Cảnh báo về rủi ro an ninh mạng và nợ kỹ thuật từ công cụ tấn công AI",
-      "summary": "Sự bùng nổ của các công cụ tấn công tích hợp AI đang làm gia tăng áp lực vá lỗi và bảo mật hệ thống cho doanh nghiệp.",
-      "why": "Nhắc nhở các manager về tầm quan trọng của việc kiểm toán bảo mật hạ tầng trước làn sóng tự động hóa.",
-      "source": "Krebs on Security",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "headline": "Anthropic đề xuất bắt buộc đặt người đánh giá độc lập trong hãng AI",
+      "summary": "Anthropic muốn người đánh giá bên ngoài được quyền tiếp cận gần như đội an toàn nội bộ, tập trung vào rủi ro thảm họa. Hãng cho biết đã đưa một nhóm của METR vào làm việc và kêu gọi ra luật trong năm 2027.",
+      "why": "Đây là đề xuất từ chính một hãng được điều chỉnh. Nên xem ai chọn người đánh giá, ai trả tiền và kết quả có được công khai không.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "tags": [
-        "Security",
-        "Tech Debt",
-        "Policy"
+        "an toàn AI",
+        "chính sách"
+      ]
+    },
+    {
+      "headline": "Ba phòng lab AI lớn chỉ được D- về phòng rủi ro diệt vong",
+      "summary": "Chỉ số An toàn AI mùa đông 2026 của Future of Life Institute chấm Anthropic, Google DeepMind và OpenAI điểm D- ở hạng mục ngăn AI đe dọa sự tồn vong của loài người. Người chấm nêu lý do là các hãng thiếu kế hoạch kiểm soát đáng tin.",
+      "why": "Cho manager: lời hứa an toàn của nhà cung cấp chưa phải bảo đảm. Vẫn cần người duyệt và giới hạn quyền truy cập khi đưa agent vào hệ thống của mình.",
+      "source": "Future of Life Institute",
+      "url": "https://futureoflife.org/ai-safety-index-winter-2026/",
+      "tags": [
+        "an toàn AI",
+        "đánh giá"
+      ]
+    },
+    {
+      "headline": "Harvard Ash Center đề xuất nghị trình AI cho Quốc hội Mỹ khóa mới",
+      "summary": "Các tác giả cho rằng AI đang dính tới hóa đơn điện tăng vì trung tâm dữ liệu và sự tập trung của cải, quyền lực vào vài công ty. Họ đề nghị Quốc hội dùng quyền giám sát ngay và thông qua luật lưỡng đảng.",
+      "why": "Cho người quan tâm: tranh luận về AI đang lan sang tiền điện và cạnh tranh, là những thứ chạm thẳng tới đời sống, không chỉ chuyện rủi ro xa xôi.",
+      "source": "Harvard Ash Center",
+      "url": "https://ash.harvard.edu/articles/ai-policy-agenda-for-the-120th-congress-affordability-and-accountability/",
+      "tags": [
+        "chính sách",
+        "kinh tế"
       ]
     }
   ],
   "opensource": [
     {
-      "headline": "morluto/rea: Công cụ dịch ngược và tái tạo ứng dụng",
-      "why": "Hỗ trợ kỹ sư phân tích hành vi ứng dụng và binary một cách tự động, tối ưu hóa quá trình nghiên cứu.",
-      "source": "GitHub Trending",
-      "url": "https://github.com/morluto/rea",
-      "stars": "501119"
-    },
-    {
-      "headline": "openclaw/openclaw: Nền tảng AI đa nền tảng cho hệ thống",
-      "why": "Cung cấp khả năng vận hành agent linh hoạt trên mọi hệ điều hành, phục vụ developer tự động hóa tác vụ.",
-      "source": "GitHub Trending",
+      "headline": "OpenClaw: trợ lý AI làm việc thật, chạy trên nhiều hệ điều hành",
+      "why": "Đáng xem nếu bạn muốn tự vận hành agent của mình. Hãy chạy trên máy hoặc tài khoản tách biệt, không để chung dữ liệu nhạy cảm.",
+      "source": "GitHub",
       "url": "https://github.com/openclaw/openclaw",
-      "stars": "396287"
+      "stars": ""
     }
   ],
-  "model_updates": [],
+  "model_updates": [
+    {
+      "headline": "[OpenRouter NEW] Google: Lyria 4 · $0.00/$0.00 per M tok",
+      "event": "new",
+      "summary": "Model tạo nhạc, làm bài hát hoàn chỉnh dài 45 giây đến 5 phút, giá 0,10 USD mỗi bài.",
+      "why": "Đáng thử cho nhạc nền video, nhưng hãy đọc điều khoản thương mại trước khi dùng cho khách.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/google/lyria-4",
+      "tags": [
+        "nhạc AI",
+        "Google"
+      ]
+    },
+    {
+      "headline": "[OpenRouter NEW] MagicPath: Juice 1 · $4.00/$22.00 per M tok",
+      "event": "new",
+      "summary": "Model thiết kế trang từ mô tả và tối đa bốn ảnh tham chiếu, giá 4 USD/22 USD mỗi triệu token.",
+      "why": "Hợp để dựng nhanh bản nháp giao diện từ ảnh chụp màn hình hoặc logo.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/juice/juice-1",
+      "tags": [
+        "thiết kế"
+      ]
+    },
+    {
+      "headline": "[OpenRouter NEW] Meta: Muse Ember 1.1 · $0.07/$0.35 per M tok",
+      "event": "new",
+      "summary": "Model nhẹ cho việc viết mã và agent khối lượng lớn, giá 0,07 USD/0,35 USD mỗi triệu token.",
+      "why": "Ứng viên rẻ cho các việc con trong chuỗi agent.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/meta/muse-ember-1.1",
+      "tags": [
+        "agent",
+        "giá rẻ"
+      ]
+    },
+    {
+      "headline": "[OpenRouter NEW] Qwen: Qwen3.8 Flash Next · $0.15/$0.50 per M tok",
+      "event": "new",
+      "summary": "Model suy luận đa phương thức trọng số mở, nhận chữ, ảnh, video, giá 0,15 USD/0,50 USD mỗi triệu token.",
+      "why": "Đáng so sánh nếu bạn cần phân tích video chi phí thấp.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/qwen/qwen3.8-flash-next",
+      "tags": [
+        "Qwen",
+        "mở trọng số"
+      ]
+    },
+    {
+      "headline": "[OpenRouter DEPRECATED] Meta: Muse Ember 1.1 (free) removed",
+      "event": "deprecated",
+      "summary": "Bản miễn phí không còn trên OpenRouter.",
+      "why": "Chuyển cấu hình đang gọi bản free sang model khác để tránh lỗi.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/meta/muse-ember-1.1:free",
+      "tags": [
+        "ngưng"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] DeepSeek: DeepSeek V4.1 Flash 1214 ↑$0.30/↑$1.20 per M tok",
+      "event": "price",
+      "summary": "Đầu vào từ 0,15 lên 0,30 USD, đầu ra từ 0,60 lên 1,20 USD mỗi triệu token.",
+      "why": "Tính lại chi phí nếu đây là model mặc định của bạn.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1214",
+      "tags": [
+        "giá"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] DeepSeek: DeepSeek V4 Pro 0813 ↑$1.32/↑$3.96 per M tok",
+      "event": "price",
+      "summary": "Đầu vào từ 0,55 lên 1,32 USD, đầu ra từ 2,00 lên 3,96 USD mỗi triệu token.",
+      "why": "Nên so với các model khác trước khi tiếp tục chạy khối lượng lớn.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro-0813",
+      "tags": [
+        "giá"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] MiniMax: MiniMax M3.1 Flash ↑$0.15/↑$0.60 per M tok",
+      "event": "price",
+      "summary": "Đầu vào từ 0,07 lên 0,15 USD, đầu ra từ 0,30 lên 0,60 USD mỗi triệu token.",
+      "why": "Kiểm tra lại ngân sách cho các tác vụ chạy hàng loạt.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/minimax/minimax-m3.1-flash",
+      "tags": [
+        "giá"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Thinking Machines: Inkling 2 Small ↓$0.15/↓$0.50 per M tok",
+      "event": "price",
+      "summary": "Đầu vào từ 0,30 xuống 0,15 USD, đầu ra từ 1,00 xuống 0,50 USD mỗi triệu token.",
+      "why": "Đáng đưa vào danh sách thử thay thế khi model bạn đang dùng tăng giá.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/thinkingmachines/inkling-2-small",
+      "tags": [
+        "giá"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Upstage: Solar Mini 4.5 ↑$0.03/↑$0.12 per M tok",
+      "event": "price",
+      "summary": "Đầu vào từ 0,01 lên 0,03 USD, đầu ra từ 0,04 lên 0,12 USD mỗi triệu token.",
+      "why": "Giá vẫn thấp, nhưng nên cập nhật bảng tính chi phí.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/upstage/solar-mini-4-5",
+      "tags": [
+        "giá"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] DeepSeek: DeepSeek V4.1 Flash 1017 ↑$0.04/↓$0.25 per M tok",
+      "event": "price",
+      "summary": "Đầu ra từ 0,50 xuống 0,25 USD mỗi triệu token.",
+      "why": "Có thể hợp cho tác vụ sinh nhiều chữ, hãy thử chất lượng so với bản 1214.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1017",
+      "tags": [
+        "giá"
+      ]
+    }
+  ],
   "trending_board": {
     "repos": [
       {
@@ -149,11 +366,11 @@
           "agent",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Orca — điều phối cả đội bot AI",
+        "intro": "Orca là ứng dụng mã nguồn mở để bạn chạy và quản lý nhiều trợ lý lập trình AI cùng lúc, dùng chính Claude Code hay Codex của bạn. Một agent có thể chia việc lớn cho các agent phụ làm song song rồi gom kết quả về. Bạn cũng có thể giao việc qua Slack hoặc điện thoại và xem lại những thay đổi AI đã làm.",
+        "for_who": "Dev và quản lý nhóm kỹ thuật muốn giao nhiều việc cho AI cùng lúc mà vẫn kiểm soát được kết quả.",
+        "try_it": "Tải Orca bản desktop hoặc di động và kết nối với Claude Code hay Codex bạn đang dùng.",
+        "caveat": "Bạn cần tự có gói thuê bao hoặc quyền dùng các công cụ AI, và nên xem kỹ quyền truy cập khi để bot làm việc trên mã nguồn hay máy từ xa."
       },
       {
         "repo": "heygen-com/hyperframes",
@@ -179,11 +396,11 @@
           "coding",
           "media"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "HyperFrames — làm video bằng cách ra lệnh",
+        "intro": "Đây là trình biên tập video AI của HeyGen: bạn mô tả video muốn làm, đưa cảnh quay của mình vào hoặc làm lại một video yêu thích, rồi yêu cầu chỉnh từng chỗ như tiêu đề to hơn, cắt nhanh hơn hay đổi phụ đề. Phần lõi là một framework mã nguồn mở, biến trang web (HTML, CSS, JavaScript) và tư liệu media thành video MP4.",
+        "for_who": "Người làm nội dung, marketing và creative muốn dựng video bằng lời nhắc, cùng dev muốn để AI agent tự làm video.",
+        "try_it": "Không rành code thì dùng thử HyperFrames Studio trên trình duyệt với tài khoản HeyGen miễn phí; dev dùng Claude Code, Codex hay Cursor thì chạy `npx skills add heygen-com/hyperframes`.",
+        "caveat": "Framework mở theo giấy phép Apache 2.0, nhưng Studio dùng hệ thống credit và các model video, hình, giọng nói, nhạc cao cấp nằm ở gói Pro 25 USD/tháng."
       },
       {
         "repo": "BitterSecurity/Decepticon",
@@ -208,11 +425,11 @@
         "cats": [
           "agent"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Decepticon — AI agent tấn công thử nghiệm",
+        "intro": "Một AI agent tự hành dành cho \"red team\", tức nhóm đóng vai kẻ tấn công để tìm điểm yếu bảo mật của hệ thống. Bản phát hành hiện tại là công cụ dòng lệnh, chạy các dịch vụ ngay trên máy bạn bằng Docker.",
+        "for_who": "Chuyên gia bảo mật, red team và manager phụ trách an ninh hệ thống muốn tìm hiểu AI được dùng để kiểm thử tấn công ra sao.",
+        "try_it": "Cài Docker và Docker Compose v2, sau đó tải script cài đặt, đọc kỹ rồi mới chạy theo README (hỗ trợ macOS, Linux, Windows).",
+        "caveat": "Chỉ được dùng trên hệ thống mình sở hữu hoặc được cho phép kiểm thử rõ ràng; ứng dụng desktop chưa phát hành và bản viết lại bằng Rust mới ở dạng xem trước."
       },
       {
         "repo": "mksglu/context-mode",
@@ -241,11 +458,11 @@
           "coding",
           "local"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "context-mode — giúp AI đỡ ngợp dữ liệu",
+        "intro": "Khi AI agent viết code đọc file, chạy lệnh hay tải trang web, mọi kết quả thường dồn vào \"bộ nhớ làm việc\" (context window) của nó. Plugin này xử lý các việc đó trong một môi trường cách ly trên máy bạn, lưu kết quả đầy đủ vào cơ sở dữ liệu cục bộ và chỉ đưa cho agent phần nó cần.",
+        "for_who": "Dành cho người thường xuyên dùng Claude Code, Codex, Gemini CLI, Copilot CLI hay các coding agent tương tự.",
+        "try_it": "Cài plugin vào coding agent đang dùng theo hướng dẫn trong README hoặc file install.md.",
+        "caveat": "Plugin miễn phí nhưng theo giấy phép \"source-available\" (xem được mã, nên đọc kỹ điều khoản), còn Context Mode Gateway là dịch vụ riêng cần tài khoản và thuê bao."
       },
       {
         "repo": "pingdotgg/t3code",
@@ -299,11 +516,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Superpowers — quy trình làm việc cho AI code",
+        "intro": "Bộ kỹ năng và phương pháp giúp AI viết code làm việc bài bản hơn thay vì lao vào viết ngay. AI sẽ hỏi rõ mục tiêu, trình bản thiết kế để bạn duyệt, lập kế hoạch, rồi chia việc cho các AI phụ thực hiện và kiểm tra.",
+        "for_who": "Dev và người làm sản phẩm thường giao việc lập trình cho trợ lý AI.",
+        "try_it": "Trong Claude Code, cài plugin Superpowers từ kho plugin chính thức; các công cụ khác có hướng dẫn riêng trong README.",
+        "caveat": "AI có thể tự chạy khá lâu nên cần để ý chi phí sử dụng và vẫn phải xem lại kết quả."
       },
       {
         "repo": "BaaRai/ARTEX",
@@ -327,11 +544,11 @@
           "mcp",
           "local"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "ARTEX — AI tự kiểm thử xâm nhập",
+        "intro": "Đây là nền tảng tự triển khai, dùng nhiều AI agent để kiểm thử xâm nhập, tức là chủ động tìm lỗ hổng bảo mật của một hệ thống. Một agent lập kế hoạch, các agent khác chạy công cụ thật, và mỗi phát hiện có thể đính kèm yêu cầu và phản hồi web đã ghi lại làm bằng chứng. Các hành động tự động phải đi qua quy tắc phạm vi, bước phê duyệt và giới hạn ngân sách.",
+        "for_who": "Dành cho đội bảo mật, dev và nhà nghiên cứu an ninh mạng muốn tự động hóa việc kiểm thử mà vẫn lưu được dấu vết.",
+        "try_it": "Cài bằng Docker theo INSTALL.md (nhớ build thêm các image phụ), mở http://localhost:8787 và dùng API tương thích Anthropic/OpenAI của bạn hoặc Ollama chạy tại máy.",
+        "caveat": "Đây là công cụ tấn công, chỉ được dùng trên hệ thống bạn sở hữu hoặc được phép kiểm thử; dự án là bản cộng đồng tiếp nối, giấy phép AGPL-3.0 có ràng buộc đáng kể khi sửa đổi và cung cấp thành dịch vụ."
       },
       {
         "repo": "hindsightai/hindsight",
@@ -354,11 +571,11 @@
           "agent",
           "rag"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Hindsight — trí nhớ biết học cho agent",
+        "intro": "Đây là hệ thống trí nhớ dài hạn cho các AI agent (trợ lý AI tự làm việc), với mục tiêu giúp chúng học dần theo thời gian chứ không chỉ nhớ lại hội thoại cũ. Về ý tưởng, nó xoay quanh ba việc: lưu thông tin (retain), gọi lại khi cần (recall) và suy ngẫm từ những gì đã biết (reflect).",
+        "for_who": "Dev và đội sản phẩm đang xây chatbot hoặc agent cần nhớ người dùng và công việc qua nhiều phiên.",
+        "try_it": "Cách được khuyến nghị là chạy server bằng Docker, kết nối với một nhà cung cấp LLM (như OpenAI, Anthropic, Gemini) rồi mở giao diện tại localhost:9999.",
+        "caveat": "Tuyên bố \"chính xác nhất\" là của chính dự án, dựa trên benchmark LongMemEval (README nói kết quả của họ đã được đối tác nghiên cứu tái lập độc lập), và bạn nên tính thêm chi phí API cùng việc bảo vệ dữ liệu được ghi nhớ."
       },
       {
         "repo": "NousResearch/hermes-agent",
@@ -384,11 +601,11 @@
           "agent",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Hermes Agent — trợ lý AI lớn dần cùng bạn",
+        "intro": "AI agent của Nous Research có khả năng nhớ sở thích của bạn, tìm lại các cuộc trò chuyện cũ và biến những việc phức tạp thành \"kỹ năng\" để dùng lại. Bạn có thể chạy nó trên laptop hoặc server, nhắn qua Telegram, Slack, WhatsApp và hẹn lịch cho nó tự làm việc định kỳ như gửi báo cáo hằng ngày.",
+        "for_who": "Cá nhân, dev và manager muốn có một trợ lý làm việc lâu dài, tự động hóa các việc lặp lại.",
+        "try_it": "Cách dễ nhất là tải Hermes Desktop cho macOS, Windows hoặc Linux (cũng có bản dòng lệnh), rồi chọn mô hình từ nhà cung cấp bạn muốn hoặc endpoint riêng.",
+        "caveat": "Agent có thể chạy lệnh và làm việc không cần giám sát nên hãy giới hạn quyền truy cập cẩn thận, tính trước chi phí mô hình và kiểm tra lại giấy phép (README ghi MIT nhưng metadata GitHub chưa xác định)."
       },
       {
         "repo": "elementalsouls/Claude-BugHunter",
@@ -412,11 +629,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Claude-BugHunter — AI hỗ trợ săn lỗ hổng",
+        "intro": "Bộ kỹ năng cho Claude Code phục vụ săn lỗi bảo mật và kiểm thử tấn công (red team), tổng hợp kỹ thuật từ các báo cáo lỗ hổng đã công bố. Bạn mô tả thứ đang kiểm thử bằng lời thường, kỹ năng phù hợp sẽ tự được nạp, kèm cả hướng dẫn phân loại và viết báo cáo.",
+        "for_who": "Chuyên gia bảo mật, người săn bug bounty và đội red team được ủy quyền.",
+        "try_it": "Cài dưới dạng plugin ngay trong Claude Code theo README; tài khoản HackerOne là tùy chọn.",
+        "caveat": "Đây là công cụ tấn công, chỉ được dùng trên hệ thống mình sở hữu hoặc được cho phép rõ ràng, nếu không có thể vi phạm pháp luật."
       },
       {
         "repo": "magnitudedev/magnitude",
@@ -438,11 +655,11 @@
         "cats": [
           "local"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Magnitude — chạy mô hình AI lớn tại máy",
+        "intro": "Đây là công cụ mã nguồn mở giúp chạy các mô hình AI mở ngay trên máy Mac hoặc PC của bạn, kể cả mô hình lớn hơn bộ nhớ của máy trong một số trường hợp. Nó chia mô hình ra card đồ họa, RAM và ổ SSD, rồi đoán trước phần nào sắp cần để nạp lên kịp. Công cụ tự cấu hình theo phần cứng và có thể kết nối với các trợ lý AI dạng agent như Codex hay OpenCode.",
+        "for_who": "Cá nhân và dev muốn dùng AI ngay trên máy mình để không tốn phí theo token và không gửi dữ liệu ra ngoài.",
+        "try_it": "Tải bộ cài cho macOS, Windows hoặc Linux theo README; không bắt buộc có GPU vì chạy được chỉ với CPU.",
+        "caveat": "Dự án còn mới, tuyên bố nhanh hơn các công cụ khác là do chính nhóm phát triển đưa ra, và khả năng chạy được mô hình nào vẫn phụ thuộc vào phần cứng của bạn."
       },
       {
         "repo": "Niko1221/Strata",
@@ -464,11 +681,11 @@
         "cats": [
           "local"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Strata — chạy AI lớn trên máy nhà",
+        "intro": "Strata là phần mềm mã nguồn mở, miễn phí, giúp chạy các mô hình AI ngay trên máy tính của bạn để trò chuyện, viết code và làm việc với hình ảnh. Khi bộ nhớ card đồ họa không đủ, nó có thể dùng thêm RAM, và với một số mô hình là cả ổ SSD. README cho biết hỗ trợ phần cứng Intel, AMD, Nvidia và Apple, không cần tài khoản.",
+        "for_who": "Cá nhân, creative và dev muốn dùng AI ngay trên máy riêng.",
+        "try_it": "Cài bằng trình cài đặt một cú nhấp cho Windows, Linux hoặc Mac; nên bắt đầu với gói Qwen4-35B-A3B, chạy được từ card đồ họa 6 GiB hoặc máy Mac 16 GiB.",
+        "caveat": "Dự án còn rất mới, file mô hình nặng (có loại cả trăm GiB) và máy cấu hình thấp sẽ chạy chậm hơn."
       },
       {
         "repo": "DietrichGebert/ponytail",
@@ -492,11 +709,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Ponytail — dạy AI viết code gọn lại",
+        "intro": "Một bộ kỹ năng (skill) gắn vào trợ lý lập trình AI, khiến nó xem lại những gì đã có sẵn và chỉ viết phần thật sự cần, mà không cắt bỏ kiểm tra lỗi hay bảo mật. Nó còn có lệnh để rà soát thay đổi hoặc toàn bộ dự án.",
+        "for_who": "Dev và trưởng nhóm kỹ thuật đang dùng AI agent và thấy code sinh ra quá dài dòng.",
+        "try_it": "Cài vào AI agent bạn đang dùng, chẳng hạn Claude Code; cách cài cụ thể xem README.",
+        "caveat": "Các số liệu tiết kiệm code, thời gian và chi phí là do chính dự án tự đo, kết quả trên dự án của bạn có thể khác."
       },
       {
         "repo": "mattpocock/skills",
@@ -519,11 +736,11 @@
           "agent",
           "skills"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Skills — bộ kỹ năng cho AI viết code",
+        "intro": "Tác giả chia sẻ các \"kỹ năng\" (bản hướng dẫn cho trợ lý AI) mà anh dùng hằng ngày để làm phần mềm nghiêm túc. Chúng nhỏ, dễ sửa, ghép được với nhau và nhằm khắc phục các lỗi thường gặp, chẳng hạn AI làm không đúng ý bạn.",
+        "for_who": "Dev đang dùng Claude Code, Codex, Copilot, Gemini CLI hoặc công cụ tương tự.",
+        "try_it": "Cài dạng plugin hoặc qua skills.sh theo README, rồi chạy `/setup-matt-pocock-skills` một lần cho mỗi dự án.",
+        "caveat": "Đây là cách làm việc theo kinh nghiệm cá nhân của tác giả, bạn có thể cần chỉnh cho hợp với nhóm mình."
       },
       {
         "repo": "langbot-app/LangBot",
@@ -548,11 +765,11 @@
           "rag",
           "local"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "LangBot — đưa trợ lý AI vào nhóm chat",
+        "intro": "Nền tảng mã nguồn mở để gắn bot AI vào Slack, Discord, Telegram, WeChat, Lark và nhiều ứng dụng chat khác. Bot có thể trả lời khách hàng dựa trên tài liệu của bạn, tóm tắt thảo luận, nhắc việc theo lịch hoặc nối với các luồng Dify, n8n có sẵn.",
+        "for_who": "Manager, người quản lý cộng đồng và đội chăm sóc khách hàng muốn có bot ngay trong kênh chat đang dùng.",
+        "try_it": "Nhanh nhất là dùng LangBot Cloud (không cần viết code, gói miễn phí không cần API key riêng), hoặc tải app desktop cho macOS/Windows.",
+        "caveat": "App desktop đang ở bản beta và bot chỉ hoạt động khi máy bạn đang bật."
       },
       {
         "repo": "tt-a1i/archify",
@@ -577,11 +794,11 @@
           "coding",
           "media"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Archify — biến ý tưởng thành sơ đồ tương tác",
+        "intro": "Archify là một kỹ năng (skill) cài thêm cho các trợ lý AI như Claude Code, Codex hay Cursor. Bạn mô tả ý tưởng, tài liệu hoặc kho mã, nó sẽ tạo ra sơ đồ tương tác dạng trang HTML để khám phá, chỉnh sửa và chia sẻ. Ngoài sơ đồ, nó còn làm được trang giải thích một trang, lịch trình du lịch và bản đồ học tập.",
+        "for_who": "Dev, manager và creative thường phải trình bày hệ thống, kế hoạch hay ý tưởng phức tạp cho người khác hiểu.",
+        "try_it": "Xem các demo trực tuyến trước, sau đó cài vào trợ lý AI bạn đang dùng theo hướng dẫn trong README.",
+        "caveat": "Bạn cần có sẵn một trợ lý AI tương thích (có thể phải trả phí), còn các dịch vụ bên thứ ba được quảng cáo trong README do đơn vị khác vận hành nên hãy cân nhắc kỹ trước khi nạp tiền."
       },
       {
         "repo": "mvanhorn/last30days-skill",
@@ -605,11 +822,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "last30days — nắm dư luận 30 ngày qua",
+        "intro": "Đây là kỹ năng cài thêm cho trợ lý AI, giúp tìm một chủ đề cùng lúc trên Reddit, X, YouTube, Hacker News, Polymarket và web. Kết quả được xếp hạng theo mức tương tác thật như lượt bình chọn, thích, xem, rồi AI tổng hợp thành một bản tóm tắt.",
+        "for_who": "Người đi làm, manager hay creative cần biết nhanh người ta đang bàn gì về một người, công ty hoặc xu hướng trước khi họp hay lên ý tưởng.",
+        "try_it": "Cài vào Claude Code, Codex, Cursor, Gemini CLI hoặc công cụ hỗ trợ Agent Skills theo lệnh trong README; Reddit, HN, Polymarket và GitHub dùng được ngay, còn X, YouTube, TikTok cần thiết lập thêm.",
+        "caveat": "Công cụ có thu thập dữ liệu và có thể dùng key hoặc phiên đăng nhập trình duyệt của bạn, nên chỉ dùng với tài khoản, hệ thống mình sở hữu hoặc được phép, đúng điều khoản từng nền tảng; lượt tương tác cao cũng không đảm bảo thông tin đúng."
       },
       {
         "repo": "PurpleDoubleD/locally-uncensored",
@@ -634,11 +851,11 @@
           "local",
           "media"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Locally Uncensored — xưởng AI trên máy bạn",
+        "intro": "Một ứng dụng gộp chat, tạo ảnh, tạo video và trợ lý viết code, ở chế độ local thì mọi thứ chạy ngay trên máy của bạn. Bạn chỉ cần cài đặt, chọn mô hình rồi dùng, không phải gõ lệnh hay chỉnh file cấu hình.",
+        "for_who": "Creative, người đi làm và người tò mò muốn dùng AI trên máy riêng mà không rành kỹ thuật.",
+        "try_it": "Tải bộ cài cho Windows, Linux, macOS (chip Apple Silicon) hoặc Android; chat local cần khoảng 8 GB RAM, tạo ảnh cần card đồ họa 6–8 GB VRAM, video nặng cần từ 12 GB, và không cần tài khoản khi chạy local.",
+        "caveat": "Bản macOS còn beta, dịch vụ đám mây tùy chọn phải trả phí, giấy phép AGPL-3.0 có ràng buộc nếu bạn sửa đổi và phân phối hoặc cung cấp qua mạng, và với công cụ mang tên \"uncensored\" bạn tự chịu trách nhiệm về nội dung tạo ra."
       },
       {
         "repo": "HKUDS/CLI-Anything",
@@ -660,11 +877,11 @@
         "cats": [
           "agent"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "CLI-Anything — giúp AI điều khiển phần mềm",
+        "intro": "Phần lớn phần mềm được làm cho người bấm chuột, còn dự án này tạo thêm \"cửa dòng lệnh\" để trợ lý AI có thể tự thao tác. Cộng đồng đóng góp các bộ lệnh cho nhiều ứng dụng và gom về một kho chung là CLI-Hub để duyệt và cài đặt. Các demo cho thấy AI dùng chúng để làm bản vẽ CAD, cảnh 3D, sơ đồ hay phụ đề.",
+        "for_who": "Dev và người thích tự động hóa muốn AI làm việc trực tiếp trên các phần mềm quen thuộc.",
+        "try_it": "Chạy `pip install cli-anything-hub`, rồi dùng `cli-hub install <tên>` để cài bộ lệnh bạn cần.",
+        "caveat": "Nhiều bộ lệnh do cộng đồng đóng góp, nên kiểm tra và sao lưu dữ liệu trước khi cho AI thao tác trên phần mềm thật."
       },
       {
         "repo": "anthropics/skills",
@@ -714,11 +931,11 @@
           "agent",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Awesome DESIGN.md — mẫu phong cách giao diện",
+        "intro": "Đây là bộ sưu tập các file văn bản mô tả phong cách thiết kế (màu sắc, quy tắc, thành phần) được phân tích từ website của nhiều thương hiệu. Bạn chép một file DESIGN.md vào dự án rồi bảo AI dựng trang theo đó, giúp giao diện đồng nhất hơn. Không cần Figma hay công cụ đặc biệt.",
+        "for_who": "Designer, creative và người làm web bằng AI muốn có điểm xuất phát đẹp và nhất quán.",
+        "try_it": "Chọn một file DESIGN.md, chép vào thư mục gốc dự án và yêu cầu AI \"làm cho tôi một trang theo phong cách này\".",
+        "caveat": "Đây là bản phân tích phong cách của thương hiệu khác, nên tránh sao chép nhận diện của họ cho sản phẩm thương mại."
       },
       {
         "repo": "koala73/worldmonitor",
@@ -742,11 +959,11 @@
           "mcp",
           "skills"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "World Monitor — bản đồ theo dõi thời sự toàn cầu",
+        "intro": "Bảng điều khiển gom tin tức và dữ liệu công khai về địa chính trị, xung đột, hàng hải, hàng không, thị trường, an ninh mạng và khí hậu lên một bản đồ trực tiếp. AI được dùng để tổng hợp tin, còn chức năng chat phân tích nằm ở gói trả phí hoặc bản tự triển khai với mô hình của bạn.",
+        "for_who": "Manager, nhà phân tích và người theo dõi thời sự, chuỗi cung ứng hay rủi ro quốc gia.",
+        "try_it": "Mở bản web miễn phí không cần đăng ký, hoặc tự chạy bằng Docker với khóa LLM riêng hay Ollama.",
+        "caveat": "Nhiều tính năng nâng cao phải trả phí, gói Pro chỉ cấp phép cho cá nhân, và mã nguồn theo giấy phép AGPL-3.0."
       },
       {
         "repo": "RinDig/icm-architect",
@@ -769,11 +986,11 @@
           "agent",
           "skills"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "icm-architect — biến thư mục thành quy trình AI",
+        "intro": "Đây là một \"skill\" (bộ hướng dẫn cài thêm cho trợ lý AI) giúp biến một quy trình, ý tưởng hay thư mục lộn xộn thành không gian làm việc có cấu trúc rõ ràng. Thay vì viết code điều phối nhiều agent, nó dùng thư mục đánh số và file văn bản để AI biết làm bước nào, đọc gì và đang ở đâu. Con người cũng mở ra xem và kiểm tra được từng bước.",
+        "for_who": "Người đi làm, manager và creative đã dùng trợ lý AI như Claude Code, Codex hay Cursor và muốn sắp xếp công việc lặp lại cho gọn.",
+        "try_it": "Chép thư mục icm-architect vào thư mục skills của agent (với Codex là ~/.agents/skills/), các công cụ khác xem bảng cài đặt trong README.",
+        "caveat": "Repo còn mới và chế độ tái cấu trúc có di chuyển file, nên hãy sao lưu trước và đọc kỹ sơ đồ di chuyển rồi mới duyệt."
       },
       {
         "repo": "jingyaogong/minimind",
@@ -851,11 +1068,11 @@
           "media",
           "voice"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "ffmpeg-skill — bảo AI dựng video",
+        "intro": "Bộ công cụ giúp các AI viết code như Claude Code, Cursor, Codex chỉnh video bằng FFmpeg ngay trên máy bạn. Bạn yêu cầu cắt, thêm phụ đề, đổi khung dọc, cân âm lượng hay xuất cho từng nền tảng, AI thực hiện rồi tự kiểm tra kết quả.",
+        "for_who": "Creative và người làm nội dung đã quen dùng trợ lý AI, muốn xử lý các việc dựng lặp đi lặp lại.",
+        "try_it": "Làm theo mục Quick start trong README, chạy bằng FFmpeg trên máy, công cụ không cần cloud hay API key riêng.",
+        "caveat": "Dự án còn rất mới, và trợ lý AI bạn dùng để ra lệnh vẫn có thể cần tài khoản trả phí và gửi dữ liệu lên mạng."
       },
       {
         "repo": "google-labs-code/stitch-skills",
@@ -880,11 +1097,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "stitch-skills — kỹ năng thiết kế với Stitch",
+        "intro": "Thư viện kỹ năng giúp trợ lý AI viết code làm việc với Google Stitch, công cụ thiết kế giao diện của Google. Các kỹ năng được chia thành nhóm thiết kế, xây dựng và tiện ích, kết nối qua máy chủ Stitch MCP.",
+        "for_who": "Designer, dev và người làm sản phẩm đang dùng Stitch cùng các trợ lý như Claude Code, Cursor hay Gemini CLI.",
+        "try_it": "Tạo API key tại stitch.withgoogle.com, thêm máy chủ Stitch MCP vào trợ lý AI, rồi nhờ chính trợ lý cài kỹ năng theo câu lệnh mẫu trong README.",
+        "caveat": "Phải có tài khoản và xác thực với dịch vụ Stitch, và nhớ không đưa API key lên git."
       },
       {
         "repo": "cursor/plugins",
@@ -907,11 +1124,11 @@
           "skills",
           "coding"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Cursor Plugins — kho tiện ích chính thức",
+        "intro": "Kho này chứa quy chuẩn plugin và các plugin chính thức của Cursor, một công cụ lập trình có AI. Các plugin bổ sung khả năng như rà soát code, chia việc cho nhiều agent chạy song song hay lập kế hoạch luyện tập kỹ năng.",
+        "for_who": "Người dùng Cursor, đặc biệt là dev và nhóm muốn chuẩn hóa quy trình làm việc với AI.",
+        "try_it": "Chọn plugin trong danh sách và cài vào Cursor, xem README để biết cách làm.",
+        "caveat": "Thông tin kho không ghi giấy phép, nên kiểm tra trước khi sao chép hoặc dùng lại mã."
       },
       {
         "repo": "unslothai/unsloth",
@@ -937,11 +1154,11 @@
           "voice",
           "train"
         ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
+        "headline": "Unsloth — chạy và huấn luyện AI trên máy",
+        "intro": "Unsloth là ứng dụng giúp bạn chạy các mô hình AI (chữ, ảnh, video, âm thanh) ngay trên máy tính của mình. Nó còn cho phép tinh chỉnh mô hình bằng dữ liệu riêng, ví dụ tạo bộ dữ liệu từ file PDF hay CSV. Ngoài ra còn có tìm kiếm web, hỏi đáp trên tài liệu và để mô hình thao tác với file hay trình duyệt.",
+        "for_who": "Người muốn dùng AI chạy tại máy, cùng dev và nhà nghiên cứu cần tinh chỉnh mô hình.",
+        "try_it": "Tải ứng dụng Unsloth Desktop cho Windows, macOS hoặc Linux; README cho biết có hỗ trợ cả GPU lẫn CPU, còn tốc độ và mô hình chạy được sẽ tùy cấu hình máy.",
+        "caveat": "Cần cẩn trọng khi cho mô hình quyền chạy lệnh, điều khiển máy tính hoặc mở truy cập từ xa, và các con số về tốc độ là do chính dự án công bố."
       },
       {
         "repo": "EL4CTEO/blender-skills",
