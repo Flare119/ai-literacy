@@ -1,0 +1,1381 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T09:50:42.426102+07:00",
+  "weekday": "Friday",
+  "top_story": {
+    "headline": "Hacker đăng bản sửa lỗi giả dưới báo lỗi Claude Code",
+    "summary": "Theo AI Weekly, hacker đã đăng các bản sửa giả bên dưới những báo cáo lỗi của Claude Code. Người đang tìm cách gỡ lỗi là đối tượng dễ làm theo nhất. Phần trích dẫn không nêu quy mô hay số người bị ảnh hưởng.",
+    "why": "Đừng chạy lệnh, tải file hay cài gói chỉ vì một bình luận nói rằng nó sửa được lỗi, và đừng dán nguyên bình luận đó cho agent tự xử lý. Manager nên đặt quy tắc cho team: chỉ áp bản vá từ maintainer hoặc tài liệu chính thức.",
+    "source": "AI Weekly",
+    "url": "https://aiweekly.co/",
+    "tags": [
+      "bảo mật",
+      "Claude Code",
+      "agent viết mã"
+    ]
+  },
+  "quick_hits": [
+    {
+      "headline": "OpenAI sắp dùng lại nội bộ model có agent tổ chức đám cưới",
+      "why": "Cho manager: trước khi cho agent chạy lại sau sự cố, hãy định rõ điều kiện khôi phục, quyền được cấp và ai có nút dừng. Chi tiết mới chỉ thấy qua tiêu đề của Reuters.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/artificial-intelligence/",
+      "tags": [
+        "agent",
+        "an toàn AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "headline": "Bác sĩ lo AI bỏ lời khuyên y khoa khi bệnh nhân phản đối",
+      "why": "Cho cá nhân: nếu bạn cãi lại mà chatbot đổi ý, đó chưa phải bằng chứng là bạn đúng. Với chuyện sức khoẻ, hãy hỏi bác sĩ thay vì ép AI đến khi nó đồng tình.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "tags": [
+        "sức khoẻ",
+        "độ tin cậy"
+      ]
+    },
+    {
+      "headline": "Thinking Machines giới thiệu model tương tác Inkling mới",
+      "why": "Người làm sản phẩm hoặc tò mò về cách con người trò chuyện với AI nên đọc bài gốc và xem demo nếu có. Chưa đủ thông tin để đánh giá chất lượng hay giá.",
+      "source": "Thinking Machines (qua Hacker News)",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "tags": [
+        "model mới",
+        "tương tác"
+      ]
+    },
+    {
+      "headline": "Bài hướng dẫn nhập môn dùng các model mở",
+      "why": "Cho người mới: đây là điểm bắt đầu nếu bạn muốn thử AI ngoài các chatbot quen thuộc. Đây là ghi chép cá nhân, nên đối chiếu với tài liệu chính thức trước khi cài đặt.",
+      "source": "GitHub Gist (qua Hacker News)",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "tags": [
+        "model mở",
+        "nhập môn"
+      ]
+    }
+  ],
+  "production": [
+    {
+      "headline": "Người dùng báo Codex từ chối sáng tác nhạc gốc",
+      "summary": "Một issue trên GitHub của Codex cho biết công cụ này hiện từ chối sáng tác nhạc gốc qua MIDI, ký âm và mã. Đây là phản ánh của người dùng, chưa phải thông báo chính sách từ OpenAI.",
+      "why": "Cho creative: nếu pipeline làm nhạc của bạn đang dựa vào Codex, hãy thử lại ngay và chuẩn bị công cụ thay thế. Một khâu sản xuất phụ thuộc vào một model có thể đứt mà không được báo trước.",
+      "source": "GitHub openai/codex",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "tags": [
+        "âm nhạc",
+        "Codex",
+        "workflow"
+      ]
+    }
+  ],
+  "vietnam": [],
+  "research": [],
+  "business": [
+    {
+      "headline": "Jensen Huang: Nvidia sẽ là công ty model AI tuyến đầu",
+      "summary": "Theo VectorWire, CEO Nvidia nói hãng giờ sẽ làm cả model AI tuyến đầu, không chỉ cung cấp chip. Phần dữ liệu hôm nay chỉ có tiêu đề, chưa có lộ trình hay sản phẩm cụ thể.",
+      "why": "Founder nên tính đến khả năng nhà cung cấp hạ tầng trở thành đối thủ ở tầng model trong 1-3 năm tới. Giữ kiến trúc đổi được model và đừng khoá cả sản phẩm vào một nhà cung cấp.",
+      "source": "VectorWire (qua Hacker News)",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "tags": [
+        "Nvidia",
+        "cạnh tranh",
+        "hạ tầng"
+      ]
+    }
+  ],
+  "society": [
+    {
+      "headline": "Phe ủng hộ AI mã nguồn mở tập hợp để vận động Washington",
+      "summary": "Semafor cho biết những bên ủng hộ AI mã nguồn mở đang tổ chức lực lượng cho cuộc đấu chính sách tại Mỹ.",
+      "why": "Luật Mỹ có thể ảnh hưởng đến việc model mở nào được phát hành và theo điều kiện gì, kể cả với người dùng ở Việt Nam. Doanh nghiệp tự host model nên theo dõi, và nhớ rằng mỗi phe vận động đều có lợi ích riêng.",
+      "source": "Semafor",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "tags": [
+        "chính sách",
+        "mã nguồn mở"
+      ]
+    }
+  ],
+  "opensource": [
+    {
+      "headline": "n8n: tự động hoá quy trình bằng kéo thả, có sẵn AI",
+      "why": "Cho manager: hợp để tự động hoá việc lặp lại với hơn 400 tích hợp và có thể tự host. Giấy phép là fair-code, nên đọc điều khoản trước khi dùng để bán dịch vụ.",
+      "source": "GitHub",
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": "215433"
+    },
+    {
+      "headline": "Dify: dựng quy trình agent và RAG trong một workspace",
+      "why": "Team muốn làm trợ lý hỏi đáp trên tài liệu nội bộ có thể thử nghiệm ở đây rồi đưa lên VPC hoặc máy chủ riêng.",
+      "source": "GitHub",
+      "url": "https://github.com/langgenius/dify",
+      "stars": "163678"
+    },
+    {
+      "headline": "Open WebUI: giao diện chat cho Ollama và OpenAI API",
+      "why": "Cho cá nhân và nhóm nhỏ: một giao diện dùng chung cho cả model chạy trên máy lẫn model qua API.",
+      "source": "GitHub",
+      "url": "https://github.com/open-webui/open-webui",
+      "stars": "161991"
+    },
+    {
+      "headline": "OpenClaw: trợ lý AI làm việc thật trên nhiều hệ điều hành",
+      "why": "Agent thao tác trực tiếp trên máy cần được giới hạn quyền. Hãy thử trên máy hoặc tài khoản tách riêng, không chứa dữ liệu nhạy cảm.",
+      "source": "GitHub",
+      "url": "https://github.com/openclaw/openclaw",
+      "stars": "396751"
+    },
+    {
+      "headline": "Superpowers: bộ skill và phương pháp làm phần mềm cùng agent",
+      "why": "Trưởng nhóm kỹ thuật có thể tham khảo để chuẩn hoá cách cả team giao việc cho agent, thay vì mỗi người một kiểu.",
+      "source": "GitHub",
+      "url": "https://github.com/obra/superpowers",
+      "stars": "343356"
+    },
+    {
+      "headline": "Firecrawl: công cụ nối agent với dữ liệu trên web",
+      "why": "Hữu ích khi agent cần đọc web để nghiên cứu thị trường hoặc làm nội dung. Vẫn phải kiểm tra bản quyền và điều khoản của trang được lấy dữ liệu.",
+      "source": "GitHub",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": "223770"
+    }
+  ],
+  "model_updates": [
+    {
+      "headline": "[OpenRouter NEW] Tencent: Hy4.1 flash",
+      "event": "new",
+      "summary": "Model suy luận đa phương thức, trọng số mở, 12B tham số hoạt động, nhận chữ và ảnh, ngữ cảnh 1M token. Giá $0.04/$0.14 mỗi triệu token.",
+      "why": "Đáng thử cho tác vụ khối lượng lớn, tài liệu dài, cần chi phí thấp.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/tencent/hy4.1-flash",
+      "tags": [
+        "Tencent",
+        "model mới"
+      ]
+    },
+    {
+      "headline": "[OpenRouter DEPRECATED] Thinking Machines: Inkling Small",
+      "event": "deprecated",
+      "summary": "thinkingmachines/inkling-small không còn trên OpenRouter.",
+      "why": "Đổi sang model khác ngay nếu ứng dụng còn gọi ID này.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/thinkingmachines/inkling-small",
+      "tags": [
+        "ngừng cung cấp"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] NVIDIA: Nemotron 3 Ultra",
+      "event": "price",
+      "summary": "Đầu vào $0.25 → $0.30, đầu ra $2.00 → $1.20 mỗi triệu token.",
+      "why": "Rẻ hơn cho tác vụ sinh nhiều chữ, đắt hơn chút nếu chủ yếu nạp ngữ cảnh.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/nvidia/nemotron-3-ultra-550b-a55b",
+      "tags": [
+        "NVIDIA",
+        "giá"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Amazon Ergo (batch)",
+      "event": "price",
+      "summary": "Đầu vào $0.49 → $0.50, đầu ra $1.47 → $1.37 mỗi triệu token.",
+      "why": "Thay đổi nhỏ, có lợi cho job batch có đầu ra dài.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/amazon/ergo-1.0:batch",
+      "tags": [
+        "Amazon",
+        "giá"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Meta: Llama 3.1 8B Instruct",
+      "event": "price",
+      "summary": "Đầu vào $0.05 → $0.02, đầu ra $0.08 → $0.04 mỗi triệu token.",
+      "why": "Giảm ít nhất một nửa, đáng cân nhắc cho phân loại và tác vụ đơn giản.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/meta-llama/llama-3.1-8b-instruct",
+      "tags": [
+        "Meta",
+        "giá giảm"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] MoonshotAI: Kimi Latest (TEE)",
+      "event": "price",
+      "summary": "Đầu vào $1.85 → $2.30, đầu ra $9.50 → $12.00 mỗi triệu token.",
+      "why": "Tăng khoảng 25%, cần tính lại ngân sách hoặc so với model khác.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/~moonshotai/kimi-latest:tee",
+      "tags": [
+        "Moonshot",
+        "giá tăng"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Z.ai: GLM 5.3",
+      "event": "price",
+      "summary": "Đầu vào $0.08 → $0.45, đầu ra $1.55 → $2.00 mỗi triệu token.",
+      "why": "Giá đầu vào tăng hơn 5 lần, kiểm tra ngay các luồng nạp ngữ cảnh dài.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/z-ai/glm-5.3",
+      "tags": [
+        "Z.ai",
+        "giá tăng"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] DeepSeek: V4.1 Flash 1214 (batch)",
+      "event": "price",
+      "summary": "Đầu vào $0.04 → $0.02, đầu ra $0.13 → $0.15 mỗi triệu token.",
+      "why": "Lợi cho job đầu vào lớn, kém lợi hơn nếu đầu ra chiếm phần chính.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1214:batch",
+      "tags": [
+        "DeepSeek",
+        "giá"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] MoonshotAI: Kimi K3 (TEE)",
+      "event": "price",
+      "summary": "Đầu vào $1.85 → $2.30, đầu ra $9.50 → $12.00 mỗi triệu token.",
+      "why": "Người cần chạy trong TEE nên tính lại chi phí trước khi mở rộng.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/moonshotai/kimi-k3:tee",
+      "tags": [
+        "Moonshot",
+        "giá tăng"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Tencent: Hy4 flash",
+      "event": "price",
+      "summary": "Đầu vào $0.07 → $0.04, đầu ra $0.28 → $0.14 mỗi triệu token.",
+      "why": "Giá nay ngang Hy4.1 flash, nên chạy thử cả hai trên cùng bộ dữ liệu rồi chọn.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/tencent/hy4-flash",
+      "tags": [
+        "Tencent",
+        "giá giảm"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] DeepSeek: V4.1 Flash 1214",
+      "event": "price",
+      "summary": "Giá giảm rất nhẹ, làm tròn vẫn là $0.01 đầu vào và $0.12 đầu ra mỗi triệu token.",
+      "why": "Gần như không ảnh hưởng ngân sách, chưa cần thay đổi gì.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1214",
+      "tags": [
+        "DeepSeek",
+        "giá"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] DeepSeek: DeepSeek Flash Latest",
+      "event": "price",
+      "summary": "Giá giảm rất nhẹ, làm tròn vẫn là $0.01 đầu vào và $0.12 đầu ra mỗi triệu token.",
+      "why": "Không cần hành động. Nếu cần kết quả ổn định, hãy ghim phiên bản thay vì dùng alias Latest.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/~deepseek/deepseek-flash-latest",
+      "tags": [
+        "DeepSeek",
+        "giá"
+      ]
+    }
+  ],
+  "trending_board": {
+    "repos": [
+      {
+        "repo": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "license": "MIT",
+        "created_at": "2026-03-17",
+        "stars_total": 211137,
+        "gained": {
+          "day": 3035,
+          "month": 75633
+        },
+        "rank": {
+          "day": 6,
+          "month": 4
+        },
+        "pct": {
+          "day": 1.5,
+          "month": 55.8
+        },
+        "cats": [
+          "agent",
+          "coding"
+        ],
+        "headline": "Orca — điều phối cả đội agent AI",
+        "intro": "Môi trường làm việc mã nguồn mở để chạy nhiều agent lập trình cùng lúc bằng chính tài khoản Claude Code hay Codex của bạn. Bạn có thể giao việc qua Slack hoặc điện thoại, để một agent chia việc cho các agent khác, rồi vào xem và góp ý kết quả.",
+        "for_who": "Dev và trưởng nhóm kỹ thuật đang quản lý nhiều việc giao cho AI song song.",
+        "try_it": "Tải bản desktop Orca và kết nối agent bạn đang dùng; có thêm ứng dụng iOS và Android.",
+        "caveat": "Chạy nhiều agent có thể tốn hạn mức nhanh, và cần kiểm soát kỹ quyền truy cập vào mã nguồn, máy từ xa và các công cụ được kết nối."
+      },
+      {
+        "repo": "pingdotgg/t3code",
+        "url": "https://github.com/pingdotgg/t3code",
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "language": "TypeScript",
+        "license": "MIT",
+        "created_at": "2026-02-08",
+        "stars_total": 111105,
+        "gained": {
+          "day": 1051,
+          "month": 35219
+        },
+        "rank": {
+          "day": 14,
+          "month": 15
+        },
+        "pct": {
+          "day": 1.0,
+          "month": 46.4
+        },
+        "cats": [
+          "agent",
+          "coding"
+        ],
+        "headline": "T3 Code — điều khiển agent từ điện thoại",
+        "intro": "Một giao diện chung mã nguồn mở cho các agent lập trình đang chạy trên máy bạn, như Claude Code hay Codex. Bạn có thể bắt đầu việc ở bàn làm việc rồi duyệt bước tiếp theo trên điện thoại, dùng chính gói thuê bao đã đăng nhập.",
+        "for_who": "Dev dùng nhiều agent và muốn theo dõi công việc khi rời máy tính.",
+        "try_it": "Sau khi đã cài và đăng nhập một agent, chạy `npx t3@latest` để dùng thử hoặc tải bản desktop.",
+        "caveat": "Bản thân T3 Code không kèm lượt dùng AI, và khi bật truy cập từ xa bạn cần bảo vệ kỹ máy của mình."
+      },
+      {
+        "repo": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2026-07-21",
+        "stars_total": 12393,
+        "gained": {
+          "day": 1669
+        },
+        "rank": {
+          "day": 4
+        },
+        "pct": {
+          "day": 15.6
+        },
+        "cats": [
+          "agent"
+        ],
+        "headline": "NOCA — thử nghiệm agent điều khiển máy tính",
+        "intro": "Bộ công cụ thử nghiệm của NVIDIA để nghiên cứu cách AI agent thao tác trên ứng dụng, trình duyệt và terminal một cách an toàn. Agent chạy trong môi trường cách ly, điều khiển một máy đích riêng, và ghi lại hành động để bạn kiểm tra.",
+        "for_who": "Nhà nghiên cứu, dev và đội bảo mật muốn đánh giá agent điều khiển máy tính.",
+        "try_it": "Làm theo Quick Start trong tài liệu; cần chuẩn bị máy đích riêng, môi trường NVIDIA OpenShell và mô hình AI.",
+        "caveat": "Đây là công cụ nghiên cứu còn thử nghiệm, chỉ chạy trên hệ thống bạn sở hữu hoặc được phép sử dụng."
+      },
+      {
+        "repo": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2025-12-23",
+        "stars_total": 10181,
+        "gained": {
+          "day": 986,
+          "week": 3416
+        },
+        "rank": {
+          "day": 7,
+          "week": 5
+        },
+        "pct": {
+          "day": 10.7,
+          "week": 50.5
+        },
+        "cats": [
+          "coding"
+        ],
+        "headline": "Reverse API Engineer — biến website thành API",
+        "intro": "Bạn đưa một trang web và mục tiêu cần lấy dữ liệu, rồi tự duyệt hoặc để AI agent duyệt trang. Công cụ ghi lại lưu lượng mạng, sau đó mô hình AI đọc và viết sẵn đoạn mã gọi đúng các API mà trang đang dùng.",
+        "for_who": "Dev và người làm dữ liệu cần tự động hóa việc lấy thông tin từ web.",
+        "try_it": "Cài CLI theo README và cấu hình một mô hình AI; hỗ trợ Linux, Mac Apple Silicon và Windows 64-bit.",
+        "caveat": "Chỉ dùng trên hệ thống bạn sở hữu hoặc được phép; hãy kiểm tra điều khoản của trang web và bảo vệ file ghi lưu lượng vì có thể chứa thông tin đăng nhập."
+      },
+      {
+        "repo": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "license": "MIT",
+        "created_at": "2026-09-28",
+        "stars_total": 12386,
+        "gained": {
+          "week": 9476
+        },
+        "rank": {
+          "week": 1
+        },
+        "pct": {
+          "week": 325.6
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding",
+          "media"
+        ],
+        "headline": "Cinetic — dựng video ra mắt bằng AI",
+        "intro": "Đây là bộ kỹ năng motion design cho các trợ lý lập trình AI như Claude Code hay Codex. Bạn mô tả yêu cầu cho video ra mắt sản phẩm, demo tính năng hay video giải thích, nó hỗ trợ viết kịch bản, làm chuyển động, cắt theo nhạc và kiểm tra bản xuất. Bạn nhận cả video lẫn mã nguồn để chỉnh sửa về sau.",
+        "for_who": "Creative, marketer và dev muốn làm video giới thiệu sản phẩm mà vẫn sửa được từng chi tiết.",
+        "try_it": "Cài skill Cinetic Studio vào Claude Code hoặc Codex theo README; bộ công cụ dựng trên máy cần Python 3.10+ và FFmpeg.",
+        "caveat": "Không phải ứng dụng kéo-thả: bạn cần có sẵn một trợ lý lập trình AI và quen chạy vài lệnh."
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2025-11-30",
+        "stars_total": 170231,
+        "gained": {
+          "day": 1251
+        },
+        "rank": {
+          "day": 1
+        },
+        "pct": {
+          "day": 0.7
+        },
+        "cats": [
+          "skills",
+          "coding"
+        ],
+        "headline": "UI UX Pro Max — gu thiết kế cho AI",
+        "intro": "Skill bổ sung kiến thức thiết kế giao diện cho trợ lý lập trình AI. Nó phân tích yêu cầu dự án rồi đề xuất một hệ thống thiết kế gồm bố cục, phong cách, màu sắc, kiểu chữ và những lỗi nên tránh theo từng ngành.",
+        "for_who": "Designer, creative và dev muốn giao diện do AI tạo ra chỉn chu, hợp ngành hơn.",
+        "try_it": "Xem README (có bản tiếng Việt) để cài vào trợ lý AI bạn đang dùng.",
+        "caveat": "Gợi ý dựa trên quy tắc có sẵn, vẫn cần người có mắt thẩm mỹ duyệt lại và thử với người dùng thật."
+      },
+      {
+        "repo": "BaaRai/ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "language": "Go",
+        "license": "AGPL-3.0",
+        "created_at": "2026-10-08",
+        "stars_total": 51760,
+        "gained": {
+          "month": 33170
+        },
+        "rank": {
+          "month": 1
+        },
+        "pct": {
+          "month": 178.4
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "local"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "license": "MIT",
+        "created_at": "2024-12-09",
+        "stars_total": 14227,
+        "gained": {
+          "day": 373,
+          "week": 3757
+        },
+        "rank": {
+          "day": 12,
+          "week": 3
+        },
+        "pct": {
+          "day": 2.7,
+          "week": 35.9
+        },
+        "cats": [
+          "mcp",
+          "local",
+          "voice"
+        ],
+        "headline": "anarlog — sổ ghi chú họp riêng tư",
+        "intro": "Ứng dụng ghi chú cuộc họp mã nguồn mở, là một lựa chọn thay thế Granola. Nó nghe âm thanh ngay trên thiết bị của bạn nên không cần cho bot vào phòng họp, có thể chép lời tại máy và lưu ghi chú trong cơ sở dữ liệu cục bộ.",
+        "for_who": "Người đi làm và manager họp nhiều, quan tâm đến quyền riêng tư dữ liệu.",
+        "try_it": "Trên macOS 15 trở lên, chạy `brew install --cask anarlog` hoặc tải từ anarlog.so/download; cũng có bản cho Windows và Linux.",
+        "caveat": "Bản Windows và Linux còn beta, khả năng chép lời tùy cấu hình máy, và bạn nên xin phép người dự họp trước khi ghi âm."
+      },
+      {
+        "repo": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "description": "Public repository for Agent Skills",
+        "language": "Python",
+        "license": "",
+        "created_at": "2025-09-22",
+        "stars_total": 211940,
+        "gained": {
+          "day": 414,
+          "month": 12436
+        },
+        "rank": {
+          "day": 13,
+          "month": 17
+        },
+        "pct": {
+          "day": 0.2,
+          "month": 6.2
+        },
+        "cats": [
+          "agent",
+          "skills"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "elementalsouls/Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-05-05",
+        "stars_total": 40778,
+        "gained": {
+          "month": 20419
+        },
+        "rank": {
+          "month": 9
+        },
+        "pct": {
+          "month": 100.3
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "VoltAgent/awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": "",
+        "license": "MIT",
+        "created_at": "2026-03-31",
+        "stars_total": 145870,
+        "gained": {
+          "month": 17222
+        },
+        "rank": {
+          "month": 7
+        },
+        "pct": {
+          "month": 13.4
+        },
+        "cats": [
+          "agent",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "google-gemini/demolab",
+        "url": "https://github.com/google-gemini/demolab",
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "license": "Apache-2.0",
+        "created_at": "2026-10-20",
+        "stars_total": 9483,
+        "gained": {
+          "day": 560
+        },
+        "rank": {
+          "day": 2
+        },
+        "pct": {
+          "day": 6.3
+        },
+        "cats": [
+          "skills"
+        ],
+        "headline": "Gemini DemoLab — skill làm demo sáng tạo",
+        "intro": "Kho skill từ đội ngũ Gemini để agent thiết kế và dựng ứng dụng, giao diện web và demo tương tác. Trong đó có skill nghiên cứu chuyên sâu kèm trích nguồn, thiết kế giao diện, làm trang kể chuyện cuộn theo chiều sâu và vẽ biểu đồ minh họa.",
+        "for_who": "Creative, designer và dev muốn thử khả năng sáng tạo của Gemini.",
+        "try_it": "Chọn một skill và cài vào trợ lý lập trình của bạn theo README.",
+        "caveat": "Các skill được tinh chỉnh cho mô hình Gemini và những kết quả so sánh là do chính nhóm phát triển công bố."
+      },
+      {
+        "repo": "shanraisshan/claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "license": "MIT",
+        "created_at": "2025-10-31",
+        "stars_total": 75704,
+        "gained": {
+          "week": 3798
+        },
+        "rank": {
+          "week": 4
+        },
+        "pct": {
+          "week": 5.3
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "Claude Code Best Practice — cẩm nang dùng Claude",
+        "intro": "Kho tổng hợp kinh nghiệm dùng Claude Code, từ kiểu làm \"vibe coding\" tùy hứng đến cách giao việc cho agent bài bản hơn. Nội dung giải thích các khái niệm như subagent, lệnh, skill, hook, bộ nhớ và MCP, kèm vị trí cấu hình của chúng.",
+        "for_who": "Người đang dùng hoặc tìm hiểu Claude Code và muốn khai thác nó có hệ thống.",
+        "try_it": "Đọc ngay trên GitHub, bắt đầu từ mục \"How to Use\"; muốn thực hành thì cần có Claude Code.",
+        "caveat": "Tài liệu xoay quanh một công cụ thay đổi nhanh, nên hãy đối chiếu với tài liệu chính thức khi thấy khác."
+      },
+      {
+        "repo": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "license": "",
+        "created_at": "2026-03-04",
+        "stars_total": 13083,
+        "gained": {
+          "week": 2416,
+          "month": 4845
+        },
+        "rank": {
+          "week": 7,
+          "month": 3
+        },
+        "pct": {
+          "week": 22.6,
+          "month": 58.8
+        },
+        "cats": [
+          "skills"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-01-23",
+        "stars_total": 87385,
+        "gained": {
+          "month": 13821
+        },
+        "rank": {
+          "month": 6
+        },
+        "pct": {
+          "month": 18.8
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "google-gemini/gemini-skills",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2026-02-06",
+        "stars_total": 8065,
+        "gained": {
+          "week": 2406,
+          "month": 3352
+        },
+        "rank": {
+          "week": 6,
+          "month": 8
+        },
+        "pct": {
+          "week": 42.5,
+          "month": 71.1
+        },
+        "cats": [
+          "agent",
+          "skills"
+        ],
+        "headline": "Gemini Skills — giúp agent viết đúng API",
+        "intro": "Mô hình AI chỉ biết kiến thức đến thời điểm được huấn luyện, trong khi thư viện và cách dùng API thay đổi liên tục. Repo này cung cấp các skill bổ sung ngữ cảnh mới để agent xây ứng dụng với Gemini API chính xác hơn, từ chat, tạo ảnh đến tìm kiếm tài liệu và hội thoại thời gian thực.",
+        "for_who": "Dev đang xây ứng dụng dùng Gemini API.",
+        "try_it": "Cài skill theo README vào agent của bạn; để gọi Gemini API thì cần thông tin truy cập API.",
+        "caveat": "Chỉ hữu ích nếu bạn dùng hệ sinh thái Gemini, và số liệu hiệu quả trong README là do chính nhóm phát triển đánh giá."
+      },
+      {
+        "repo": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-01-14",
+        "stars_total": 54928,
+        "gained": {
+          "week": 3231
+        },
+        "rank": {
+          "week": 10
+        },
+        "pct": {
+          "week": 6.2
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "skills",
+          "coding",
+          "local"
+        ],
+        "headline": "Agentic Awesome Skills — kho skill cho agent",
+        "intro": "Thư viện hàng nghìn skill cài được cho các trợ lý lập trình AI. Mỗi skill là một file hướng dẫn giúp agent làm một loại việc theo cách lặp lại được, ví dụ rà soát mã, lập kế hoạch chuyển đổi cơ sở dữ liệu hay viết nội dung marketing.",
+        "for_who": "Người dùng Claude Code, Codex, Cursor hoặc Gemini CLI muốn có sẵn quy trình cho nhiều loại việc.",
+        "try_it": "Duyệt danh mục theo chủ đề trên GitHub rồi cài riêng từng skill bạn cần bằng GitHub CLI.",
+        "caveat": "Có skill được nhập từ bên thứ ba với điều khoản riêng, nên hãy đọc nội dung trước khi cho agent dùng."
+      },
+      {
+        "repo": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-04-01",
+        "stars_total": 43467,
+        "gained": {
+          "week": 3183
+        },
+        "rank": {
+          "week": 9
+        },
+        "pct": {
+          "week": 7.9
+        },
+        "cats": [
+          "agent",
+          "mcp"
+        ],
+        "headline": "Vibe-Trading — trợ lý AI nghiên cứu giao dịch",
+        "intro": "Dự án AI agent phục vụ nghiên cứu và giao dịch tài chính. Theo README, bạn có thể trò chuyện để xem biểu đồ, đọc tin thị trường, so sánh chiến lược và kiểm thử chúng trên dữ liệu quá khứ (backtest).",
+        "for_who": "Nhà đầu tư cá nhân thích tìm tòi, dev và người nghiên cứu tài chính định lượng.",
+        "try_it": "Xem README, mục Demo và Quick Start.",
+        "caveat": "Đây không phải lời khuyên đầu tư; kết quả backtest không bảo đảm lợi nhuận, và hãy thận trọng khi dùng với tiền thật."
+      },
+      {
+        "repo": "lemomo-ai/lemo-opuscar",
+        "url": "https://github.com/lemomo-ai/lemo-opuscar",
+        "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+        "language": "JavaScript",
+        "license": "NOASSERTION",
+        "created_at": "2026-09-26",
+        "stars_total": 33019,
+        "gained": {
+          "month": 12470
+        },
+        "rank": {
+          "month": 18
+        },
+        "pct": {
+          "month": 60.7
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding",
+          "media",
+          "voice"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "license": "Apache-2.0",
+        "created_at": "2026-05-18",
+        "stars_total": 60895,
+        "gained": {
+          "day": 444
+        },
+        "rank": {
+          "day": 10
+        },
+        "pct": {
+          "day": 0.7
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "earendil-works/pi",
+        "url": "https://github.com/earendil-works/pi",
+        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "language": "TypeScript",
+        "license": "MIT",
+        "created_at": "2025-08-09",
+        "stars_total": 129447,
+        "gained": {
+          "day": 422
+        },
+        "rank": {
+          "day": 5
+        },
+        "pct": {
+          "day": 0.3
+        },
+        "cats": [
+          "agent",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "license": "NOASSERTION",
+        "created_at": "2026-02-23",
+        "stars_total": 44352,
+        "gained": {
+          "month": 10117
+        },
+        "rank": {
+          "month": 11
+        },
+        "pct": {
+          "month": 29.6
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "skills",
+          "coding",
+          "local"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-02-20",
+        "stars_total": 17073,
+        "gained": {
+          "day": 361
+        },
+        "rank": {
+          "day": 17
+        },
+        "pct": {
+          "day": 2.2
+        },
+        "cats": [
+          "agent",
+          "mcp"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "description": "the LLM vulnerability scanner",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2023-05-10",
+        "stars_total": 13027,
+        "gained": {
+          "week": 2487
+        },
+        "rank": {
+          "week": 15
+        },
+        "pct": {
+          "week": 23.6
+        },
+        "cats": [],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "cursor/plugins",
+        "url": "https://github.com/cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "license": "",
+        "created_at": "2026-01-23",
+        "stars_total": 27593,
+        "gained": {
+          "month": 8651
+        },
+        "rank": {
+          "month": 12
+        },
+        "pct": {
+          "month": 45.7
+        },
+        "cats": [
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "0x4m4/hexstrike-ai",
+        "url": "https://github.com/0x4m4/hexstrike-ai",
+        "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capa",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2025-07-10",
+        "stars_total": 16732,
+        "gained": {
+          "week": 2115
+        },
+        "rank": {
+          "week": 11
+        },
+        "pct": {
+          "week": 14.5
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "license": "MIT",
+        "created_at": "2025-02-27",
+        "stars_total": 12710,
+        "gained": {
+          "week": 2094
+        },
+        "rank": {
+          "week": 2
+        },
+        "pct": {
+          "week": 19.7
+        },
+        "cats": [
+          "coding",
+          "local",
+          "train"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, S",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2022-12-07",
+        "stars_total": 26941,
+        "gained": {
+          "month": 7830
+        },
+        "rank": {
+          "month": 5
+        },
+        "pct": {
+          "month": 41.0
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "rag",
+          "local"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "google/skills",
+        "url": "https://github.com/google/skills",
+        "description": "Agent Skills for Google products and technologies",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2026-03-31",
+        "stars_total": 27486,
+        "gained": {
+          "day": 267
+        },
+        "rank": {
+          "day": 3
+        },
+        "pct": {
+          "day": 1.0
+        },
+        "cats": [
+          "agent",
+          "skills"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "google-labs-code/stitch-skills",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "created_at": "2026-01-16",
+        "stars_total": 18938,
+        "gained": {
+          "month": 6526
+        },
+        "rank": {
+          "month": 16
+        },
+        "pct": {
+          "month": 52.6
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "MengTo/Skills",
+        "url": "https://github.com/MengTo/Skills",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "language": "HTML",
+        "license": "MIT",
+        "created_at": "2026-02-03",
+        "stars_total": 13913,
+        "gained": {
+          "month": 5720
+        },
+        "rank": {
+          "month": 10
+        },
+        "pct": {
+          "month": 69.8
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "pydantic/monty",
+        "url": "https://github.com/pydantic/monty",
+        "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+        "language": "Rust",
+        "license": "MIT",
+        "created_at": "2023-05-28",
+        "stars_total": 9892,
+        "gained": {
+          "day": 118
+        },
+        "rank": {
+          "day": 16
+        },
+        "pct": {
+          "day": 1.2
+        },
+        "cats": [],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "BerriAI/litellm",
+        "url": "https://github.com/BerriAI/litellm",
+        "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+        "language": "Python",
+        "license": "NOASSERTION",
+        "created_at": "2023-07-27",
+        "stars_total": 65800,
+        "gained": {
+          "day": 75
+        },
+        "rank": {
+          "day": 11
+        },
+        "pct": {
+          "day": 0.1
+        },
+        "cats": [
+          "mcp",
+          "local"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "wondelai/skills",
+        "url": "https://github.com/wondelai/skills",
+        "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+        "language": "Shell",
+        "license": "MIT",
+        "created_at": "2026-01-29",
+        "stars_total": 3867,
+        "gained": {
+          "month": 1041
+        },
+        "rank": {
+          "month": 14
+        },
+        "pct": {
+          "month": 36.8
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "hacksider/Deep-Live-Cam",
+        "url": "https://github.com/hacksider/Deep-Live-Cam",
+        "description": "real time face swap and one-click video deepfake with only a single image",
+        "language": "Python",
+        "license": "AGPL-3.0",
+        "created_at": "2023-09-24",
+        "stars_total": 101998,
+        "gained": {
+          "day": 450
+        },
+        "rank": {
+          "day": 9
+        },
+        "pct": {
+          "day": 0.4
+        },
+        "cats": [
+          "media"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "thesysdev/openui",
+        "url": "https://github.com/thesysdev/openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "license": "MIT",
+        "created_at": "2024-12-02",
+        "stars_total": 25331,
+        "gained": {
+          "month": 9800
+        },
+        "rank": {
+          "month": 13
+        },
+        "pct": {
+          "month": 63.1
+        },
+        "cats": [
+          "agent"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "f/prompts.chat",
+        "url": "https://github.com/f/prompts.chat",
+        "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+        "language": "MDX",
+        "license": "NOASSERTION",
+        "created_at": "2022-12-05",
+        "stars_total": 181200,
+        "gained": {
+          "day": 127
+        },
+        "rank": {
+          "day": 8
+        },
+        "pct": {
+          "day": 0.1
+        },
+        "cats": [],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      }
+    ],
+    "cats": [
+      {
+        "key": "agent",
+        "label": "Agent"
+      },
+      {
+        "key": "mcp",
+        "label": "MCP"
+      },
+      {
+        "key": "skills",
+        "label": "Skills / Plugin"
+      },
+      {
+        "key": "coding",
+        "label": "Coding agent"
+      },
+      {
+        "key": "rag",
+        "label": "RAG / Memory"
+      },
+      {
+        "key": "local",
+        "label": "Chạy local"
+      },
+      {
+        "key": "media",
+        "label": "Ảnh / Video"
+      },
+      {
+        "key": "voice",
+        "label": "Giọng nói"
+      },
+      {
+        "key": "train",
+        "label": "Train / Fine-tune"
+      }
+    ],
+    "agentic": [
+      "agent",
+      "coding",
+      "mcp"
+    ]
+  },
+  "insight": null,
+  "sources_count": {
+    "raw": 159,
+    "brave": 51,
+    "reddit": 0,
+    "hackernews": 8,
+    "rss": 34,
+    "huggingface": 8,
+    "github": 10,
+    "openrouter": 12
+  }
+}
