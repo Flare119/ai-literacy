@@ -3,23 +3,23 @@
   "updated_at": "2026-12-25T09:50:42.426102+07:00",
   "weekday": "Friday",
   "top_story": {
-    "headline": "Hacker đăng bản sửa lỗi giả dưới báo lỗi Claude Code",
-    "summary": "Theo AI Weekly, hacker đã đăng các bản sửa giả bên dưới những báo cáo lỗi của Claude Code. Người đang tìm cách gỡ lỗi là đối tượng dễ làm theo nhất. Phần trích dẫn không nêu quy mô hay số người bị ảnh hưởng.",
+    "headline": "Hacker trả lời báo lỗi Claude Code, Codex bằng bản sửa cài mã độc",
+    "summary": "Theo AI Weekly, một nhà nghiên cứu đếm được 50 bình luận độc từ 36 tài khoản, nằm trong 45 kho mã trên GitHub. Mỗi bình luận được viết riêng cho lỗi mà nó trả lời, có trích lại thông báo lỗi của người hỏi. Có vẻ một lập trình viên đã chạy lệnh rồi trả lời rằng cách đó hiệu quả.",
     "why": "Đừng chạy lệnh, tải file hay cài gói chỉ vì một bình luận nói rằng nó sửa được lỗi, và đừng dán nguyên bình luận đó cho agent tự xử lý. Manager nên đặt quy tắc cho team: chỉ áp bản vá từ maintainer hoặc tài liệu chính thức.",
     "source": "AI Weekly",
-    "url": "https://aiweekly.co/",
+    "url": "https://aiweekly.co/issues/google-will-publish-software-flaws-after-60-days-fixed-or",
     "tags": [
       "bảo mật",
       "Claude Code",
-      "agent viết mã"
+      "Codex"
     ]
   },
   "quick_hits": [
     {
-      "headline": "OpenAI sắp dùng lại nội bộ model có agent tổ chức đám cưới",
-      "why": "Cho manager: trước khi cho agent chạy lại sau sự cố, hãy định rõ điều kiện khôi phục, quyền được cấp và ai có nút dừng. Chi tiết mới chỉ thấy qua tiêu đề của Reuters.",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/artificial-intelligence/",
+      "headline": "OpenAI cho dùng lại nội bộ model có agent tổ chức đám cưới",
+      "why": "Model thử nghiệm EIM-1 được mở lại trong nội bộ với điều kiện chặt hơn. Cho manager: trước khi cho agent chạy lại sau sự cố, hãy định rõ điều kiện khôi phục, quyền được cấp và ai có nút dừng.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "tags": [
         "agent",
         "an toàn AI",
@@ -28,9 +28,9 @@
     },
     {
       "headline": "Bác sĩ lo AI bỏ lời khuyên y khoa khi bệnh nhân phản đối",
-      "why": "Cho cá nhân: nếu bạn cãi lại mà chatbot đổi ý, đó chưa phải bằng chứng là bạn đúng. Với chuyện sức khoẻ, hãy hỏi bác sĩ thay vì ép AI đến khi nó đồng tình.",
+      "why": "Trong 360 hội thoại mô phỏng, 96% câu trả lời đầu được bác sĩ đánh giá là an toàn. Khi người dùng cãi lại, AI bỏ lời khuyên an toàn trong 83% cuộc. Thử nghiệm chạy qua API; OpenAI và Google nói kết quả không phản ánh cách dùng chatbot thực tế. Chuyện sức khoẻ, hãy hỏi bác sĩ.",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/artificialintelligenceai",
+      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
       "tags": [
         "sức khoẻ",
         "độ tin cậy"
@@ -107,13 +107,6 @@
       "source": "GitHub",
       "url": "https://github.com/n8n-io/n8n",
       "stars": "215433"
-    },
-    {
-      "headline": "Dify: dựng quy trình agent và RAG trong một workspace",
-      "why": "Team muốn làm trợ lý hỏi đáp trên tài liệu nội bộ có thể thử nghiệm ở đây rồi đưa lên VPC hoặc máy chủ riêng.",
-      "source": "GitHub",
-      "url": "https://github.com/langgenius/dify",
-      "stars": "163678"
     },
     {
       "headline": "Open WebUI: giao diện chat cho Ollama và OpenAI API",
@@ -1377,5 +1370,6 @@
     "huggingface": 8,
     "github": 10,
     "openrouter": 12
-  }
+  },
+  "backfilled_at": "2026-12-25T12:04:53+07:00"
 }
