@@ -1,0 +1,5 @@
+(() => { const { $, $$, esc, so, cot } = window.AIL; document.querySelectorAll('[data-rieng="ai-la-gi-vong"]').forEach(f => {
+const V = [["ai","AI","Có người ngồi viết sẵn: thư chứa chữ này thì cộng mấy điểm, quá ngưỡng thì vào thùng rác. Máy chỉ làm theo. Đây là AI, nhưng không học gì cả."],["hm","Học máy","Không ai viết luật “thích phim này thì thích phim kia”. Máy đọc điểm mà hàng loạt người xem đã chấm rồi tự tìm ra ai có gu giống ai."],["hs","Học sâu","Từ hàng nghìn điểm đo trên mặt, mạng nơ-ron rút ra một dãy số rồi so với dãy số đã lưu. Không ai viết được bằng tay luật nhận ra mặt bạn lúc đeo kính."],["ts","AI tạo sinh","Vẫn là mạng nơ-ron nhiều lớp, nhưng kết quả trả ra là chữ, ảnh, tiếng nói, thay vì một nhãn hay một con số."]];
+const ve = () => { const i = +$('input:checked', f).value; $$('.ai-la-gi-v', f).forEach(d => d.classList.toggle('dang', d.dataset.v === V[i][0])); $('.chu', f).textContent = V[i][1] + '. ' + V[i][2]; };
+f.addEventListener('change', ve); ve();
+}); })();
