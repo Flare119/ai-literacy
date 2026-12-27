@@ -1,20 +1,20 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="vi"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; style-src-elem 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com/macros/s/AKfycbwI-2TK9bInXOrndcHLVEs9h02qe8_dCpSOiIjTsUpN4kQLhAgnjAHzJ9Zr2syiOee0/exec https://script.googleusercontent.com; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><script src="../assets/khung.js?v=391ff7cdb3"></script><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tin AI | AI Literacy</title><meta name="description" content="Bản tin mỗi sáng, máy gom và chọn từ nguồn gốc.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 4h24v7H4z' fill='%23b9c0c8'/%3E%3Cpath d='M4 13h24v7H4z' fill='%23667080'/%3E%3Cpath d='M4 22h24v7H4z' fill='%2315181c'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../assets/trang.css"><meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../assets/trang.css?v=3cdc98eadf"><meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://flare119.github.io/ai-literacy/tin/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="AI Literacy"><meta property="og:locale" content="vi_VN"><meta property="og:title" content="Tin AI"><meta property="og:description" content="Bản tin mỗi sáng, máy gom và chọn từ nguồn gốc."><meta property="og:url" content="https://flare119.github.io/ai-literacy/tin/"><meta property="og:image" content="https://flare119.github.io/ai-literacy/assets/og/trang-chu.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 </head>
 <body class="tin" style="--p:#15181C" data-goc="../" data-dangky="https://script.google.com/macros/s/AKfycbwI-2TK9bInXOrndcHLVEs9h02qe8_dCpSOiIjTsUpN4kQLhAgnjAHzJ9Zr2syiOee0/exec">
 <a class="nhay" href="#noi-dung">Tới nội dung</a>
 <header class="dau"><a class="ten" href="../">AI Literacy</a><nav aria-label="Chính"><a href="../">Khoá học</a><a href="../tin/" aria-current="page">Tin AI</a><a href="../tin-eco/">Kinh tế AI</a><a href="../blog/">Blog</a><a href="../tu-dien/">Từ điển</a></nav></header>
-<main id="noi-dung" data-tin="news"><div class="dautin"><h1>Tin AI</h1><p>Bản tin mỗi sáng, máy gom và chọn từ nguồn gốc.</p><label>Xem ngày <select id="ngay"></select></label></div><div id="tin" aria-live="polite"><p>Đang tải bản tin…</p></div></main>
+<main id="noi-dung" data-tin="news"><div class="dautin"><h1>Tin AI</h1><p>Bản tin mỗi sáng, máy gom và chọn từ nguồn gốc.</p><div class="chonngay"><span id="nhanngay">Xem ngày</span> <button type="button" id="ngay" aria-expanded="false" aria-controls="lich" aria-labelledby="nhanngay ngay">…</button><div id="lich" role="group" aria-label="Chọn ngày có bản tin" hidden></div></div></div><div id="tin" aria-live="polite"><p>Đang tải bản tin…</p></div></main>
 <footer class="chan"><p>© 2026 Flare. Muốn dùng lại nội dung cho việc kinh doanh, viết cho <a href="mailto:namth@seegroup.vn">namth@seegroup.vn</a>.</p></footer>
 <dialog id="dangky" aria-labelledby="dk-ten"><form novalidate><h2 id="dk-ten">Đăng ký để vào học</h2><p>Miễn phí, chỉ điền một lần trên máy này.</p>
-<label for="dk-1">Tên</label><input id="dk-1" name="ten" autocomplete="name" aria-describedby="loi-ten"><p class="loi" id="loi-ten"></p>
-<label for="dk-2">Email</label><input id="dk-2" name="email" type="email" autocomplete="email" aria-describedby="loi-email"><p class="loi" id="loi-email"></p>
-<label for="dk-3">Công ty <span>(không bắt buộc)</span></label><input id="dk-3" name="congty" autocomplete="organization">
+<label for="dk-1">Tên</label><input id="dk-1" name="ten" autocomplete="name" maxlength="80" aria-describedby="loi-ten"><p class="loi" id="loi-ten"></p>
+<label for="dk-2">Email</label><input id="dk-2" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="loi-email"><p class="loi" id="loi-email"></p>
+<label for="dk-3">Công ty <span>(không bắt buộc)</span></label><input id="dk-3" name="congty" autocomplete="organization" maxlength="120">
 <label class="dongy"><input type="checkbox" name="dongy" aria-describedby="loi-dongy"><span>Tôi đồng ý để trang lưu thông tin trên vào danh sách người học, và không dùng lại nội dung cho việc kinh doanh khi chưa được phép.</span></label><p class="loi" id="loi-dongy"></p>
 <button>Vào học</button><p class="phu"><a href="../">Về mục lục</a>. Muốn xoá thông tin, viết cho namth@seegroup.vn.</p></form></dialog>
-<script src="../assets/trang.js" defer></script></body></html>
+<script src="../assets/trang.js?v=1f25649143" defer></script></body></html>

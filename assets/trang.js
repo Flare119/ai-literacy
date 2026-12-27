@@ -1,4 +1,5 @@
 (() => {
+  if (window.AIL_KHUNG) return; // trang đang bị nhúng trong khung của trang khác, assets/khung.js đã chặn
   const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
   const KHOA = 'ail2-dadoc';
   const doc = () => { try { return JSON.parse(localStorage.getItem(KHOA)) || {}; } catch { return {}; } };
@@ -13,10 +14,16 @@
   async function gui(h) {
     if (location.protocol !== 'https:' || /^(localhost|127\.|\[)/.test(location.hostname)) return;
     const { cho, ...d } = h;
-    try { await fetch(GUI, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) }); cat(d); } catch { cat({ ...d, cho: true }); }
+    if (!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(GUI)) return;
+    // Chặn gửi dồn: mỗi máy cách nhau ít nhất 30 giây, một ngày tối đa 3 lần. Bị chặn thì giữ cờ chờ, lần mở trang sau gửi tiếp.
+    const NHIP = 'ail2-gui', luc = Date.now(); let nk = []; try { nk = (JSON.parse(localStorage.getItem(NHIP)) || []).filter(x => typeof x === 'number' && x <= luc && luc - x < 864e5); } catch { /* sổ hỏng thì coi như chưa gửi lần nào */ }
+    if (nk.length >= 3 || luc - (nk.at(-1) || 0) < 3e4) return cat({ ...d, cho: true });
+    try { localStorage.setItem(NHIP, JSON.stringify([...nk, luc])); } catch { /* không ghi được sổ thì vẫn gửi */ }
+    try { await fetch(GUI, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, referrerPolicy: 'no-referrer', body: JSON.stringify(d) }); cat(d); } catch { cat({ ...d, cho: true }); }
   }
   const cu = hoSo(), form = $('#dangky');
-  if (cu.cho) gui(cu);
+  const gon = (x, n) => String(x ?? '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, n);
+  if (cu.cho) gui({ persona: '', name: gon(cu.name, 80), email: gon(cu.email, 120), company: gon(cu.company, 120), timestamp: gon(cu.timestamp, 30), cho: true });
   if (form && !cu.email) {
     let xong = false; const moc = $('#coche'), mo = () => { if (!xong && !form.open) form.showModal(); };
     if (moc) {
@@ -29,10 +36,10 @@
     }
     $('form', form).addEventListener('submit', e => {
       e.preventDefault();
-      const f = e.target, o = [['ten', f.ten.value.trim(), 'Bạn chưa ghi tên.'], ['email', /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.email.value.trim()), 'Email chưa đúng, ví dụ đúng: ten@congty.vn.'], ['dongy', f.dongy.checked, 'Bạn cần đồng ý trước khi vào học.']];
+      const f = e.target, o = [['ten', f.ten.value.trim(), 'Bạn chưa ghi tên.'], ['email', /^[A-Za-z0-9._%+'-]+@([A-Za-z0-9-]+\.)+[A-Za-z]{2,}$/.test(f.email.value.trim()), 'Email chưa đúng, ví dụ đúng: ten@congty.vn.'], ['dongy', f.dongy.checked, 'Bạn cần đồng ý trước khi vào học.']];
       let dau; o.forEach(([n, dat, loi]) => { $(`#loi-${n}`).textContent = dat ? '' : loi; f[n].setAttribute('aria-invalid', !dat); if (!dat) dau ??= f[n]; });
       if (dau) return dau.focus();
-      const h = { persona: '', name: f.ten.value.trim(), email: f.email.value.trim(), company: f.congty.value.trim(), timestamp: new Date().toISOString() };
+      const h = { persona: '', name: gon(f.ten.value, 80), email: gon(f.email.value, 120), company: gon(f.congty.value, 120), timestamp: new Date().toISOString() };
       cat(h); gui(h); xong = true; form.close();
     });
   }
@@ -136,26 +143,61 @@
     const goc = document.body.dataset.goc + tin.dataset.tin + '/', hop = $('#tin'), chon = $('#ngay');
     const TEN = { quick_hits: 'Tin nhanh', model_updates: 'Model mới và đổi giá', production: 'AI trong sản xuất hình ảnh', research: 'Nghiên cứu', business: 'Kinh doanh', society: 'Xã hội và chính sách', opensource: 'Mã nguồn mở', vietnam: 'Việt Nam' };
     const ngay = s => s.split('-').reverse().join('/');
-    const link = u => /^https?:\/\//.test(u || '') ? esc(u) : '';
-    const bai = (t, lop = '') => { const u = link(t.url); return `<article class="${lop}"><h3>${u ? `<a href="${u}" target="_blank" rel="noopener">${esc(t.headline)}</a>` : esc(t.headline)}</h3>${t.summary ? `<p>${esc(t.summary)}</p>` : ''}${t.why ? `<p class="vi">${esc(t.why)}</p>` : ''}${t.source ? `<small>${esc(t.source)}</small>` : ''}</article>`; };
-    const muc = (ten, ds) => ds?.length ? `<h2>${esc(ten)}</h2>${ds.map(t => bai(t)).join('')}` : '';
+    // JSON tin do máy ghi, chữ gốc lấy từ bài báo lạ rồi đi qua model: coi như chữ của người lạ.
+    // Mọi chữ chỉ vào trang bằng textContent (trình duyệt không đọc nó như HTML), link chỉ nhận https, mọi thứ có trần độ dài.
+    const chu = (x, dai = 2000) => (typeof x === 'string' || typeof x === 'number' ? String(x) : '').replace(/[\u0000-\u0008\u000b-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, '').trim().slice(0, dai);
+    const link = u => { try { const x = new URL(chu(u)); return x.protocol === 'https:' && !x.username && !x.password ? x.href : ''; } catch { return ''; } };
+    const mang = (x, n) => (Array.isArray(x) ? x.slice(0, n).filter(y => y && typeof y === 'object') : []);
+    const the = (ten, lop, ...con) => { const e = document.createElement(ten); if (lop) e.className = lop; e.append(...con.filter(Boolean)); return e; };
+    const bai = (t, lop = '') => {
+      const u = link(t.url), ten = chu(t.headline, 300), tom = chu(t.summary), vi = chu(t.why), ng = chu(t.source, 160); let d = ten;
+      if (u && ten) { d = the('a', '', ten); d.href = u; d.target = '_blank'; d.rel = 'noopener'; }
+      return the('article', lop, the(lop ? 'h2' : 'h3', lop && 'tentin', d), tom && the('p', '', tom), vi && the('p', 'vi', vi), ng && the('small', '', ng));
+    };
+    const muc = (ten, ds) => { ds = mang(ds, 60); return ds.length ? [the('h2', '', chu(ten, 120)), ...ds.map(t => bai(t))] : []; };
+    const ngayThat = d => { if (typeof d !== 'string' || !/^\d{4}-\d\d-\d\d$/.test(d)) return false; const x = new Date(d + 'T00:00:00Z'); return !isNaN(x) && x.toISOString().startsWith(d) && d >= '2024' && x < Date.now() + 2 * 864e5; };
     const lay = async f => { const r = await fetch(goc + f + '?t=' + Date.now()); if (!r.ok) throw Error(r.status); return r.json(); };
     async function mo(d) {
-      hop.innerHTML = '<p>Đang tải bản tin…</p>';
+      hop.replaceChildren(the('p', '', 'Đang tải bản tin…'));
       try {
-        const j = await lay(d ? d.replaceAll('-', '/') + '.json' : 'latest.json'); let h = j.top_story ? bai(j.top_story, 'dautrang') : '';
-        if (j.sections) h += j.sections.map(s => muc(s.label, s.items)).join('');
-        for (const k in TEN) h += muc(TEN[k], j[k]);
-        const r = j.trending_board?.repos?.filter(x => x.gained?.week).sort((a, b) => b.gained.week - a.gained.week).slice(0, 10);
-        if (r?.length) h += muc('Dự án mã nguồn mở được chú ý trong tuần', r.map(x => ({ headline: x.repo, summary: x.headline || x.intro || x.description, url: x.url, source: `Thêm ${so(x.gained.week, 0)} sao trong tuần, tổng ${so(x.stars_total, 0)}` })));
-        if (j.insight) h += `<h2>Nhận định</h2>${esc(j.insight).split(/\n\n+/).map(p => `<p>${p.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')}</p>`).join('')}`;
-        hop.innerHTML = h; return j.date;
-      } catch { hop.innerHTML = '<p>Chưa tải được bản tin. Kiểm tra mạng rồi tải lại trang, hoặc chọn một ngày khác.</p>'; }
+        if (d && !ngayThat(d)) throw Error('ngày lạ');
+        const j = await lay(d ? d.replaceAll('-', '/') + '.json' : 'latest.json'), h = []; if (!j || typeof j !== 'object') throw Error('JSON lạ');
+        if (j.top_story && typeof j.top_story === 'object') h.push(bai(j.top_story, 'dautrang'));
+        for (const s of mang(j.sections, 30)) h.push(...muc(s.label, s.items));
+        for (const k in TEN) h.push(...muc(TEN[k], j[k]));
+        const r = mang(j.trending_board?.repos, 200).filter(x => x.gained?.week > 0).sort((a, b) => b.gained.week - a.gained.week).slice(0, 10);
+        if (r.length) h.push(...muc('Dự án mã nguồn mở được chú ý trong tuần', r.map(x => ({ headline: x.repo, summary: x.headline || x.intro || x.description, url: x.url, source: `Thêm ${so(x.gained.week, 0)} sao trong tuần, tổng ${so(x.stars_total, 0)}` }))));
+        const nd = chu(j.insight, 12000);
+        if (nd) h.push(the('h2', '', 'Nhận định'), ...nd.split(/\n\n+/).map(p => the('p', '', ...p.split(/\*\*(.+?)\*\*/).map((x, i) => (i % 2 ? the('strong', '', x) : x)))));
+        hop.replaceChildren(...h); return ngayThat(j.date) ? j.date : undefined;
+      } catch { hop.replaceChildren(the('p', '', 'Chưa tải được bản tin. Kiểm tra mạng rồi tải lại trang, hoặc chọn một ngày khác.')); }
     }
     (async () => {
       const moi = await mo();
-      try { const ds = (await lay('archive-index.json')).dates || []; chon.innerHTML = ds.map(d => `<option value="${d}"${d === moi ? ' selected' : ''}>${ngay(d)}</option>`).join(''); } catch { chon.closest('label').hidden = true; }
-      chon.addEventListener('change', () => mo(chon.value));
+      if (!$('#lich')) return; // HTML cũ còn trong bộ nhớ đệm gặp script mới
+      let ds; try { ds = (await lay('archive-index.json')).dates.filter(ngayThat).slice(-5000).sort(); } catch { ds = []; }
+      if (!ds.length) return void (chon.parentElement.hidden = true);
+      // Lịch tháng: chỉ ngày có bản tin mới bấm được, vì Kinh tế AI mỗi tuần chỉ ra hai số.
+      const lich = $('#lich'), co = new Set(ds), thang = [...new Set(ds.map(d => d.slice(0, 7)))];
+      let dang = co.has(moi) ? moi : ds.at(-1), t = thang.indexOf(dang.slice(0, 7));
+      const ten = m => `Tháng ${+m.slice(5)}, ${m.slice(0, 4)}`;
+      const dong = () => { lich.hidden = true; chon.setAttribute('aria-expanded', 'false'); };
+      const veLich = () => {
+        const m = thang[t], [n, th] = m.split('-').map(Number), lui = (new Date(n, th - 1, 1).getDay() + 6) % 7, so = new Date(n, th, 0).getDate();
+        const o = Array.from({ length: so }, (_, i) => { const d = `${m}-${String(i + 1).padStart(2, '0')}`; return co.has(d) ? `<button type="button" data-ngay="${d}" aria-label="Ngày ${ngay(d)}"${d === dang ? ' aria-current="date"' : ''}>${i + 1}</button>` : `<span>${i + 1}</span>`; });
+        lich.innerHTML = `<div class="dauthang"><button type="button" data-doi="-1" aria-label="Tháng trước"${t ? '' : ' disabled'}>‹</button><select aria-label="Chọn tháng và năm">${thang.map((x, i) => `<option value="${i}"${i === t ? ' selected' : ''}>${ten(x)}</option>`).join('')}</select><button type="button" data-doi="1" aria-label="Tháng sau"${t < thang.length - 1 ? '' : ' disabled'}>›</button></div><div class="cacngay">${['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map(x => `<b aria-hidden="true">${x}</b>`).join('')}${'<i></i>'.repeat(lui)}${o.join('')}</div>`;
+      };
+      chon.textContent = ngay(dang);
+      chon.addEventListener('click', () => { if (!lich.hidden) return dong(); t = thang.indexOf(dang.slice(0, 7)); veLich(); lich.hidden = false; chon.setAttribute('aria-expanded', 'true'); });
+      lich.addEventListener('change', e => { t = +e.target.value; veLich(); $('select', lich).focus(); });
+      lich.addEventListener('click', e => {
+        const b = e.target.closest('button'); if (!b) return;
+        if (b.dataset.doi) { t += +b.dataset.doi; veLich(); const n = $(`[data-doi="${b.dataset.doi}"]`, lich); (n.disabled ? $('select', lich) : n).focus(); return; }
+        dang = b.dataset.ngay; chon.textContent = ngay(dang); dong(); chon.focus(); mo(dang);
+      });
+      document.addEventListener('pointerdown', e => { if (!chon.parentElement.contains(e.target)) dong(); });
+      chon.parentElement.addEventListener('focusout', e => { if (e.relatedTarget && !chon.parentElement.contains(e.relatedTarget)) dong(); });
+      chon.parentElement.addEventListener('keydown', e => { if (e.key === 'Escape' && !lich.hidden) { dong(); chon.focus(); } });
     })();
   }
 })();
