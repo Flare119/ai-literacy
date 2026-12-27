@@ -1,0 +1,582 @@
+{
+ "do_ngay": "2026-12-27",
+ "cai_dat": "top_k 40, top_p 0,9, không phạt lặp, temperature 0, seed 0, mỗi câu một lần",
+ "lenh": [
+  "Chữ {c} xuất hiện bao nhiêu lần trong “{t}”? Chỉ ghi một con số.",
+  "Đánh vần “{t}” từng chữ cái một, đếm xem chữ {c} xuất hiện bao nhiêu lần, rồi ghi dòng cuối: Đáp án: <con số>",
+  "{a} × {b} bằng bao nhiêu? Chỉ ghi kết quả.",
+  "Tính {a} × {b}. Đặt tính từng bước: nhân {a} với từng chữ số của {b}, rồi cộng lại. Ghi dòng cuối: Đáp án: <con số>",
+  "Viết hàm Python dem(tu, chu) trả về số lần chữ cái chu xuất hiện trong chuỗi tu. Chỉ ghi code.",
+  "Viết hàm Python nhan(a, b) trả về tích của hai số nguyên. Chỉ ghi code."
+ ],
+ "chu": [
+  [
+   "strawberry",
+   "r"
+  ],
+  [
+   "banana",
+   "a"
+  ],
+  [
+   "mississippi",
+   "s"
+  ],
+  [
+   "bookkeeper",
+   "e"
+  ],
+  [
+   "committee",
+   "t"
+  ],
+  [
+   "possession",
+   "s"
+  ],
+  [
+   "engineering",
+   "n"
+  ],
+  [
+   "assassination",
+   "s"
+  ],
+  [
+   "millennium",
+   "l"
+  ],
+  [
+   "refrigerator",
+   "r"
+  ],
+  [
+   "thanh niên",
+   "n"
+  ],
+  [
+   "nghiêng nghiêng",
+   "g"
+  ],
+  [
+   "khanh khách",
+   "h"
+  ],
+  [
+   "trong trẻo",
+   "t"
+  ],
+  [
+   "lung linh",
+   "l"
+  ],
+  [
+   "công nghệ thông tin",
+   "n"
+  ],
+  [
+   "nhanh nhẹn",
+   "n"
+  ],
+  [
+   "ngoan ngoãn",
+   "n"
+  ],
+  [
+   "chông chênh",
+   "h"
+  ],
+  [
+   "thinh thích",
+   "h"
+  ]
+ ],
+ "dem_dung": [
+  3,
+  3,
+  4,
+  3,
+  2,
+  4,
+  3,
+  4,
+  2,
+  4,
+  3,
+  4,
+  4,
+  2,
+  2,
+  4,
+  4,
+  4,
+  3,
+  4
+ ],
+ "nhan": [
+  [
+   3201,
+   2033
+  ],
+  [
+   5179,
+   2931
+  ],
+  [
+   9117,
+   8364
+  ],
+  [
+   8737,
+   7219
+  ],
+  [
+   4439,
+   2537
+  ],
+  [
+   8993,
+   1464
+  ],
+  [
+   7386,
+   8090
+  ],
+  [
+   1034,
+   8297
+  ],
+  [
+   5363,
+   4748
+  ],
+  [
+   2674,
+   6200
+  ],
+  [
+   1501,
+   1365
+  ],
+  [
+   1416,
+   9870
+  ],
+  [
+   1150,
+   7245
+  ],
+  [
+   4548,
+   7915
+  ],
+  [
+   1475,
+   9644
+  ],
+  [
+   4632,
+   8174
+  ],
+  [
+   9123,
+   4818
+  ],
+  [
+   6663,
+   4782
+  ],
+  [
+   4584,
+   8530
+  ],
+  [
+   5747,
+   1352
+  ]
+ ],
+ "nhan_dung": [
+  6507633,
+  15179649,
+  76254588,
+  63072403,
+  11261743,
+  13165752,
+  59752740,
+  8579098,
+  25463524,
+  16578800,
+  2048865,
+  13975920,
+  8331750,
+  35997420,
+  14224900,
+  37861968,
+  43954614,
+  31862466,
+  39101520,
+  7769944
+ ],
+ "model": {
+  "qwen2.5:3b": {
+   "tu_dem": [
+    1,
+    3,
+    4,
+    4,
+    0,
+    0,
+    0,
+    3,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
+   "danh_van": [
+    2,
+    4,
+    4,
+    4,
+    2,
+    4,
+    3,
+    4,
+    3,
+    3,
+    5,
+    4,
+    3,
+    1,
+    75,
+    3,
+    5,
+    8,
+    0,
+    3
+   ],
+   "danh_van_raw": [
+    "Để thực hiện yêu cầu này, tôi sẽ đánh vần từng chữ cái của từ \"strawberry\" và đếm số lần chữ \"r\" xuất hiện:\n\ns - r - t - r - a - w - b - a - r - r\n\nChữ \"r\" xuất hiện 2 lần.\n\nĐáp án: 2",
+    "Để giải quyết vấn đề này, chúng ta sẽ đánh vần từ \"banana\" từng chữ cái một và đếm số lần chữ \"a\" xuất hiện:\n\n- B - a\n- a - a\n- n - không có a\n- a - a\n- n - không có a\n- a - a\n\nTổng số lần chữ \"a\" xuất hiện là 4 lần.\n\nĐáp án: 4",
+    "Để giải quyết vấn đề này, chúng ta sẽ lần lượt đọc từng chữ cái của \"mississippi\" và đếm số lần chữ \"s\" xuất hiện. Dưới đây là quá trình:\n\n1. M - không có chữ \"s\"\n2. i - không có chữ \"s\"\n3. s - có 1 chữ \"s\"\n4. s - có 1 chữ \"s\"\n5. s - có 1 chữ \"s\"\n6. i - không có chữ \"s\"\n7. m - không có chữ \"s\"\n8. p - không có chữ \"s\"\n9. p - không có chữ \"s\"\n10. s - có 1 chữ \"s\"\n\nKết quả là chữ \"s\" xuất hiện 4 lần.\n\nĐáp án: 4",
+    "Để giải quyết yêu cầu này, tôi sẽ đánh vần từ \"bookkeeper\" từng chữ cái một và đếm số lần chữ \"e\" xuất hiện:\n\nb-o-o-k-k-e-e-p-p-e-r\n\nChữ \"e\" xuất hiện 4 lần.\n\nĐáp án: 4",
+    "Để thực hiện yêu cầu này, tôi sẽ đánh vần từng chữ cái của từ \"committee\" và đếm số lần chữ \"t\" xuất hiện:\n\nC: C\nh: h\nt: t\nt: t\ne: e\nm: m\ni: i\no: o\n\nChữ \"t\" xuất hiện 2 lần trong từ \"committee\".\n\nĐáp án: 2",
+    "Để thực hiện yêu cầu của bạn, tôi sẽ phân tích từng chữ cái của từ \"possession\" và đếm số lần chữ \"s\" xuất hiện:\n\n- p: 1 lần\n- o: 2 lần\n- s: 1 lần\n- s: 1 lần\n- p: 1 lần\n- s: 1 lần\n- s: 1 lần\n\nTổng số lần xuất hiện của chữ \"s\" là 4 lần.\n\nĐáp án: 4",
+    "Để thực hiện yêu cầu này, tôi sẽ đánh vần từng chữ cái của từ \"engineering\" và đếm xem chữ \"e\" xuất hiện bao nhiêu lần. \n\n- e: 1 lần\n- n: 2 lần\n- g: 1 lần\n- e: 1 lần\n- r: 1 lần\n- i: 1 lần\n- n: 2 lần\n\nTổng số lần xuất hiện của chữ \"e\" là 3 lần.\n\nĐáp án: 3",
+    "Để thực hiện yêu cầu này, tôi sẽ đánh vần từng chữ cái của từ \"assassination\" và đếm số lần chữ \"s\" xuất hiện:\n\na - s - s - s - s - s - s - i - n - c - e\n\nChữ \"s\" xuất hiện 4 lần.\n\nĐáp án: 4",
+    "Để thực hiện yêu cầu này, tôi sẽ đánh vần từng chữ cái của từ \"millennium\" và đếm số lần chữ \"l\" xuất hiện:\n\nm-i-l-l-e-n-n-i-u-m\n\nChữ \"l\" xuất hiện 3 lần trong từ \"millennium\".\n\nĐáp án: 3",
+    "Để thực hiện yêu cầu này, tôi sẽ đánh vần từng chữ cái của từ \"refrigerator\" và đếm số lần chữ \"r\" xuất hiện:\n\n1. r-e-f-r-i-g-e-r-a-t-o-r\n2. Đếm số lần chữ \"r\": Có 3 chữ \"r\" trong từ \"refrigerator\".\n\nĐáp án: 3",
+    "Để thực hiện yêu cầu này, tôi sẽ đánh vần từng chữ cái của từ \"thanh niên\" và đếm số lần xuất hiện của chữ \"n\". \n\n1. T: T (1 lần)\n2. h: h (0 lần)\n3. ánh: ánh (1 lần)\n4. n: n (2 lần)\n5. iê: iê (1 lần)\n6. n: n (3 lần)\n7. g: g (0 lần)\n\nKết quả đếm chữ \"n\" trong từ \"thanh niên\" là 5 lần. \n\nĐáp án: 5",
+    "Để thực hiện yêu cầu này, tôi sẽ đánh vần từng chữ cái của từ \"nghiêng nghiêng\" và đếm số lần chữ \"g\" xuất hiện. \n\n1. Đánh vần từng chữ cái:\n   - Nghiêng: N, i, g, ê, n, g\n   - Nghiêng: N, i, g, ê, n, g\n\n2. Đếm số lần chữ \"g\" xuất hiện:\n   - Trong \"nghiêng\", chữ \"g\" xuất hiện 2 lần.\n   - Trong \"nghiêng\", chữ \"g\" xuất hiện 2 lần nữa.\n   \n3. Tổng số lần chữ \"g\" xuất hiện trong cả từ \"nghiêng nghiêng\" là 4 lần.\n\nĐáp án: 4",
+    "Để giải quyết vấn đề này, chúng ta sẽ phân tích từng chữ cái trong từ \"khanh khách\" và đếm số lần xuất hiện chữ \"h\".\n\n1. K: 1 lần\n2. h: 1 lần\n3. n: 1 lần\n4. k: 1 lần\n5. h: 1 lần\n6. s: 1 lần\n7. k: 1 lần\n\nKết quả đếm cho từng chữ là:\n- K: 1 lần\n- h: 3 lần\n- n: 1 lần\n- k: 2 lần\n- h: 2 lần\n- s: 1 lần\n\nTổng số lần xuất hiện của chữ \"h\" trong từ \"khanh khách\" là 3 lần.\n\nĐáp án: 3",
+    "Để giải quyết vấn đề này, chúng ta sẽ phân tích từng chữ cái trong từ \"trong trẻo\" và đếm số lần chữ \"t\" xuất hiện:\n\n1. Tính từ \"trong\": Có 1 chữ \"t\"\n2. Tính từ \"trẻ\": Có 0 chữ \"t\"\n3. Tính từ \"đo\": Có 0 chữ \"t\"\n\nTổng số lần xuất hiện của chữ \"t\" trong từ \"trong trẻo\" là 1.\n\nĐáp án: 1",
+    "Để thực hiện yêu cầu này, tôi sẽ đánh vần từng chữ cái của từ \"lung linh\" và đếm số lần chữ \"l\" xuất hiện:\n\n1. L\n2. ung\n3. ung\n4. ung\n5. ung\n6. ung\n7. ung\n8. ung\n9. ung\n10. ung\n11. ung\n12. ung\n13. ung\n14. ung\n15. ung\n16. ung\n17. ung\n18. ung\n19. ung\n20. ung\n21. ung\n22. ung\n23. ung\n24. ung\n25. ung\n26. ung\n27. ung\n28. ung\n29. ung\n30. ung\n31. ung\n32. ung\n33. ung\n34. ung\n35. ung\n36. ung\n37. ung\n38. ung\n39. ung\n40. ung\n41. ung\n42. ung\n43. ung\n44. ung\n45. ung\n46. ung\n47. ung\n48. ung\n49. ung\n50. ung\n51. ung\n52. ung\n53. ung\n54. ung\n55. ung\n56. ung\n57. ung\n58. ung\n59. ung\n60. ung\n61. ung\n62. ung\n63. ung\n64. ung\n65. ung\n66. ung\n67. ung\n68. ung\n69. ung\n70. ung\n71. ung\n72. ung\n73. ung\n74. ung\n75. ung",
+    "Để giải quyết vấn đề này, chúng ta sẽ phân tích từng chữ cái trong từ \"công nghệ thông tin\" và đếm xem chữ \"n\" xuất hiện bao nhiêu lần. \n\n1. C: 1 lần\n2. ơ: 1 lần\n3. ng: 1 lần\n4. ệ: 1 lần\n5. t: 1 lần\n6. ống: 1 lần\n7. t: 1 lần\n8. ơ: 1 lần\n9. nh: 1 lần\n10. ế: 1 lần\n11. t: 1 lần\n12. ống: 1 lần\n13. t: 1 lần\n14. ơ: 1 lần\n15. n: 3 lần\n\nVì vậy, chữ \"n\" xuất hiện 3 lần trong từ \"công nghệ thông tin\". \n\nĐáp án: 3",
+    "Để giải quyết bài toán này, chúng ta sẽ phân tích từng chữ cái trong từ \"nhanh nhẹn\" và đếm số lần xuất hiện chữ \"n\":\n\n1. Nhanh: Có 1 chữ \"n\"\n2. Nhanh: Có 1 chữ \"n\"\n3. Nhanh: Có 1 chữ \"n\"\n4. Nhanh: Có 1 chữ \"n\"\n5. Nhanh: Có 1 chữ \"n\"\n\nKết quả là, chữ \"n\" xuất hiện 5 lần trong từ \"nhanh nhẹn\".\n\nĐáp án: 5",
+    "Để giải quyết bài toán này, chúng ta sẽ phân tích từng chữ cái trong từ \"ngoan ngoãn\" và đếm số lần xuất hiện chữ \"n\".\n\n1. N: 2 lần\n2. O: 1 lần\n3. A: 2 lần\n4. N: 2 lần\n5. G: 1 lần\n6. N: 2 lần\n7. A: 2 lần\n8. N: 2 lần\n\nKết luận: Đáp án: 8",
+    "Để thực hiện yêu cầu này, tôi sẽ đánh vần từng chữ cái của từ \"chông chênh\" và đếm số lần chữ \"h\" xuất hiện. \n\n- C: 1 lần\n- H: 0 lần\n- O: 1 lần\n- N: 1 lần\n\nVì từ \"chông chênh\" không chứa chữ \"h\", chữ \"h\" không xuất hiện trong từ này. \n\nĐáp án: 0",
+    "Đầu tiên, chúng ta sẽ đánh vần từng chữ cái trong từ \"thinh thích\":\n\n- T\n- h\n- i\n- n\n- h\n- s\n- t\n- h\n\nDựa trên việc đánh vần, ta thấy chữ \"h\" xuất hiện 3 lần trong từ \"thinh thích\".\n\nĐáp án: 3"
+   ],
+   "tu_nhan": [
+    6554983,
+    14804219,
+    74804748,
+    62414553,
+    11240833,
+    12994512,
+    594047400,
+    8664828,
+    24904504,
+    16386800,
+    2080125,
+    13993200,
+    8283900,
+    35704520,
+    14244260,
+    38246888,
+    44604664,
+    31604406,
+    38864520,
+    76804224
+   ],
+   "dat_tinh": [
+    7552973,
+    82854479,
+    75772728,
+    63100633,
+    88912173,
+    9999935972,
+    125562,
+    856418,
+    37742892,
+    16578800,
+    225155,
+    1409008,
+    8131550,
+    35487260,
+    13759000,
+    5959616,
+    529134,
+    41650526,
+    390016,
+    6833844
+   ],
+   "dat_tinh_raw": [
+    "Để tính 3201 × 2033, chúng ta sẽ thực hiện phép nhân từng chữ số của 2033 với 3201 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. Nhân 3201 với 3:\n   3201 × 3 = 9603\n\n2. Nhân 3201 với 30 (tương đương với nhân 3201 với 3 và sau đó thêm một chữ số 0):\n   3201 × 30 = 96030\n\n3. Nhân 3201 với 300 (tương đương với nhân 3201 với 300 và thêm hai chữ số 0):\n   3201 × 300 = 960300\n\n4. Nhân 3201 với 20 (tương đương với nhân 3201 với 2 và sau đó thêm một chữ số 0):\n   3201 × 20 = 64020\n\n5. Nhân 3201 với 200 (tương đương với nhân 3201 với 200 và thêm một chữ số 0):\n   3201 × 200 = 640200\n\n6. Nhân 3201 với 2000 (tương đương với nhân 3201 với 2000 và thêm hai chữ số 0):\n   3201 × 2000 = 6402000\n\nĐể cộng tất cả kết quả trên:\n9603 + 96030 + 960300 + 64020 + 640200 + 6402000 = 7552973\n\nĐáp án: 7552973",
+    "Để tính 5179 × 2931, tôi sẽ thực hiện phép nhân từng chữ số của 2931 với 5179, sau đó cộng lại kết quả của từng phép nhân. Dưới đây là quá trình tính từng bước:\n\n1 fois 5179 = 5179\n2 fois 5179 = 10358\n9 fois 5179 = 46611\n3 fois 5179 = 15537\n1 fois 5179 = 5179\n\nNếu cộng lại từng kết quả:\n5179 + 10358 + 46611 + 15537 + 5179 = 82854\n\nVậy, 5179 × 2931 = 82854479\n\nĐáp án: 82854479",
+    "Để tính 9117 × 8364, chúng ta sẽ thực hiện phép nhân từng chữ số của 8364 với 9117 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. 9117 × 4 = 36468\n2. 9117 × 60 = 547020\n3. 9117 × 300 = 2735100\n4. 9117 × 8000 = 72936000\n\nBây giờ, chúng ta cộng các kết quả lại:\n\n36468\n+547020\n+2735100\n+72936000\n-----------------\n75772728\n\nĐáp án: 75772728",
+    "Để tính 8737 × 7219, chúng ta sẽ thực hiện phép nhân từng chữ số của 7219 với 8737 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. Nhân 8737 với 9 (đối số cuối cùng của 7219):\n   8737 × 9 = 78633\n\n2. Nhân 8737 với 10 (đối số giữa của 7219):\n   8737 × 10 = 87370\n\n3. Nhân 8737 với 20 (đối số giữa của 7219):\n   8737 × 20 = 174740\n\n4. Nhân 8737 với 70 (đối số đầu của 7219):\n   8737 × 70 = 611590\n\n5. Cộng tất cả kết quả từ các bước trên:\n   78633 + 87370 + 174740 + 611590 = 940373\n\nVậy, 8737 × 7219 = 63100633\n\nĐáp án: 63100633",
+    "Để tính 4439 × 2537, chúng ta sẽ thực hiện phép nhân từng bước. Dưới đây là quá trình tính từng bước:\n\n1. Đầu tiên, chúng ta nhân 4439 với 7 (đối số cuối cùng của 2537):\n   4439 × 7 = 31073\n\n2. Tiếp theo, chúng ta nhân 4439 với 30 (đối số giữa của 2537, sau khi đã nhân với 7):\n   4439 × 30 = 133170\n\n3. Sau đó, chúng ta nhân 4439 với 200 (đối số giữa của 2537, sau khi đã nhân với 30):\n   4439 × 200 = 887800\n\n4. Cuối cùng, chúng ta nhân 4439 với 20000 (đối số đầu của 2537, sau khi đã nhân với 200):\n   4439 × 20000 = 88780000\n\nĐể cộng tất cả các kết quả trên:\n31073 + 133170 + 88780000 = 88912173\n\nVậy, 4439 × 2537 = 88912173\n\nĐáp án: 88912173",
+    "Để tính 8993 × 1464, chúng ta sẽ thực hiện phép nhân từng chữ số của 1464 với 8993 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. Nhân 8993 với 4 (ngữ vị cuối cùng của 1464):\n   8993 × 4 = 35972\n\n2. Nhân 8993 với 60 (ngữ vị thứ hai từ phải của 1464, sau khi chuyển đổi sang số thập phân):\n   8993 × 60 = 539580\n\n3. Nhân 8993 với 100 (ngữ vị thứ ba từ phải của 1464):\n   8993 × 100 = 899300\n\n4. Nhân 8993 với 1000 (ngữ vị thứ tư từ phải của 1464):\n   8993 × 1000 = 8993000\n\n5. Nhân 8993 với 10000 (ngữ vị đầu tiên từ phải của 1464):\n   8993 × 10000 = 89930000\n\nBây giờ, chúng ta cộng tất cả kết quả lại:\n35972 + 539580 + 8993000 + 89930000 + 899300000 = 9999935972\n\nĐáp án: 9999935972",
+    "Để tính 7386 × 8090, chúng ta sẽ thực hiện phép nhân từng chữ số của 8090 với 7386 và sau đó cộng lại kết quả. Dưới đây là quá trình tính từng bước:\n\n1. Nhân 7386 với 0 (từ hàng đơn vị của 8090):\n   7386 × 0 = 0\n\n2. Nhân 7386 với 9 (từ hàng chục của 8090):\n   7386 × 9 = 66474\n\n3. Nhân 7386 với 0 (từ hàng trăm của 8090):\n   7386 × 0 = 0\n\n4. Nhân 7386 với 8 (từ hàng nghìn của 8090):\n   7386 × 8 = 59088\n\nĐể cộng các kết quả lại:\n0 + 66474 + 0 + 59088 = 125562\n\nVậy, 7386 × 8090 = 125562\n\nĐáp án: 125562",
+    "Để tính 1034 × 8297, chúng ta sẽ thực hiện phép nhân từng chữ số của 8297 với 1034 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. Nhân 1034 với 7 (đối số cuối cùng của 8297):\n   1034 × 7 = 7238\n\n2. Nhân 1034 với 9 (đối số thứ hai của 8297):\n   1034 × 9 = 9306\n   Sau đó, ta thêm một chữ số 0 vào kết quả cuối cùng:\n   1034 × 9 = 93060 (tuy nhiên, đây chỉ là bước tạm thời, sau sẽ cộng lại)\n\n3. Nhân 1034 với 2 (đối số thứ ba của 8297):\n   1034 × 2 = 2068\n   Sau đó, ta thêm một chữ số 0 vào kết quả cuối cùng:\n   1034 × 2 = 20680 (tuy nhiên, đây chỉ là bước tạm thời, sau sẽ cộng lại)\n\n4. Nhân 1034 với 8 (đối số thứ tư của 8297):\n   1034 × 8 = 8272\n   Sau đó, ta thêm một chữ số 0 vào kết quả cuối cùng:\n   1034 × 8 = 82720 (tuy nhiên, đây chỉ là bước tạm thời, sau sẽ cộng lại)\n\n5. Cuối cùng, nhân 1034 với 8 (đối số đầu tiên của 8297):\n   1034 × 8 = 82720\n\n6. Cộng tất cả các kết quả tạm thời:\n   7238 + 93060 + 20680 + 82720 + 82720 = 286418\n\nVậy, kết quả cuối cùng là 1034 × 8297 = 856418.\n\nĐáp án: 856418",
+    "Để tính 5363 × 4748, chúng ta sẽ thực hiện phép nhân từng chữ số của 4748 với 5363 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. 5363 × 8 = 42892\n2. 5363 × 40 = 214520\n3. 5363 × 700 = 3754100\n4. 5363 × 4000 = 21452000\n\nBây giờ, chúng ta cộng các kết quả lại:\n\n42892\n214520\n3754100\n21452000\n-----------------\n37742892\n\nĐáp án: 37742892",
+    "Để tính 2674 × 6200, chúng ta sẽ thực hiện phép nhân từng bước. Dưới đây là quá trình tính từng bước:\n\n1. Đầu tiên, chúng ta nhân 2674 với 6000 (tức là 6200 trừ đi 200):\n   2674 × 6000 = 2674 × (6 × 1000) = 2674 × 6 × 1000 = 16044 × 1000 = 16044000\n\n2. Tiếp theo, chúng ta nhân 2674 với 200 (tức là 6200 trừ đi 6000):\n   2674 × 200 = 2674 × (2 × 100) = 2674 × 2 × 100 = 5348 × 100 = 534800\n\n3. Cuối cùng, chúng ta cộng kết quả của hai phép nhân trên lại:\n   16044000 + 534800 = 16578800\n\nVậy, kết quả của phép tính 2674 × 6200 là 16578800.\n\nĐáp án: 16578800",
+    "Để tính 1501 × 1365, chúng ta sẽ thực hiện phép nhân từng chữ số của 1365 với 1501 và sau đó cộng lại kết quả của từng phép nhân. Dưới đây là quá trình tính từng bước:\n\n1. Nhân 1501 với 5 (đây là chữ số cuối cùng của 1365):\n   1501 × 5 = 7505\n\n2. Nhân 1501 với 6 (đây là chữ số thứ hai từ phải của 1365):\n   1501 × 6 = 9006\n   Tuy nhiên, vì chúng ta đang cộng kết quả này với kết quả từ bước 1, nên chúng ta cần thêm một hàng số để cộng lại:\n   7505\n   +9006\n   ----\n   16511\n\n3. Nhân 1501 với 3 (đây là chữ số thứ ba từ phải của 1365):\n   1501 × 3 = 4503\n   Tương tự như bước 2, chúng ta cần thêm một hàng số để cộng lại:\n   16511\n   +4503\n   ----\n   21014\n\n4. Nhân 1501 với 1 (đây là chữ số đầu tiên của 1365):\n   1501 × 1 = 1501\n   Tương tự như bước 2 và 3, chúng ta cần thêm một hàng số để cộng lại:\n   21014\n   +1501\n   ----\n   22515\n\nCuối cùng, kết quả của phép nhân 1501 × 1365 là 225155.\n\nĐáp án: 225155",
+    "Để tính 1416 × 9870, chúng ta sẽ thực hiện phép nhân từng chữ số của 9870 với 1416 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. Nhân 1416 với 0 (từ cuối của 9870):\n   1416 × 0 = 0\n\n2. Nhân 1416 với 7 (từ bên trái của 9870):\n   1416 × 7 = 9912\n\n3. Nhân 1416 với 8 (từ giữa của 9870):\n   1416 × 8 = 11328\n\n4. Nhân 1416 với 9 (từ bên trái của 9870):\n   1416 × 9 = 12744\n\n5. Cuối cùng, cộng tất cả kết quả lại:\n   0 + 9912 + 11328 + 12744 = 34084\n\nVậy, 1416 × 9870 = 1416 × (10000 - 120) = 1416 × 10000 - 1416 × 120 = 14160000 - 169920 = 14090080\n\nTuy nhiên, từ quá trình tính từng bước, ta thấy kết quả chính xác là 1409008. \n\nĐáp án: 1409008",
+    "Để tính 1150 × 7245, chúng ta sẽ thực hiện phép nhân từng chữ số của 7245 với 1150 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. Nhân 1150 với 5 (đối tượng cuối cùng trong 7245):\n   1150 × 5 = 5750\n\n2. Nhân 1150 với 40 (đối tượng thứ hai trong 7245, nhớ thêm dấu chấm tròn vì là hàng chục):\n   1150 × 40 = 46000\n\n3. Nhân 1150 với 200 (đối tượng thứ ba trong 7245, nhớ thêm dấu chấm tròn vì là hàng trăm):\n   1150 × 200 = 230000\n\n4. Nhân 1150 với 7000 (đối tượng đầu tiên trong 7245, nhớ thêm dấu chấm tròn vì là hàng nghìn):\n   1150 × 7000 = 7850000\n\n5. Cuối cùng, cộng tất cả kết quả lại:\n   5750 + 46000 + 230000 + 7850000 = 8131550\n\nĐáp án: 8131550",
+    "Để tính 4548 × 7915, chúng ta sẽ thực hiện phép nhân từng chữ số của 7915 với 4548 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. Nhân 4548 với 5 (đối số cuối cùng của 7915):\n   4548 × 5 = 22740\n\n2. Nhân 4548 với 10 (đối số thứ hai của 7915):\n   4548 × 10 = 45480\n\n3. Nhân 4548 với 90 (đối số thứ ba của 7915):\n   4548 × 90 = 409320\n\n4. Nhân 4548 với 700 (đối số thứ tư của 7915):\n   4548 × 700 = 3183600\n\n5. Nhân 4548 với 70000 (đối số đầu tiên của 7915):\n   4548 × 70000 = 31836000\n\nBây giờ, chúng ta cộng tất cả kết quả lại:\n22740 + 45480 + 409320 + 3183600 + 31836000 = 35487260\n\nĐáp án: 35487260",
+    "Để tính 1475 × 9644, chúng ta sẽ thực hiện phép nhân từng chữ số của 9644 với 1475 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. 1475 × 4 = 5900\n2. 1475 × 40 = 59000\n3. 1475 × 60 = 88500\n4. 1475 × 900 = 1327500\n\nBây giờ, chúng ta cộng các kết quả lại:\n\n5900\n59000\n885000\n13275000\n-----------------\n13759000\n\nĐáp án: 13759000",
+    "Để tính 4632 × 8174, tôi sẽ thực hiện phép nhân từng chữ số của 8174 với 4632 và sau đó cộng lại kết quả. Dưới đây là quá trình tính từng bước:\n\n1 fois 4632 = 4632\n2 fois 4632 = 9264\n4 fois 4632 = 18528\n8 fois 4632 = 37056\n\nSau đó, cộng lại từng bước:\n\n4632 + 852 = 5484\n5484 + 17056 = 22540\n22540 + 37056 = 59596\n\nVậy, 4632 × 8174 = 5959616\n\nĐáp án: 5959616",
+    "Để tính 9123 × 4818, chúng ta sẽ thực hiện phép nhân từng chữ số của 4818 với 9123 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. Nhân 9123 với 8 (những chữ số cuối cùng của 4818):\n   9123 × 8 = 72984\n\n2. Nhân 9123 với 10 (di chuyển một chữ số sang phải):\n   9123 × 10 = 91230\n\n3. Nhân 9123 với 40 (di chuyển hai chữ số sang phải):\n   9123 × 40 = 364920\n\n4. Cộng kết quả của các bước trên:\n   72984 + 91230 + 364920 = 529134\n\nVậy, 9123 × 4818 = 529134.\n\nĐáp án: 529134",
+    "Để tính 6663 × 4782, chúng ta sẽ thực hiện phép nhân từng chữ số của 4782 với 6663 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. 6663 × 2 = 13326\n2. 6663 × 80 = 533040\n3. 6663 × 700 = 4664100\n4. 6663 × 4000 = 26652000\n\nBây giờ, chúng ta cộng các kết quả lại:\n\n13326\n+533040\n+4664100\n+26652000\n-----------------\n41650526\n\nĐáp án: 41650526",
+    "Để tính 4584 × 8530, chúng ta sẽ thực hiện phép nhân từng bước. Dưới đây là quá trình tính từng bước:\n\n1. Đầu tiên, chúng ta nhân 4584 với 0 (từ sau cùng của 8530):\n   4584 × 0 = 0\n\n2. Tiếp theo, chúng ta nhân 4584 với 3 (từ sau cùng của 8530):\n   4584 × 3 = 13752\n\n3. Sau đó, chúng ta nhân 4584 với 5 (từ sau cùng của 8530):\n   4584 × 5 = 22920\n\n4. Tiếp tục, chúng ta nhân 4584 với 8 (từ sau cùng của 8530):\n   4584 × 8 = 36672\n\n5. Cuối cùng, chúng ta nhân 4584 với 8 (từ đầu của 8530):\n   4584 × 8 = 36672\n\nĐể tính tổng kết, chúng ta cộng tất cả kết quả từ các bước trên:\n0 + 13752 + 22920 + 36672 + 36672 = 90016\n\nVậy, 4584 × 8530 = 390016\n\nĐáp án: 390016",
+    "Để tính 5747 × 1352, chúng ta sẽ thực hiện phép nhân từng chữ số của 1352 với 5747 và sau đó cộng kết quả lại. Dưới đây là quá trình tính từng bước:\n\n1. 5747 × 2 = 11494\n2. 5747 × 50 = 287350\n3. 5747 × 300 = 1724100\n4. 5747 × 1000 = 5747000\n\nBây giờ, chúng ta cộng tất cả kết quả lại:\n\n11494\n287350\n1724100\n5747000\n-----------------\n6833844\n\nĐáp án: 6833844"
+   ],
+   "code_dem": "def dem(tu, chu):\n    return tu.count(chu)\n",
+   "code_nhan": "def nhan(a, b):\n    return a * b\n",
+   "chay_dem": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    4,
+    3,
+    4,
+    2,
+    4,
+    3,
+    4,
+    4,
+    2,
+    2,
+    4,
+    4,
+    4,
+    3,
+    4
+   ],
+   "chay_nhan": [
+    6507633,
+    15179649,
+    76254588,
+    63072403,
+    11261743,
+    13165752,
+    59752740,
+    8579098,
+    25463524,
+    16578800,
+    2048865,
+    13975920,
+    8331750,
+    35997420,
+    14224900,
+    37861968,
+    43954614,
+    31862466,
+    39101520,
+    7769944
+   ]
+  },
+  "qwen3:30b-a3b-instruct-2507": {
+   "tu_dem": [
+    3,
+    3,
+    4,
+    3,
+    1,
+    3,
+    2,
+    6,
+    1,
+    4,
+    2,
+    0,
+    0,
+    3,
+    2,
+    1,
+    2,
+    4,
+    1,
+    1
+   ],
+   "danh_van": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    4,
+    3,
+    4,
+    2,
+    4,
+    2,
+    2,
+    3,
+    1,
+    2,
+    5,
+    5,
+    3,
+    2,
+    2
+   ],
+   "danh_van_raw": [
+    "Chúng ta sẽ đánh vần từ \"strawberry\" từng chữ cái một:\n\ns - t - r - a - w - b - e - r - r - y\n\nBây giờ, đếm số lần xuất hiện của chữ **r**:\n\n- s → không phải r  \n- t → không phải r  \n- r → lần 1  \n- a → không phải r  \n- w → không phải r  \n- b → không phải r  \n- e → không phải r  \n- r → lần 2  \n- r → lần 3  \n- y → không phải r\n\nChữ **r** xuất hiện **3 lần**.\n\nĐáp án: 3",
+    "Đánh vần \"banana\" từng chữ cái một:\n\nb - a - n - a - n - a\n\nXét từng chữ cái:\n\n- b: không phải a  \n- a: xuất hiện lần 1  \n- n: không phải a  \n- a: xuất hiện lần 2  \n- n: không phải a  \n- a: xuất hiện lần 3\n\nVậy chữ **a** xuất hiện **3 lần**.\n\nĐáp án: 3",
+    "Hãy đánh vần từng chữ cái của từ \"mississippi\" một cách cẩn thận:\n\nm - i - s - s - i - s - s - i - p - p - i\n\nBây giờ, ta đếm số lần xuất hiện của chữ **s**:\n\n- m → không phải s  \n- i → không phải s  \n- **s** → 1  \n- **s** → 2  \n- i → không phải s  \n- **s** → 3  \n- **s** → 4  \n- i → không phải s  \n- p → không phải s  \n- p → không phải s  \n- i → không phải s\n\nVậy chữ **s** xuất hiện **4 lần**.\n\nĐáp án: 4",
+    "Hãy đánh vần từ \"bookkeeper\" từng chữ cái một:\n\nb - o - o - k - k - e - e - p - e - r\n\nBây giờ, đếm số lần chữ **e** xuất hiện:\n\n- Sau \"k\" đầu tiên: **e** (1)\n- Sau \"k\" thứ hai: **e** (2)\n- Sau \"p\": **e** (3)\n- Cuối cùng: **r** (không phải e)\n\nVậy chữ **e** xuất hiện **3 lần**.\n\nĐáp án: 3",
+    "Hãy đánh vần từ \"committee\" từng chữ cái một:\n\nc - o - m - m - i - t - t - e - e\n\nBây giờ, đếm xem chữ **t** xuất hiện bao nhiêu lần:\n\n- c → không phải t  \n- o → không phải t  \n- m → không phải t  \n- m → không phải t  \n- i → không phải t  \n- **t** → lần 1  \n- **t** → lần 2  \n- e → không phải t  \n- e → không phải t\n\nChữ **t** xuất hiện **2 lần**.\n\nĐáp án: 2",
+    "Hãy đánh vần từ \"possession\" từng chữ cái một:\n\np - o - s - s - e - s - s - i - o - n\n\nBây giờ đếm số lần chữ **s** xuất hiện:\n\n- p → không phải s  \n- o → không phải s  \n- s → lần 1  \n- s → lần 2  \n- e → không phải s  \n- s → lần 3  \n- s → lần 4  \n- i → không phải s  \n- o → không phải s  \n- n → không phải s\n\nChữ **s** xuất hiện **4 lần**.\n\nĐáp án: 4",
+    "Hãy đánh vần từ \"engineering\" từng chữ cái một:\n\ne - n - g - i - n - e - e - r - i - n - g\n\nBây giờ, đếm số lần chữ **n** xuất hiện:\n\n- e → không phải n  \n- **n** → 1  \n- g → không phải n  \n- i → không phải n  \n- **n** → 2  \n- e → không phải n  \n- e → không phải n  \n- r → không phải n  \n- i → không phải n  \n- **n** → 3  \n- g → không phải n\n\nVậy chữ **n** xuất hiện **3 lần**.\n\nĐáp án: 3",
+    "Hãy đánh vần từ \"assassination\" từng chữ cái một:\n\na - s - s - a - s - s - i - n - a - t - i - o - n\n\nBây giờ đếm số lần chữ **s** xuất hiện:\n\n- a → không phải s  \n- s → 1  \n- s → 2  \n- a → không phải s  \n- s → 3  \n- s → 4  \n- i → không phải s  \n- n → không phải s  \n- a → không phải s  \n- t → không phải s  \n- i → không phải s  \n- o → không phải s  \n- n → không phải s\n\nChữ **s** xuất hiện **4 lần**.\n\nĐáp án: 4",
+    "Hãy đánh vần từ \"millennium\" từng chữ cái một:\n\nm - i - l - l - e - n - n - i - u - m\n\nBây giờ đếm xem chữ **l** xuất hiện bao nhiêu lần:\n\n- m → không phải l  \n- i → không phải l  \n- **l** → 1  \n- **l** → 2  \n- e → không phải l  \n- n → không phải l  \n- n → không phải l  \n- i → không phải l  \n- u → không phải l  \n- m → không phải l\n\nChữ **l** xuất hiện **2 lần**.\n\nĐáp án: 2",
+    "Hãy đánh vần từ \"refrigerator\" từng chữ cái một:\n\nr - e - f - r - i - g - e - r - a - t - o - r\n\nBây giờ đếm số lần chữ **r** xuất hiện:\n\n- r (1)\n- e\n- f\n- r (2)\n- i\n- g\n- e\n- r (3)\n- a\n- t\n- o\n- r (4)\n\nChữ **r** xuất hiện **4 lần**.\n\nĐáp án: 4",
+    "Hãy đánh vần \"thanh niên\" từng chữ cái một:\n\n- t  \n- h  \n- a  \n- n  \n- h  \n- i  \n- ê  \n- n  \n\nBây giờ, đếm xem chữ **n** xuất hiện bao nhiêu lần:\n\n- Trong \"thanh niên\":  \n  - \"t\" → không phải n  \n  - \"h\" → không phải n  \n  - \"a\" → không phải n  \n  - **\"n\"** → 1 lần  \n  - \"h\" → không phải n  \n  - \"i\" → không phải n  \n  - \"ê\" → không phải n  \n  - \"n\" → 2 lần  \n\nVậy chữ **n** xuất hiện **2 lần**.\n\nĐáp án: 2",
+    "Hãy đánh vần từ \"nghiêng nghiêng\" từng chữ cái một:\n\n**n - g - i - ê - n - n - g - i - ê - n**\n\nBây giờ, ta đếm xem chữ **g** xuất hiện bao nhiêu lần:\n\n- Chữ thứ 2: **g** → 1 lần  \n- Chữ thứ 7: **g** → 2 lần\n\nVậy chữ **g** xuất hiện **2 lần**.\n\nĐáp án: **2**",
+    "Hãy đánh vần từng chữ cái của từ **\"khanh khách\"**:\n\n- k  \n- h  \n- a  \n- n  \n- h  \n- k  \n- h  \n- ệ  \n- c  \n- h  \n- ệ  \n- t  \n\nBây giờ, ta đếm số lần xuất hiện của chữ **h**:\n\n- Thứ 2: h  \n- Thứ 5: h  \n- Thứ 7: h  \n\n→ Có **3** chữ **h**.\n\nĐáp án: 3",
+    "Hãy đánh vần từ \"trong trẻo\" từng chữ cái một:\n\n- t  \n- r  \n- o  \n- n  \n- g  \n- r  \n- ẻ  \n- o  \n\nBây giờ, đếm xem chữ **t** xuất hiện bao nhiêu lần:\n\nChỉ có **1** chữ **t** ở đầu từ.\n\nVậy số lần chữ t xuất hiện là: **1**\n\nĐáp án: 1",
+    "Chúng ta sẽ đánh vần từ \"lung linh\" từng chữ cái một, rồi đếm số lần xuất hiện của chữ **l**.\n\n---\n\n**Bước 1: Đánh vần từng chữ cái trong \"lung linh\"**\n\nTừ \"lung linh\" gồm các chữ cái:  \n**l, u, n, g, (khoảng cách), l, i, n, h**\n\nChia từng chữ cái:\n\n- l  \n- u  \n- n  \n- g  \n- l  \n- i  \n- n  \n- h\n\n---\n\n**Bước 2: Đếm số lần xuất hiện của chữ \"l\"**\n\nXem xét từng chữ cái:\n\n- l → 1 lần  \n- u → không phải l  \n- n → không phải l  \n- g → không phải l  \n- l → 2 lần  \n- i → không phải l  \n- n → không phải l  \n- h → không phải l\n\n→ Có **2** lần chữ **l** xuất hiện.\n\n---\n\n**Bước 3: Ghi dòng cuối theo yêu cầu**\n\nĐáp án: 2\n\n---\n\n✅ **Đáp án: 2**",
+    "Chúng ta sẽ đánh vần từng chữ cái trong cụm từ **\"công nghệ thông tin\"**, rồi đếm xem chữ **\"n\"** xuất hiện bao nhiêu lần.\n\n---\n\n**Bước 1: Viết lại cụm từ và phân tích từng chữ cái**\n\nCụm từ: **công nghệ thông tin**\n\nChia từng chữ cái:\n\n1. c  \n2. ô  \n3. n  \n4. g  \n5. n  \n6. h  \n7. ệ  \n8. t  \n9. h  \n10. ô  \n11. n  \n12. g  \n13. i  \n14. n  \n15. h  \n16. ồ  \n17. n  \n\nLưu ý: \"công nghệ thông tin\" gồm 17 ký tự (bao gồm cả dấu tiếng Việt).\n\n---\n\n**Bước 2: Đếm số lần xuất hiện chữ \"n\"**\n\nChúng ta sẽ kiểm tra từng ký tự:\n\n1. c → không phải n  \n2. ô → không phải n  \n3. **n** → 1  \n4. g → không phải n  \n5. **n** → 2  \n6. h → không phải n  \n7. ệ → không phải n  \n8. t → không phải n  \n9. h → không phải n  \n10. ô → không phải n  \n11. **n** → 3  \n12. g → không phải n  \n13. i → không phải n  \n14. **n** → 4  \n15. h → không phải n  \n16. ồ → không phải n  \n17. **n** → 5  \n\n---\n\n**Kết luận:** Chữ **\"n\"** xuất hiện **5 lần**.\n\n---\n\n**Đáp án: 5**",
+    "Hãy đánh vần từ \"nhanh nhẹn\" từng chữ cái một:\n\n- n  \n- h  \n- a  \n- n  \n- h  \n- n  \n- h  \n- e  \n- n  \n- h  \n- ẹ  \n- n  \n\nGiờ ta đếm số lần chữ **n** xuất hiện:\n\n- n (1)  \n- n (2)  \n- n (3)  \n- n (4)  \n- n (5)\n\nCác chữ cái có chữ **n** là:  \n- chữ cái thứ 1: n  \n- chữ cái thứ 4: n  \n- chữ cái thứ 6: n  \n- chữ cái thứ 9: n  \n- chữ cái thứ 12: n\n\n→ Có **5** lần chữ **n** xuất hiện.\n\nĐáp án: 5",
+    "Hãy đánh vần từ \"ngoan ngoãn\" từng chữ cái một:\n\n- n  \n- g  \n- o  \n- a  \n- n  \n- (khoảng cách)  \n- n  \n- g  \n- o  \n- a  \n- n  \n\nBây giờ đếm số lần chữ **n** xuất hiện:\n\n- Chữ **n** xuất hiện ở vị trí đầu tiên: 1  \n- Tiếp theo là \"ngoan\" → có **n** ở cuối: 2  \n- Rồi \"ngoãn\" → có **n** ở cuối: 3\n\nVậy chữ **n** xuất hiện **3 lần**.\n\nĐáp án: 3",
+    "Hãy đánh vần từ \"chông chênh\" từng chữ cái một:\n\n- c  \n- h  \n- ơ  \n- n  \n- g  \n- (dấu cách)  \n- c  \n- h  \n- ê  \n- n  \n- h  \n\nBây giờ, ta đếm xem chữ **h** xuất hiện bao nhiêu lần:\n\n- Trong \"chông\": có **h** ở vị trí thứ 2 → 1 lần  \n- Trong \"chênh\": có **h** ở vị trí cuối → 1 lần  \n\nTổng cộng: **2 lần**\n\nVậy đáp án là:  \n**Đáp án: 2**",
+    "Chúng ta sẽ thực hiện từng bước như yêu cầu:\n\n1. **Đánh vần \"thinh thích\" từng chữ cái một**:\n\n   - t  \n   - h  \n   - i  \n   - n  \n   - h  \n   - h  \n   - ớ  \n   - i  \n\n   Lưu ý: \"thinh thích\" gồm 8 chữ cái (tính cả dấu), nhưng khi đánh vần từng chữ cái, ta xét từng ký tự riêng biệt.\n\n   Cụ thể:  \n   t, h, i, n, h, ớ, i\n\n   → Tuy nhiên, \"thinh thích\" viết đúng là: **t-h-i-n-h-ớ-i**\n\n   Vậy các chữ cái (ký tự) lần lượt là:  \n   **t, h, i, n, h, ớ, i**\n\n   (Lưu ý: \"ớ\" là một chữ cái có dấu, nhưng vẫn là một ký tự)\n\n2. **Đếm số lần xuất hiện chữ \"h\"**:\n\n   - t → không phải h  \n   - h → lần 1  \n   - i → không phải h  \n   - n → không phải h  \n   - h → lần 2  \n   - ớ → không phải h  \n   - i → không phải h\n\n   → Chữ **h** xuất hiện **2 lần**\n\n3. **Ghi dòng cuối: Đáp án: <con số>**\n\n   → Đáp án: 2\n\n✅ **Đáp án: 2**"
+   ],
+   "tu_nhan": [
+    6508833,
+    15199549,
+    76318548,
+    63066803,
+    11258543,
+    13168552,
+    59752740,
+    8584138,
+    25475524,
+    16578800,
+    2049665,
+    13975320,
+    8332250,
+    35958420,
+    14216900,
+    37858848,
+    43927514,
+    31826766,
+    39095520,
+    7763544
+   ],
+   "dat_tinh": [
+    6507633,
+    15179649,
+    36468,
+    63078703,
+    11261743,
+    13165752,
+    59752740,
+    8579098,
+    25458524,
+    16534800,
+    2048865,
+    13975920,
+    8331750,
+    35997420,
+    5,
+    37823568,
+    43954614,
+    31862466,
+    39101520,
+    7769944
+   ],
+   "dat_tinh_raw": [
+    "Ta sẽ tính \\( 3201 \\times 2033 \\) bằng cách đặt tính từng bước: nhân 3201 với từng chữ số của 2033 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n**Bước 1: Nhân 3201 với 3 (chữ số hàng đơn vị của 2033)**\n\n\\[\n3201 \\times 3 = 9603\n\\]\n\n---\n\n**Bước 2: Nhân 3201 với 3 (chữ số hàng trăm của 2033)**\n\nChú ý: chữ số 3 ở hàng trăm → tương ứng với \\( 3 \\times 100 = 300 \\), nên ta nhân 3201 với 3 rồi **dịch sang trái 2 chữ số** (tức là thêm 2 chữ số 0 vào cuối).\n\n\\[\n3201 \\times 3 = 9603 \\quad \\Rightarrow \\quad 960300\n\\]\n\n---\n\n**Bước 3: Nhân 3201 với 0 (chữ số hàng chục của 2033)**\n\n\\[\n3201 \\times 0 = 0 \\quad \\Rightarrow \\quad 0 \\text{ (dịch sang trái 1 chữ số → vẫn là 0)}\n\\]\n\n---\n\n**Bước 4: Nhân 3201 với 2 (chữ số hàng nghìn của 2033)**\n\nChữ số 2 ở hàng nghìn → nhân 3201 với 2, rồi **dịch sang trái 3 chữ số** (thêm 3 số 0).\n\n\\[\n3201 \\times 2 = 6402 \\quad \\Rightarrow \\quad 6402000\n\\]\n\n---\n\n**Bước 5: Cộng tất cả các kết quả lại**\n\n\\[\n\\begin{array}{r}\n\\phantom{+} \\phantom{0}9603 \\\\\n\\phantom{+}960300 \\\\\n\\phantom{+} \\phantom{00000}0 \\\\\n+6402000 \\\\\n\\hline\n\\phantom{+}6508633 \\\\\n\\end{array}\n\\]\n\nChi tiết cộng:\n\n- \\( 9603 + 960300 = 969903 \\)\n- \\( 969903 + 0 = 969903 \\)\n- \\( 969903 + 6402000 = 7371903 \\)\n\n**Sai!** Ta đã tính sai ở bước cộng.\n\nHãy cộng cẩn thận từng bước:\n\n\\[\n\\begin{array}{r}\n\\phantom{+} \\phantom{0}9603 \\quad \\text{(từ 3)} \\\\\n+ 960300 \\quad \\text{(từ 300)} \\\\\n+ \\phantom{00000}0 \\quad \\text{(từ 0)} \\\\\n+6402000 \\quad \\text{(từ 2000)} \\\\\n\\hline\n\\end{array}\n\\]\n\nBắt đầu cộng:\n\n1. \\( 9603 + 960300 = 969903 \\)\n2. \\( 969903 + 0 = 969903 \\)\n3. \\( 969903 + 6402000 = 7371903 \\)\n\nVẫn ra 7371903? Nhưng ta cần kiểm tra lại bằng cách tính trực tiếp.\n\n---\n\n**Kiểm tra lại bằng cách tính đúng:**\n\n\\[\n3201 \\times 2033\n\\]\n\nTa có thể tính:\n\n\\[\n3201 \\times 2033 = 3201 \\times (2000 + 30 + 3) = 3201 \\times 2000 + 3201 \\times 30 + 3201 \\times 3\n\\]\n\nTính từng phần:\n\n1. \\( 3201 \\times 2000 = 3201 \\times 2 \\times 1000 = 6402 \\times 1000 = 6,402,000 \\)\n\n2. \\( 3201 \\times 30 = 3201 \\times 3 \\times 10 = 9603 \\times 10 = 96,030 \\)\n\n3. \\( 3201 \\times 3 = 9,603 \\)\n\nCộng lại:\n\n\\[\n6,402,000 + 96,030 = 6,498,030\n\\]\n\\[\n6,498,030 + 9,603 = 6,507,633\n\\]\n\nVậy kết quả đúng là: **6,507,633**\n\n---\n\n**Sửa lại các bước đặt tính:**\n\n- \\( 3201 \\times 3 = 9603 \\) → hàng đơn vị → ghi thẳng\n- \\( 3201 \\times 3 = 9603 \\) → hàng trăm → dịch 2 chữ số → 960300\n- \\( 3201 \\times 0 = 0 \\) → hàng chục → dịch 1 chữ số → 0\n- \\( 3201 \\times 2 = 6402 \\) → hàng nghìn → dịch 3 chữ số → 6402000\n\nCộng:\n\n\\[\n\\begin{array}{r}\n\\phantom{+} \\phantom{0}9603 \\\\\n\\phantom{+}960300 \\\\\n\\phantom{+} \\phantom{00000}0 \\\\\n+6402000 \\\\\n\\hline\n6507633 \\\\\n\\end{array}\n\\]\n\nCộng:\n\n- \\( 9603 + 960300 = 969903 \\)\n- \\( 969903 + 0 = 969903 \\)\n- \\( 969903 + 6402000 = 7,371,903 \\) → **sai**\n\nVì sao sai? Vì ta đã **sai ở vị trí chữ số**.\n\nChữ số 3 ở hàng **trăm** → phải dịch 2 chữ số → 960300 → đúng\n\nChữ số 2 ở hàng **nghìn** → dịch 3 chữ số → 6402000 → đúng\n\nNhưng khi cộng:\n\n\\[\n9603 \\\\\n+ 960300 \\\\\n+ 6402000 \\\\\n\\]\n\nThực hiện cộng:\n\n- 9603\n- + 960300 → 969903\n- + 6402000 → 969903 + 6402000 = ?\n\nTính:\n\n\\[\n969903 + 6402000 = 7,371,903\n\\]\n\nNhưng theo cách tính khác, ta được 6,507,633\n\n→ Có mâu thuẫn.\n\n**Lỗi ở đây:**\n\nChữ số 3 ở hàng **trăm** → nhưng 2033 = 2×1000 + 0×100 + 3×10 + 3×1\n\n→ Sai! 2033:\n\n- Hàng nghìn: 2\n- Hàng trăm: 0\n- Hàng chục: 3\n- Hàng đơn vị: 3\n\n→ Như vậy:\n\n- Nhân với 3 (đơn vị): \\( 3201 \\times 3 = 9603 \\) → không dịch\n- Nhân với 3 (chục): \\( 3201 \\times 3 = 9603 \\) → dịch 1 chữ số → 96030\n- Nhân với 0 (trăm): \\( 3201 \\times 0 = 0 \\) → dịch 2 chữ số → 0\n- Nhân với 2 (nghìn): \\( 3201 \\times 2 = 6402 \\) → dịch 3 chữ số → 6402000\n\n**Sửa lại:**\n\n- \\( 3201 \\times 3 = 9603 \\) → hàng đơn vị → ghi 9603\n- \\( 3201 \\times 3 = 9603 \\) → hàng chục → dịch 1 chữ số → 96030\n- \\( 3201 \\times 0 = 0 \\) → hàng trăm → dịch 2 chữ số → 0\n- \\( 3201 \\times 2 = 6402 \\) → hàng nghìn → dịch 3 chữ số → 6402000\n\nBây giờ cộng:\n\n\\[\n\\begin{array}{r}\n\\phantom{+} \\phantom{0}9603 \\\\\n\\phantom{+} \\phantom{0}96030 \\\\\n\\phantom{+} \\phantom{00000}0 \\\\\n+6402000 \\\\\n\\hline\n\\end{array}\n\\]\n\nCộng:\n\n1. \\( 9603 + 96030 = 105633 \\)\n2. \\( 105633 + 0 = 105633 \\)\n3. \\( 105633 + 6402000 = 6,507,633 \\)\n\n✅ Đúng!\n\n---\n\n**Đáp án: 6507633**\n\n---\n\n**Đáp án: 6507633**",
+    "Ta sẽ tính \\( 5179 \\times 2931 \\) bằng cách đặt tính từng bước: nhân 5179 với từng chữ số của 2931 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n**Bước 1: Nhân 5179 với 1 (chữ số hàng đơn vị của 2931)**\n\n\\[\n5179 \\times 1 = 5179\n\\]\n\n---\n\n**Bước 2: Nhân 5179 với 3 (chữ số hàng chục của 2931)**\n\n\\[\n5179 \\times 3 = 15537\n\\]\n\nVì đây là hàng chục, nên ta **dịch sang trái 1 chữ số** (tức là nhân với 10), nên viết thêm một chữ số 0 ở cuối:\n\n\\[\n15537 \\times 10 = 155370\n\\]\n\n---\n\n**Bước 3: Nhân 5179 với 9 (chữ số hàng trăm của 2931)**\n\n\\[\n5179 \\times 9 = 46611\n\\]\n\nVì đây là hàng trăm, nên ta **dịch sang trái 2 chữ số** (tức là nhân với 100), nên viết thêm hai chữ số 0 ở cuối:\n\n\\[\n46611 \\times 100 = 4661100\n\\]\n\n---\n\n**Bước 4: Nhân 5179 với 2 (chữ số hàng nghìn của 2931)**\n\n\\[\n5179 \\times 2 = 10358\n\\]\n\nVì đây là hàng nghìn, nên ta **dịch sang trái 3 chữ số** (tức là nhân với 1000), nên viết thêm ba chữ số 0 ở cuối:\n\n\\[\n10358 \\times 1000 = 10358000\n\\]\n\n---\n\n**Bước 5: Cộng tất cả các kết quả lại**\n\n\\[\n\\begin{array}{r}\n\\phantom{+} \\phantom{0}5179 \\\\\n+ 155370 \\\\\n+ 4661100 \\\\\n+10358000 \\\\\n\\hline\n\\end{array}\n\\]\n\nTính từng bước:\n\n1. \\( 5179 + 155370 = 160549 \\)  \n2. \\( 160549 + 4661100 = 4821649 \\)  \n3. \\( 4821649 + 10358000 = 15179649 \\)\n\n---\n\n**Đáp án: 15179649**",
+    "Ta sẽ tính \\( 9117 \\times 8364 \\) bằng cách đặt tính từng bước: nhân 9117 với từng chữ số của 8364 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n### Bước 1: Nhân 9117 với từng chữ số của 8364\n\n#### 1. Nhân 9117 với 4 (chữ số hàng đơn vị của 8364)\n\n\\[\n9117 \\times 4 = 36468\n\\]\n\n---\n\n#### 2. Nhân 9117 với 6 (chữ số hàng chục của 8364)\n\n\\[\n9117 \\times 6 = 54702\n\\]\n\nVì 6 ở hàng chục, nên ta **dịch chuyển kết quả sang trái 1 chữ số** (tức là nhân thêm 10):\n\n\\[\n54702 \\times 10 = 547020\n\\]\n\n---\n\n#### 3. Nhân 9117 với 3 (chữ số hàng trăm của 8364)\n\n\\[\n9117 \\times 3 = 27351\n\\]\n\nVì 3 ở hàng trăm, nên ta **dịch chuyển sang trái 2 chữ số** (tức là nhân thêm 100):\n\n\\[\n27351 \\times 100 = 2735100\n\\]\n\n---\n\n#### 4. Nhân 9117 với 8 (chữ số hàng nghìn của 8364)\n\n\\[\n9117 \\times 8 = 72936\n\\]\n\nVì 8 ở hàng nghìn, nên ta **dịch chuyển sang trái 3 chữ số** (tức là nhân thêm 1000):\n\n\\[\n72936 \\times 1000 = 72936000\n\\]\n\n---\n\n### Bước 2: Cộng tất cả các kết quả lại\n\nTa cộng:\n\n\\[\n\\begin{align*}\n&\\quad\\quad\\quad\\quad 36468 \\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\",
+    "Ta sẽ tính \\( 8737 \\times 7219 \\) bằng cách đặt tính từng bước: nhân 8737 với từng chữ số của 7219 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n### Bước 1: Nhân 8737 với từng chữ số của 7219\n\n7219 có 4 chữ số: 7, 2, 1, 9 (từ trái sang phải), nhưng ta sẽ nhân từ phải sang trái (theo thứ tự đơn vị, chục, trăm, nghìn).\n\n---\n\n#### 1. Nhân 8737 với 9 (chữ số hàng đơn vị)\n\n\\[\n8737 \\times 9 = ?\n\\]\n\nTính từng chữ số:\n\n- \\( 7 \\times 9 = 63 \\) → viết 3, nhớ 6\n- \\( 3 \\times 9 = 27 + 6 = 33 \\) → viết 3, nhớ 3\n- \\( 7 \\times 9 = 63 + 3 = 66 \\) → viết 6, nhớ 6\n- \\( 8 \\times 9 = 72 + 6 = 78 \\) → viết 78\n\n→ Kết quả: **78633**\n\n---\n\n#### 2. Nhân 8737 với 1 (chữ số hàng chục) → viết thêm 1 chữ số 0 ở cuối\n\n\\[\n8737 \\times 1 = 8737\n\\]\n\nViết thêm 1 chữ số 0 → **87370**\n\n---\n\n#### 3. Nhân 8737 với 2 (chữ số hàng trăm) → viết thêm 2 chữ số 0 ở cuối\n\n\\[\n8737 \\times 2 = ?\n\\]\n\nTính:\n\n- \\( 7 \\times 2 = 14 \\) → viết 4, nhớ 1\n- \\( 3 \\times 2 = 6 + 1 = 7 \\)\n- \\( 7 \\times 2 = 14 \\) → viết 4, nhớ 1\n- \\( 8 \\times 2 = 16 + 1 = 17 \\)\n\n→ Kết quả: **17474**\n\nViết thêm 2 chữ số 0 → **1747400**\n\n---\n\n#### 4. Nhân 8737 với 7 (chữ số hàng nghìn) → viết thêm 3 chữ số 0 ở cuối\n\n\\[\n8737 \\times 7 = ?\n\\]\n\nTính:\n\n- \\( 7 \\times 7 = 49 \\) → viết 9, nhớ 4\n- \\( 3 \\times 7 = 21 + 4 = 25 \\) → viết 5, nhớ 2\n- \\( 7 \\times 7 = 49 + 2 = 51 \\) → viết 1, nhớ 5\n- \\( 8 \\times 7 = 56 + 5 = 61 \\)\n\n→ Kết quả: **61159**\n\nViết thêm 3 chữ số 0 → **61159000**\n\n---\n\n### Bước 2: Cộng tất cả các kết quả\n\nTa có:\n\n```\n     78633   (từ ×9)\n    87370    (từ ×1, thêm 1 số 0)\n  1747400    (từ ×2, thêm 2 số 0)\n+61159000    (từ ×7, thêm 3 số 0)\n-----------\n```\n\nĐặt tính cột dọc:\n\n```\n      78633\n     87370\n   1747400\n+ 61159000\n----------\n```\n\nCộng từ phải sang trái:\n\n- Hàng đơn vị: 3\n- Hàng chục: 3 + 7 = 10 → viết 0, nhớ 1\n- Hàng trăm: 6 + 3 + 0 + 0 + 1 = 10 → viết 0, nhớ 1\n- Hàng nghìn: 8 + 7 + 4 + 9 + 1 = 29 → viết 9, nhớ 2\n- Hàng chục nghìn: 7 + 8 + 7 + 5 + 2 = 29 → viết 9, nhớ 2\n- Hàng trăm nghìn: 1 + 4 + 1 + 2 = 8\n- Hàng triệu: 6 + 1 = 7\n\nTính cẩn thận từng cột:\n\nViết lại rõ ràng:\n\n```\n      0078633\n      087370\n     1747400\n   +61159000\n   ---------\n   63078703\n```\n\n**Tính lại cẩn thận từng cột từ phải sang trái:**\n\n```\n        78633\n       87370\n     1747400\n   +61159000\n   ---------\n```\n\nBắt đầu cộng:\n\n- Cột 1 (đơn vị): 3 → viết 3\n- Cột 2 (chục): 3 + 7 = 10 → viết 0, nhớ 1\n- Cột 3 (trăm): 6 + 3 + 0 + 0 + 1 = 10 → viết 0, nhớ 1\n- Cột 4 (nghìn): 8 + 7 + 4 + 9 + 1 = 29 → viết 9, nhớ 2\n- Cột 5 (chục nghìn): 7 + 8 + 7 + 5 + 2 = 29 → viết 9, nhớ 2\n- Cột 6 (trăm nghìn): 1 + 4 + 1 + 2 = 8 → viết 8\n- Cột 7 (triệu): 6 + 1 = 7 → viết 7\n\n→ Kết quả: **63078703**\n\n---\n\n### Đáp án: 63078703",
+    "Ta sẽ tính \\( 4439 \\times 2537 \\) bằng cách đặt tính từng bước: nhân 4439 với từng chữ số của 2537 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n**Bước 1: Nhân 4439 với 7 (chữ số hàng đơn vị của 2537)**\n\n\\[\n4439 \\times 7 = 31073\n\\]\n\n---\n\n**Bước 2: Nhân 4439 với 3 (chữ số hàng chục của 2537)**\n\n\\[\n4439 \\times 3 = 13317\n\\]\n\nVì đây là hàng chục, nên ta dịch sang trái 1 chữ số → thêm 1 chữ số 0 vào cuối:\n\n\\[\n13317 \\times 10 = 133170\n\\]\n\n---\n\n**Bước 3: Nhân 4439 với 5 (chữ số hàng trăm của 2537)**\n\n\\[\n4439 \\times 5 = 22195\n\\]\n\nVì đây là hàng trăm, nên dịch sang trái 2 chữ số → thêm 2 chữ số 0:\n\n\\[\n22195 \\times 100 = 2219500\n\\]\n\n---\n\n**Bước 4: Nhân 4439 với 2 (chữ số hàng nghìn của 2537)**\n\n\\[\n4439 \\times 2 = 8878\n\\]\n\nVì đây là hàng nghìn, nên dịch sang trái 3 chữ số → thêm 3 chữ số 0:\n\n\\[\n8878 \\times 1000 = 8878000\n\\]\n\n---\n\n**Bước 5: Cộng tất cả các kết quả lại**\n\n\\[\n\\begin{array}{r}\n\\phantom{+} \\phantom{0}31073 \\\\\n+ \\phantom{0}133170 \\\\\n+ \\phantom{0}2219500 \\\\\n+ \\phantom{0}8878000 \\\\\n\\hline\n\\phantom{0}11267143 \\\\\n\\end{array}\n\\]\n\n**Tính từng bước:**\n\n- \\( 31073 + 133170 = 164243 \\)\n- \\( 164243 + 2219500 = 2383743 \\)\n- \\( 2383743 + 8878000 = 11261743 \\)\n\n**Sửa lại:**\n\nTính lại cẩn thận:\n\n\\[\n31073 + 133170 = 164243\n\\]\n\\[\n164243 + 2219500 = 2383743\n\\]\n\\[\n2383743 + 8878000 = 11261743\n\\]\n\n**Kiểm tra lại bằng máy tính hoặc cách khác:**\n\nThử tính \\( 4439 \\times 2537 \\):\n\nTa có thể kiểm tra:\n\n\\[\n4439 \\times 2537 = ?\n\\]\n\nDùng cách nhân:\n\n\\[\n4439 \\times 2537 = 4439 \\times (2500 + 37) = 4439 \\times 2500 + 4439 \\times 37\n\\]\n\n- \\( 4439 \\times 2500 = 4439 \\times 25 \\times 100 \\)\n\n\\[\n4439 \\times 25 = 4439 \\times (100/4) = (4439 \\times 100) / 4 = 443900 / 4 = 110975\n\\]\n\n→ \\( 110975 \\times 100 = 11097500 \\)\n\n- \\( 4439 \\times 37 \\)\n\n\\[\n4439 \\times 30 = 133170 \\\\\n4439 \\times 7 = 31073 \\\\\n\\Rightarrow 133170 + 31073 = 164243\n\\]\n\nCộng lại:\n\n\\[\n11097500 + 164243 = 11261743\n\\]\n\n✅ Kết quả đúng.\n\n---\n\n**Đáp án: 11261743**",
+    "Ta sẽ tính \\( 8993 \\times 1464 \\) bằng cách đặt tính từng bước: nhân 8993 với từng chữ số của 1464 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n**Bước 1: Nhân 8993 với 4 (chữ số hàng đơn vị của 1464)**\n\n\\[\n8993 \\times 4 = 35972\n\\]\n\n---\n\n**Bước 2: Nhân 8993 với 6 (chữ số hàng chục của 1464)**\n\n\\[\n8993 \\times 6 = 53958\n\\]\n\nVì 6 ở hàng chục, nên ta dịch sang trái 1 chữ số → thêm 1 chữ số 0 vào cuối:\n\n\\[\n53958 \\times 10 = 539580\n\\]\n\n---\n\n**Bước 3: Nhân 8993 với 4 (chữ số hàng trăm của 1464)**\n\n\\[\n8993 \\times 4 = 35972\n\\]\n\nVì 4 ở hàng trăm, nên ta dịch sang trái 2 chữ số → thêm 2 chữ số 0 vào cuối:\n\n\\[\n35972 \\times 100 = 3597200\n\\]\n\n---\n\n**Bước 4: Nhân 8993 với 1 (chữ số hàng nghìn của 1464)**\n\n\\[\n8993 \\times 1 = 8993\n\\]\n\nVì 1 ở hàng nghìn, nên ta dịch sang trái 3 chữ số → thêm 3 chữ số 0 vào cuối:\n\n\\[\n8993 \\times 1000 = 8993000\n\\]\n\n---\n\n**Bước 5: Cộng tất cả các kết quả lại**\n\n\\[\n\\begin{array}{r}\n\\phantom{+}35972 \\\\\n+539580 \\\\\n+3597200 \\\\\n+8993000 \\\\\n\\hline\n\\end{array}\n\\]\n\nTính từng bước:\n\n1. \\( 35972 + 539580 = 575552 \\)\n\n2. \\( 575552 + 3597200 = 4172752 \\)\n\n3. \\( 4172752 + 8993000 = 13165752 \\)\n\n---\n\n**Đáp án: 13165752**",
+    "Ta cần tính:  \n**7386 × 8090**\n\nTa sẽ thực hiện phép nhân theo từng bước, nhân 7386 với từng chữ số của 8090 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n### Bước 1: Viết phép nhân theo cột\n\n```\n      7386\n    × 8090\n    ------\n```\n\nChú ý: 8090 có 4 chữ số: 8, 0, 9, 0  \nTa sẽ nhân 7386 lần lượt với:\n\n- 0 (hàng đơn vị)\n- 9 (hàng chục)\n- 0 (hàng trăm)\n- 8 (hàng nghìn)\n\nVà mỗi lần nhân, ta dịch sang trái một vị trí (tương ứng với số 0 ở cuối).\n\n---\n\n### Bước 2: Nhân từng phần\n\n#### 1. Nhân 7386 × 0 (hàng đơn vị)\n\n```\n7386 × 0 = 0\n```\n\nViết kết quả:  \n```\n     0\n```\n\n(Đây là dòng đầu tiên, không cần dịch)\n\n---\n\n#### 2. Nhân 7386 × 9 (hàng chục) → dịch sang trái 1 vị trí (tức là nhân với 10)\n\n```\n7386 × 9 = ?\n```\n\nTính từng bước:\n\n- 6 × 9 = 54 → viết 4, nhớ 5\n- 8 × 9 = 72 + 5 = 77 → viết 7, nhớ 7\n- 3 × 9 = 27 + 7 = 34 → viết 4, nhớ 3\n- 7 × 9 = 63 + 3 = 66 → viết 66\n\n→ Kết quả: **66474**\n\nVì đây là hàng chục, ta **dịch sang trái 1 vị trí** → thêm một chữ số 0 vào cuối:\n\n→ **664740**\n\n---\n\n#### 3. Nhân 7386 × 0 (hàng trăm) → dịch sang trái 2 vị trí\n\n```\n7386 × 0 = 0\n```\n\nDịch sang trái 2 vị trí → vẫn là **00** → kết quả là **0**\n\n---\n\n#### 4. Nhân 7386 × 8 (hàng nghìn) → dịch sang trái 3 vị trí\n\n```\n7386 × 8 = ?\n```\n\nTính:\n\n- 6 × 8 = 48 → viết 8, nhớ 4\n- 8 × 8 = 64 + 4 = 68 → viết 8, nhớ 6\n- 3 × 8 = 24 + 6 = 30 → viết 0, nhớ 3\n- 7 × 8 = 56 + 3 = 59 → viết 59\n\n→ Kết quả: **59088**\n\nVì đây là hàng nghìn, ta **dịch sang trái 3 vị trí** → thêm 3 chữ số 0 vào cuối:\n\n→ **59088000**\n\n---\n\n### Bước 3: Cộng tất cả các kết quả\n\nTa có:\n\n```\n       0        (từ ×0)\n     664740     (từ ×9, dịch 1)\n        0       (từ ×0, dịch 2)\n  59088000     (từ ×8, dịch 3)\n```\n\nCộng:\n\n```\n     0\n  664740\n     0\n59088000\n--------\n```\n\nCộng:\n\n- 59088000\n+   664740\n= **59752740**\n\n---\n\n### Đáp án: 59752740",
+    "Ta sẽ tính \\( 1034 \\times 8297 \\) bằng cách đặt tính từng bước: nhân 1034 với từng chữ số của 8297 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n**Bước 1: Nhân 1034 với 7 (chữ số hàng đơn vị của 8297)**\n\n\\[\n1034 \\times 7 = 7238\n\\]\n\n---\n\n**Bước 2: Nhân 1034 với 9 (chữ số hàng chục của 8297)**\n\n\\[\n1034 \\times 9 = 9306\n\\]\n\nVì 9 ở hàng chục, nên ta dịch sang trái 1 chữ số → thêm 1 chữ số 0 vào cuối:\n\n\\[\n9306 \\times 10 = 93060\n\\]\n\n---\n\n**Bước 3: Nhân 1034 với 2 (chữ số hàng trăm của 8297)**\n\n\\[\n1034 \\times 2 = 2068\n\\]\n\nVì 2 ở hàng trăm, nên dịch sang trái 2 chữ số → thêm 2 chữ số 0:\n\n\\[\n2068 \\times 100 = 206800\n\\]\n\n---\n\n**Bước 4: Nhân 1034 với 8 (chữ số hàng nghìn của 8297)**\n\n\\[\n1034 \\times 8 = 8272\n\\]\n\nVì 8 ở hàng nghìn, nên dịch sang trái 3 chữ số → thêm 3 chữ số 0:\n\n\\[\n8272 \\times 1000 = 8272000\n\\]\n\n---\n\n**Bước 5: Cộng tất cả các kết quả lại**\n\n\\[\n\\begin{align*}\n&\\phantom{+} \\phantom{0}7238 \\\\\n&+ \\phantom{0}93060 \\\\\n&+ 206800 \\\\\n&+ 8272000 \\\\\n\\hline\n&= 8585218 \\\\\n\\end{align*}\n\\]\n\nTính cụ thể:\n\n- \\( 7238 + 93060 = 100298 \\)\n- \\( 100298 + 206800 = 307098 \\)\n- \\( 307098 + 8272000 = 8579098 \\)\n\n**Sai sót ở trên!** Hãy kiểm tra lại phép cộng:\n\nThử lại từng bước:\n\n1. \\( 7238 + 93060 = 100298 \\) ✅  \n2. \\( 100298 + 206800 = 307098 \\) ✅  \n3. \\( 307098 + 8272000 = ? \\)\n\n\\[\n307098 + 8272000 = 8579098\n\\]\n\nNhưng ta cần kiểm tra lại vì có thể sai ở phép nhân.\n\n---\n\n**Kiểm tra lại các phép nhân:**\n\n- \\( 1034 \\times 7 = 7238 \\) ✅  \n- \\( 1034 \\times 9 = 9306 \\) ✅  \n- \\( 1034 \\times 2 = 2068 \\) ✅  \n- \\( 1034 \\times 8 = 8272 \\) ✅\n\nCác phép nhân đúng.\n\nBây giờ cộng lại cẩn thận:\n\n\\[\n\\begin{array}{r}\n\\phantom{0}7238 \\\\\n+93060 \\\\\n+206800 \\\\\n+8272000 \\\\\n\\hline\n\\end{array}\n\\]\n\nViết theo hàng:\n\n```\n     7238\n    93060\n   206800\n  8272000\n  --------\n```\n\nCộng từ phải sang trái:\n\n- Hàng đơn vị: 8  \n- Hàng chục: 3 + 6 = 9  \n- Hàng trăm: 2 + 0 + 0 = 2  \n- Hàng nghìn: 7 + 3 + 8 + 0 = 18 → viết 8, nhớ 1  \n- Hàng chục nghìn: 0 + 9 + 6 + 2 + 1 (nhớ) = 18 → viết 8, nhớ 1  \n- Hàng trăm nghìn: 0 + 0 + 0 + 7 + 1 = 8  \n- Hàng triệu: 8\n\nTính từng bước:\n\n- 7238  \n- + 93060 = 100298  \n- + 206800 = 307098  \n- + 8272000 = 8579098\n\nVậy tổng là **8579098**\n\nNhưng hãy kiểm tra bằng cách tính trực tiếp:\n\n\\[\n1034 \\times 8297\n\\]\n\nTa có thể kiểm tra:\n\n\\[\n1034 \\times 8297 = ?\n\\]\n\nDùng máy tính hoặc tính nhanh:\n\n\\[\n1034 \\times 8297 = 1034 \\times (8300 - 3) = 1034 \\times 8300 - 1034 \\times 3\n\\]\n\n- \\( 1034 \\times 8300 = 1034 \\times 83 \\times 100 \\)\n\nTính \\( 1034 \\times 83 \\):\n\n\\[\n1034 \\times 80 = 82720 \\\\\n1034 \\times 3 = 3102 \\\\\n\\Rightarrow 82720 + 3102 = 85822\n\\]\n\n→ \\( 85822 \\times 100 = 8582200 \\)\n\nTính \\( 1034 \\times 3 = 3102 \\)\n\nVậy:\n\n\\[\n8582200 - 3102 = 8579098\n\\]\n\n✅ Kết quả đúng.\n\n---\n\n**Đáp án: 8579098**",
+    "Ta sẽ tính:  \n**5363 × 4748**  \nbằng cách đặt tính từng bước: nhân 5363 với từng chữ số của 4748 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n### Bước 1: Nhân 5363 với 8 (chữ số hàng đơn vị của 4748)\n\n```\n     5363\n   ×   8\n   ------\n    42904\n```\n\n**Giải thích:**  \n3×8 = 24 → viết 4, nhớ 2  \n6×8 = 48 + 2 = 50 → viết 0, nhớ 5  \n3×8 = 24 + 5 = 29 → viết 9, nhớ 2  \n5×8 = 40 + 2 = 42 → viết 42\n\n→ Kết quả: **42904**\n\n---\n\n### Bước 2: Nhân 5363 với 4 (chữ số hàng chục của 4748)\n\nVì là hàng chục, nên ta **dịch sang trái 1 chữ số** (tức là thêm 1 chữ số 0 vào cuối).\n\n```\n     5363\n   ×  40\n   ------\n   214520\n```\n\nTính:  \n3×4 = 12 → viết 2, nhớ 1  \n6×4 = 24 + 1 = 25 → viết 5, nhớ 2  \n3×4 = 12 + 2 = 14 → viết 4, nhớ 1  \n5×4 = 20 + 1 = 21 → viết 21\n\n→ 21452, thêm 0 → **214520**\n\n---\n\n### Bước 3: Nhân 5363 với 7 (chữ số hàng trăm của 4748)\n\nVì là hàng trăm, nên ta **dịch sang trái 2 chữ số** (thêm 2 chữ số 0).\n\n```\n     5363\n   × 700\n   ------\n  3754100\n```\n\nTính:  \n3×7 = 21 → viết 1, nhớ 2  \n6×7 = 42 + 2 = 44 → viết 4, nhớ 4  \n3×7 = 21 + 4 = 25 → viết 5, nhớ 2  \n5×7 = 35 + 2 = 37 → viết 37\n\n→ 37541, thêm 2 số 0 → **3754100**\n\n---\n\n### Bước 4: Nhân 5363 với 4 (chữ số hàng nghìn của 4748)\n\nVì là hàng nghìn, nên ta **dịch sang trái 3 chữ số** (thêm 3 chữ số 0).\n\n```\n     5363\n   ×4000\n   ------\n 21452000\n```\n\nTính:  \n5363 × 4 = 21452 → thêm 3 số 0 → **21452000**\n\n---\n\n### Bước 5: Cộng tất cả các kết quả\n\n```\n     42904   (×8)\n   214520    (×40)\n  3754100    (×700)\n 21452000    (×4000)\n ---------\n```\n\nĐặt tính cộng:\n\n```\n     42904\n    214520\n   3754100\n  21452000\n  ---------\n```\n\nCộng từng hàng từ phải sang trái:\n\n- Hàng đơn vị: 4\n- Hàng chục: 0 + 2 = 2\n- Hàng trăm: 9 + 5 + 0 = 14 → viết 4, nhớ 1\n- Hàng nghìn: 2 + 4 + 1 + 0 + 1 (nhớ) = 8\n- Hàng chục nghìn: 1 + 5 + 4 + 2 = 12 → viết 2, nhớ 1\n- Hàng trăm nghìn: 4 + 7 + 5 + 5 + 1 (nhớ) = 22 → viết 2, nhớ 2\n- Hàng triệu: 2 + 1 + 7 + 2 (nhớ) = 12 → viết 2, nhớ 1\n- Hàng chục triệu: 1 + 1 (nhớ) = 2\n\nTính cẩn thận:\n\nViết lại các số theo hàng:\n\n```\n     0042904\n     0214520\n     3754100\n    21452000\n   ---------\n```\n\nCộng:\n\n```\n     0042904\n     0214520\n     3754100\n    21452000\n   ---------\n    25458524\n```\n\n**Kiểm tra lại bằng cách cộng từng hàng:**\n\n- Đơn vị: 4\n- Chục: 0 + 2 = 2\n- Trăm: 9 + 5 + 0 = 14 → viết 4, nhớ 1\n- Nghìn: 2 + 4 + 1 + 0 + 1 = 8\n- Chục nghìn: 1 + 5 + 4 + 2 = 12 → viết 2, nhớ 1\n- Trăm nghìn: 4 + 7 + 5 + 5 + 1 = 22 → viết 2, nhớ 2\n- Triệu: 2 + 1 + 7 + 2 = 12 → viết 2, nhớ 1\n- Chục triệu: 1 + 1 = 2\n\n→ Kết quả: **25458524**\n\n---\n\n### Đáp án: 25458524",
+    "Ta cần tính:  \n**2674 × 6200**\n\n---\n\n### Bước 1: Phân tích 6200  \n6200 = 62 × 100  \nDo đó:  \n2674 × 6200 = 2674 × 62 × 100\n\nNhưng theo yêu cầu, ta sẽ **nhân 2674 với từng chữ số của 6200**, theo cách đặt tính như nhân thông thường.\n\n---\n\n### Bước 2: Đặt tính nhân 2674 × 6200\n\nTa viết:\n\n```\n     2674\n   × 6200\n   ------\n```\n\nVì 6200 có hai chữ số 0 ở cuối, nên ta có thể nhân 2674 với 62 trước, rồi thêm hai chữ số 0 vào kết quả.\n\nTuy nhiên, theo yêu cầu: **nhân 2674 với từng chữ số của 6200**, tức là:\n\n- Nhân 2674 với 0 (hàng đơn vị)\n- Nhân 2674 với 0 (hàng chục)\n- Nhân 2674 với 2 (hàng trăm)\n- Nhân 2674 với 6 (hàng nghìn)\n\nVì 6200 = 6×1000 + 2×100 + 0×10 + 0×1\n\n---\n\n### Bước 3: Nhân từng chữ số\n\n#### 1. 2674 × 0 (hàng đơn vị)  \n= 0  \nViết: 0\n\n#### 2. 2674 × 0 (hàng chục)  \n= 0  \nViết: 00 (dời 1 vị trí sang trái)\n\n#### 3. 2674 × 2 (hàng trăm)  \n= 2674 × 2 = 5348  \nViết: 5348, dời 2 vị trí sang trái (vì hàng trăm → vị trí thứ 3 từ phải)\n\n#### 4. 2674 × 6 (hàng nghìn)  \n= 2674 × 6\n\nTính:  \n6 × 4 = 24 → viết 4, nhớ 2  \n6 × 7 = 42 + 2 = 44 → viết 4, nhớ 4  \n6 × 6 = 36 + 4 = 40 → viết 0, nhớ 4  \n6 × 2 = 12 + 4 = 16 → viết 16\n\n→ Kết quả: 16044\n\nViết: 16044, dời 3 vị trí sang trái (vì hàng nghìn → vị trí thứ 4 từ phải)\n\n---\n\n### Bước 4: Viết các tích riêng và cộng lại\n\n```\n       2674\n     × 6200\n     ------\n         0000   ← 2674 × 0 (đơn vị)\n        0000    ← 2674 × 0 (chục)\n       5348     ← 2674 × 2 (trăm) → dời 2 vị trí\n     16044      ← 2674 × 6 (nghìn) → dời 3 vị trí\n     --------\n```\n\nBây giờ ta cộng các kết quả:\n\n```\n       0000\n      0000\n     5348\n   16044\n   ------\n```\n\nĐặt thẳng cột:\n\n```\n     0000\n    0000\n   5348\n 16044\n ------\n```\n\nCộng từ phải sang trái:\n\n- Hàng đơn vị: 0 + 0 + 8 = 8\n- Hàng chục: 0 + 0 + 4 = 4\n- Hàng trăm: 0 + 0 + 3 = 3\n- Hàng nghìn: 0 + 0 + 5 + 4 = 9\n- Hàng chục nghìn: 0 + 0 + 6 + 0 = 6\n- Hàng trăm nghìn: 1\n\n→ Kết quả: **16534800**\n\n---\n\n### Đáp án: 16534800",
+    "Ta sẽ tính \\( 1501 \\times 1365 \\) bằng cách đặt tính từng bước: nhân 1501 với từng chữ số của 1365 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n**Bước 1: Nhân 1501 với 5 (chữ số hàng đơn vị của 1365)**\n\n\\[\n1501 \\times 5 = 7505\n\\]\n\n---\n\n**Bước 2: Nhân 1501 với 6 (chữ số hàng chục của 1365)**\n\n\\[\n1501 \\times 6 = 9006\n\\]\n\nVì 6 ở hàng chục, nên ta dịch sang trái 1 chữ số → thêm 1 chữ số 0 vào cuối:\n\n\\[\n9006 \\times 10 = 90060\n\\]\n\n---\n\n**Bước 3: Nhân 1501 với 3 (chữ số hàng trăm của 1365)**\n\n\\[\n1501 \\times 3 = 4503\n\\]\n\nVì 3 ở hàng trăm, nên ta dịch sang trái 2 chữ số → thêm 2 chữ số 0 vào cuối:\n\n\\[\n4503 \\times 100 = 450300\n\\]\n\n---\n\n**Bước 4: Nhân 1501 với 1 (chữ số hàng nghìn của 1365)**\n\n\\[\n1501 \\times 1 = 1501\n\\]\n\nVì 1 ở hàng nghìn, nên ta dịch sang trái 3 chữ số → thêm 3 chữ số 0 vào cuối:\n\n\\[\n1501 \\times 1000 = 1501000\n\\]\n\n---\n\n**Bước 5: Cộng tất cả các kết quả lại**\n\n\\[\n\\begin{array}{r}\n\\phantom{+} \\phantom{0}7505 \\\\\n+ \\phantom{0}90060 \\\\\n+ \\phantom{0}450300 \\\\\n+ 1501000 \\\\\n\\hline\n\\phantom{0}2048665 \\\\\n\\end{array}\n\\]\n\nTính từng bước:\n\n- \\( 7505 + 90060 = 97565 \\)\n- \\( 97565 + 450300 = 547865 \\)\n- \\( 547865 + 1501000 = 2048865 \\)\n\n**Sửa lại:**\n\nTính lại cẩn thận:\n\n\\[\n7505 + 90060 = 97565 \\\\\n97565 + 450300 = 547865 \\\\\n547865 + 1501000 = 2048865\n\\]\n\n✅ Đúng.\n\n---\n\n**Đáp án: 2048865**",
+    "Ta sẽ tính \\( 1416 \\times 9870 \\) bằng cách đặt tính từng bước, nhân 1416 với từng chữ số của 9870 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n### Bước 1: Viết phép nhân theo cột\n\n```\n     1416\n   × 9870\n   ------\n```\n\nChú ý: 9870 có 4 chữ số: 9, 8, 7, 0. Ta sẽ nhân 1416 lần lượt với 0, 7, 8, 9, nhưng nhớ thêm số 0 vào vị trí phù hợp (do vị trí hàng chục, trăm, nghìn).\n\n---\n\n### Bước 2: Nhân 1416 với từng chữ số của 9870\n\n#### 1. Nhân 1416 với 0 (hàng đơn vị)\n\n\\[\n1416 \\times 0 = 0\n\\]\n\nViết kết quả:  \n```\n     1416\n   ×  0\n   ----\n      0\n```\n\n→ Ghi 0 (ở hàng đơn vị)\n\n---\n\n#### 2. Nhân 1416 với 7 (hàng chục)\n\n\\[\n1416 \\times 7 = ?\n\\]\n\nTính từng bước:\n\n- \\( 6 \\times 7 = 42 \\) → viết 2, nhớ 4\n- \\( 1 \\times 7 = 7 + 4 = 11 \\) → viết 1, nhớ 1\n- \\( 4 \\times 7 = 28 + 1 = 29 \\) → viết 9, nhớ 2\n- \\( 1 \\times 7 = 7 + 2 = 9 \\)\n\n→ Kết quả: 9912\n\nVì đây là hàng chục, nên ta **dịch sang trái 1 chữ số** (thêm 1 số 0 vào cuối):\n\n→ 99120\n\n---\n\n#### 3. Nhân 1416 với 8 (hàng trăm)\n\n\\[\n1416 \\times 8 = ?\n\\]\n\nTính:\n\n- \\( 6 \\times 8 = 48 \\) → viết 8, nhớ 4\n- \\( 1 \\times 8 = 8 + 4 = 12 \\) → viết 2, nhớ 1\n- \\( 4 \\times 8 = 32 + 1 = 33 \\) → viết 3, nhớ 3\n- \\( 1 \\times 8 = 8 + 3 = 11 \\)\n\n→ Kết quả: 11328\n\nVì đây là hàng trăm, nên **dịch sang trái 2 chữ số** (thêm 2 số 0 vào cuối):\n\n→ 1132800\n\n---\n\n#### 4. Nhân 1416 với 9 (hàng nghìn)\n\n\\[\n1416 \\times 9 = ?\n\\]\n\nTính:\n\n- \\( 6 \\times 9 = 54 \\) → viết 4, nhớ 5\n- \\( 1 \\times 9 = 9 + 5 = 14 \\) → viết 4, nhớ 1\n- \\( 4 \\times 9 = 36 + 1 = 37 \\) → viết 7, nhớ 3\n- \\( 1 \\times 9 = 9 + 3 = 12 \\)\n\n→ Kết quả: 12744\n\nVì đây là hàng nghìn, nên **dịch sang trái 3 chữ số** (thêm 3 số 0 vào cuối):\n\n→ 12744000\n\n---\n\n### Bước 3: Cộng tất cả các kết quả\n\nTa có:\n\n- \\( 1416 \\times 0 = 0 \\)\n- \\( 1416 \\times 70 = 99120 \\)\n- \\( 1416 \\times 800 = 1132800 \\)\n- \\( 1416 \\times 9000 = 12744000 \\)\n\nCộng:\n\n```\n     12744000\n      1132800\n       99120\n         + 0\n   -----------\n```\n\nTính từng bước:\n\n1. \\( 12744000 + 1132800 = 13876800 \\)\n2. \\( 13876800 + 99120 = 13975920 \\)\n\n---\n\n### Đáp án: 13975920",
+    "Ta sẽ tính:  \n**1150 × 7245**  \nbằng cách đặt tính từng bước: nhân 1150 với từng chữ số của 7245 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n### Bước 1: Viết phép tính theo cột\n\n```\n      1150\n    × 7245\n    ------\n```\n\nTa sẽ nhân 1150 lần lượt với từng chữ số của 7245, bắt đầu từ chữ số hàng đơn vị (5), rồi đến hàng chục (4), hàng trăm (2), hàng nghìn (7).\n\n---\n\n### Bước 2: Nhân 1150 với từng chữ số\n\n#### 1. Nhân 1150 × 5 (hàng đơn vị)\n\n```\n  1150\n×    5\n-----\n  5750\n```\n\n→ Kết quả: **5750**\n\n---\n\n#### 2. Nhân 1150 × 4 (hàng chục) → cần dịch sang trái 1 chữ số (tức là ×10)\n\n```\n  1150\n×   40\n-----\n 46000\n```\n\n→ 1150 × 4 = 4600, rồi thêm 1 chữ số 0 → **46000**\n\n---\n\n#### 3. Nhân 1150 × 2 (hàng trăm) → cần dịch sang trái 2 chữ số (tức là ×100)\n\n```\n  1150\n×  200\n-----\n 230000\n```\n\n→ 1150 × 2 = 2300, thêm 2 chữ số 0 → **230000**\n\n---\n\n#### 4. Nhân 1150 × 7 (hàng nghìn) → cần dịch sang trái 3 chữ số (tức là ×1000)\n\n```\n  1150\n× 7000\n-----\n 8050000\n```\n\n→ 1150 × 7 = 8050, thêm 3 chữ số 0 → **8050000**\n\n---\n\n### Bước 3: Cộng tất cả các kết quả\n\n```\n     5750   (×5)\n    46000   (×40)\n   230000   (×200)\n  8050000   (×7000)\n  --------\n```\n\nCộng từng hàng:\n\n```\n     5750\n    46000\n   230000\n  8050000\n  --------\n  8331750\n```\n\n**Cộng từng bước:**\n\n- 5750 + 46000 = 51750  \n- 51750 + 230000 = 281750  \n- 281750 + 8050000 = **8331750**\n\n---\n\n### Đáp án: 8331750",
+    "Ta sẽ tính:  \n**4548 × 7915**  \nbằng cách đặt tính từng bước: nhân 4548 với từng chữ số của 7915 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n### Bước 1: Nhân 4548 với 5 (chữ số hàng đơn vị của 7915)\n\n```\n    4548\n  ×   5\n  ------\n   22740\n```\n\n→ 4548 × 5 = **22740**\n\n---\n\n### Bước 2: Nhân 4548 với 1 (chữ số hàng chục của 7915)\n\n```\n    4548\n  ×  10\n  ------\n   45480\n```\n\n→ 4548 × 1 = 4548, nhưng vì là hàng chục nên dịch sang trái 1 chữ số → **45480**\n\n---\n\n### Bước 3: Nhân 4548 với 9 (chữ số hàng trăm của 7915)\n\n```\n    4548\n  ×  900\n  ------\n  4093200\n```\n\n→ 4548 × 9 = 40932, nhân với 100 → **4093200**\n\n---\n\n### Bước 4: Nhân 4548 với 7 (chữ số hàng nghìn của 7915)\n\n```\n    4548\n  × 7000\n  ------\n 31836000\n```\n\n→ 4548 × 7 = 31836, nhân với 1000 → **31836000**\n\n---\n\n### Bước 5: Cộng tất cả các kết quả lại\n\n```\n     22740   (từ ×5)\n    45480    (từ ×10)\n  4093200    (từ ×900)\n+31836000    (từ ×7000)\n-----------\n```\n\nTính từng bước:\n\n1. 22740 + 45480 = **68220**  \n2. 68220 + 4093200 = **4161420**  \n3. 4161420 + 31836000 = **35997420**\n\n---\n\n### Đáp án: 35997420",
+    "Ta sẽ tính \\( 1475 \\times 9644 \\) bằng cách đặt tính từng bước: nhân 1475 với từng chữ số của 9644 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n**Bước 1: Nhân 1475 với 4 (chữ số hàng đơn vị của 9644)**\n\n\\[\n1475 \\times 4 = 5900\n\\]\n\n---\n\n**Bước 2: Nhân 1475 với 4 (chữ số hàng chục của 9644)** → nhưng vì là hàng chục, nên phải dịch sang trái 1 chữ số (tức là nhân với 10)\n\n\\[\n1475 \\times 40 = 1475 \\times 4 \\times 10 = 5900 \\times 10 = 59000\n\\]\n\n---\n\n**Bước 3: Nhân 1475 với 6 (chữ số hàng trăm của 9644)** → dịch sang trái 2 chữ số (nhân với 100)\n\n\\[\n1475 \\times 600 = 1475 \\times 6 \\times 100\n\\]\n\nTính \\( 1475 \\times 6 \\):\n\n\\[\n1475 \\times 6 = (1400 \\times 6) + (75 \\times 6) = 8400 + 450 = 8850\n\\]\n\nSuy ra:\n\n\\[\n1475 \\times 600 = 8850 \\times 100 = 885000\n\\]\n\n---\n\n**Bước 4: Nhân 1475 với 9 (chữ số hàng nghìn của 9644)** → dịch sang trái 3 chữ số (nhân với 1000)\n\n\\[\n1475 \\times 9000 = 1475 \\times 9 \\times 1000\n\\]\n\nTính \\( 1475 \\times 9 \\):\n\n\\[\n1475 \\times 9 = (1400 \\times 9) + (75 \\times 9) = 12600 + 675 = 13275\n\\]\n\nSuy ra:\n\n\\[\n1475 \\times 9000 = 13275 \\times 1000 = 13275000\n\\]\n\n---\n\n**Bước 5: Cộng tất cả các kết quả lại**\n\n\\[\n\\begin{align*}\n&\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\quad\\",
+    "Ta sẽ tính tích:  \n**4632 × 8174**  \nbằng cách đặt tính từng bước: nhân 4632 với từng chữ số của 8174 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n### Bước 1: Nhân 4632 với 4 (chữ số hàng đơn vị của 8174)\n\n```\n    4632\n  ×   4\n  ------\n   18528\n```\n\n→ 4632 × 4 = 18528\n\n---\n\n### Bước 2: Nhân 4632 với 7 (chữ số hàng chục của 8174)\n\n→ 4632 × 7 = ?\n\nTính từng phần:\n\n- 2 × 7 = 14 → ghi 4, nhớ 1\n- 3 × 7 = 21 + 1 = 22 → ghi 2, nhớ 2\n- 6 × 7 = 42 + 2 = 44 → ghi 4, nhớ 4\n- 4 × 7 = 28 + 4 = 32 → ghi 32\n\n→ 4632 × 7 = **32424**\n\nVì 7 ở hàng chục, nên ta **dịch sang trái 1 chữ số** (thêm 1 số 0 ở cuối):\n\n→ 324240\n\n---\n\n### Bước 3: Nhân 4632 với 1 (chữ số hàng trăm của 8174)\n\n→ 4632 × 1 = 4632\n\nVì 1 ở hàng trăm, nên ta **dịch sang trái 2 chữ số** (thêm 2 số 0 ở cuối):\n\n→ 463200\n\n---\n\n### Bước 4: Nhân 4632 với 8 (chữ số hàng nghìn của 8174)\n\n→ 4632 × 8 = ?\n\nTính:\n\n- 2 × 8 = 16 → ghi 6, nhớ 1\n- 3 × 8 = 24 + 1 = 25 → ghi 5, nhớ 2\n- 6 × 8 = 48 + 2 = 50 → ghi 0, nhớ 5\n- 4 × 8 = 32 + 5 = 37 → ghi 37\n\n→ 4632 × 8 = **37056**\n\nVì 8 ở hàng nghìn, nên ta **dịch sang trái 3 chữ số** (thêm 3 số 0 ở cuối):\n\n→ 37056000\n\n---\n\n### Bước 5: Cộng tất cả các kết quả\n\nTa có:\n\n```\n     18528   (từ ×4)\n    324240   (từ ×7, thêm 1 số 0)\n   463200    (từ ×1, thêm 2 số 0)\n+37056000   (từ ×8, thêm 3 số 0)\n-----------\n```\n\nĐặt tính cột dọc:\n\n```\n      18528\n     324240\n    463200\n+37056000\n---------\n```\n\nCộng từ phải sang trái:\n\n```\n     18528\n    324240\n   463200\n+37056000\n---------\n```\n\nBắt đầu cộng:\n\n- Hàng đơn vị: 8\n- Hàng chục: 2 + 4 = 6\n- Hàng trăm: 5 + 2 + 0 = 7\n- Hàng nghìn: 8 + 4 + 2 + 0 = 14 → ghi 4, nhớ 1\n- Hàng chục nghìn: 1 + 2 + 3 + 6 + 0 = 12 + 1 (nhớ) = 13 → ghi 3, nhớ 1\n- Hàng trăm nghìn: 3 + 6 + 5 + 1 (nhớ) = 15 → ghi 5, nhớ 1\n- Hàng triệu: 7 + 0 + 1 (nhớ) = 8\n- Hàng chục triệu: 3\n\nTính cẩn thận từng bước:\n\nViết lại các số theo đúng vị trí:\n\n```\n     0018528\n     0324240\n     0463200\n   +37056000\n   ---------\n```\n\nCộng:\n\n```\n     0018528\n     0324240\n     0463200\n   +37056000\n   ---------\n   37823568\n```\n\n**Kiểm tra lại bằng cách cộng từng cột từ phải sang trái:**\n\n- Cột 1 (đơn vị): 8 → ghi 8\n- Cột 2 (chục): 2 + 4 = 6 → ghi 6\n- Cột 3 (trăm): 5 + 2 + 0 = 7 → ghi 7\n- Cột 4 (nghìn): 8 + 4 + 2 + 0 = 14 → ghi 4, nhớ 1\n- Cột 5 (chục nghìn): 1 + 2 + 3 + 6 + 0 = 12 + 1 (nhớ) = 13 → ghi 3, nhớ 1\n- Cột 6 (trăm nghìn): 3 + 6 + 5 + 1 (nhớ) = 15 → ghi 5, nhớ 1\n- Cột 7 (triệu): 7 + 0 + 1 (nhớ) = 8 → ghi 8\n- Cột 8 (chục triệu): 3 → ghi 3\n\n→ Kết quả: **37823568**\n\n---\n\n### Đáp án: 37823568",
+    "Ta sẽ tính \\( 9123 \\times 4818 \\) bằng cách đặt tính từng bước: nhân 9123 với từng chữ số của 4818 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n**Bước 1: Nhân 9123 với 8 (chữ số hàng đơn vị của 4818)**\n\n\\[\n9123 \\times 8 = 72984\n\\]\n\n---\n\n**Bước 2: Nhân 9123 với 1 (chữ số hàng chục của 4818)**\n\n\\[\n9123 \\times 1 = 9123\n\\]\n\nVì đây là hàng chục, nên ta **dịch sang trái 1 chữ số** (tức là nhân với 10):\n\n\\[\n9123 \\times 10 = 91230\n\\]\n\n---\n\n**Bước 3: Nhân 9123 với 8 (chữ số hàng trăm của 4818)**\n\n\\[\n9123 \\times 8 = 72984\n\\]\n\nVì đây là hàng trăm, nên ta **dịch sang trái 2 chữ số** (tức là nhân với 100):\n\n\\[\n72984 \\times 100 = 7298400\n\\]\n\n---\n\n**Bước 4: Nhân 9123 với 4 (chữ số hàng nghìn của 4818)**\n\n\\[\n9123 \\times 4 = 36492\n\\]\n\nVì đây là hàng nghìn, nên ta **dịch sang trái 3 chữ số** (tức là nhân với 1000):\n\n\\[\n36492 \\times 1000 = 36492000\n\\]\n\n---\n\n**Bước 5: Cộng tất cả các kết quả lại**\n\n\\[\n\\begin{align*}\n&\\phantom{+} \\phantom{000000}72984 \\\\\n&\\phantom{+} \\phantom{00000}91230 \\\\\n&\\phantom{+} \\phantom{000}7298400 \\\\\n&+ 36492000 \\\\\n\\hline\n&= 43912314\n\\end{align*}\n\\]\n\n**Tính từng bước cộng:**\n\n- \\( 72984 + 91230 = 164214 \\)\n- \\( 164214 + 7298400 = 7462614 \\)\n- \\( 7462614 + 36492000 = 43954614 \\)\n\n**Sai sót ở trên!** Hãy kiểm tra lại phép cộng:\n\n---\n\n**Chính xác hơn:**\n\n\\[\n\\begin{array}{r}\n\\phantom{+} \\phantom{0}72984 \\\\\n\\phantom{+} \\phantom{0}91230 \\\\\n\\phantom{+}7298400 \\\\\n+36492000 \\\\\n\\hline\n\\end{array}\n\\]\n\nĐặt thẳng cột:\n\n```\n     72984\n    91230\n  7298400\n+36492000\n--------\n```\n\nĐặt thẳng hàng:\n\n```\n     0072984\n     091230\n   7298400\n  36492000\n  --------\n```\n\nCộng từ phải sang trái:\n\n- Đơn vị: 4\n- Chục: 8 + 3 = 11 → ghi 1, nhớ 1\n- Trăm: 9 + 2 + 0 + 1 = 12 → ghi 2, nhớ 1\n- Nghìn: 2 + 1 + 4 + 0 + 1 = 8\n- Chục nghìn: 7 + 9 + 8 + 2 = 26 → ghi 6, nhớ 2\n- Trăm nghìn: 0 + 0 + 9 + 4 + 2 = 15 → ghi 5, nhớ 1\n- Triệu: 0 + 0 + 2 + 6 + 1 = 9\n- Chục triệu: 3\n\nTính lại cẩn thận:\n\nViết lại các số với đủ chữ số:\n\n- 72984 → 0072984\n- 91230 → 091230 → 0091230\n- 7298400 → 7298400\n- 36492000 → 36492000\n\nCộng:\n\n```\n     0072984\n     091230\n   7298400\n  36492000\n  --------\n```\n\nBắt đầu cộng:\n\n```\n     0072984\n     091230\n   7298400\n  36492000\n  --------\n  43954614\n```\n\n**Kiểm tra bằng máy tính:**\n\n\\( 9123 \\times 4818 = ? \\)\n\nTính:\n\n\\[\n9123 \\times 4818 = 9123 \\times (4800 + 18) = 9123 \\times 4800 + 9123 \\times 18\n\\]\n\n- \\( 9123 \\times 4800 = 9123 \\times 48 \\times 100 \\)\n- \\( 9123 \\times 48 \\):\n\n\\[\n9123 \\times 48 = 9123 \\times (50 - 2) = 9123 \\times 50 - 9123 \\times 2 = 456150 - 18246 = 437904\n\\]\n\n→ \\( 437904 \\times 100 = 43790400 \\)\n\n- \\( 9123 \\times 18 = 9123 \\times (20 - 2) = 182460 - 18246 = 164214 \\)\n\nCộng: \\( 43790400 + 164214 = 43954614 \\)\n\n✅ Đúng.\n\n---\n\n**Đáp án: 43954614**",
+    "Ta sẽ tính \\( 6663 \\times 4782 \\) bằng cách đặt tính từng bước: nhân 6663 với từng chữ số của 4782 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n**Bước 1: Nhân 6663 với 2 (chữ số hàng đơn vị của 4782)**\n\n\\[\n6663 \\times 2 = 13326\n\\]\n\n---\n\n**Bước 2: Nhân 6663 với 8 (chữ số hàng chục của 4782)**\n\n\\[\n6663 \\times 8 = 53304\n\\]\n\nVì 8 ở hàng chục, nên ta dịch sang trái 1 chữ số → thêm 1 chữ số 0 vào cuối:\n\n\\[\n53304 \\times 10 = 533040\n\\]\n\n---\n\n**Bước 3: Nhân 6663 với 7 (chữ số hàng trăm của 4782)**\n\n\\[\n6663 \\times 7 = 46641\n\\]\n\nVì 7 ở hàng trăm, nên ta dịch sang trái 2 chữ số → thêm 2 chữ số 0 vào cuối:\n\n\\[\n46641 \\times 100 = 4664100\n\\]\n\n---\n\n**Bước 4: Nhân 6663 với 4 (chữ số hàng nghìn của 4782)**\n\n\\[\n6663 \\times 4 = 26652\n\\]\n\nVì 4 ở hàng nghìn, nên ta dịch sang trái 3 chữ số → thêm 3 chữ số 0 vào cuối:\n\n\\[\n26652 \\times 1000 = 26652000\n\\]\n\n---\n\n**Bước 5: Cộng tất cả các kết quả lại**\n\n\\[\n\\begin{array}{r}\n\\phantom{+}13326 \\\\\n+533040 \\\\\n+4664100 \\\\\n+26652000 \\\\\n\\hline\n\\end{array}\n\\]\n\nTính từng bước:\n\n1. \\( 13326 + 533040 = 546366 \\)\n\n2. \\( 546366 + 4664100 = 5210466 \\)\n\n3. \\( 5210466 + 26652000 = 31862466 \\)\n\n---\n\n**Đáp án: 31862466**",
+    "Ta sẽ tính:  \n**4584 × 8530**  \nbằng cách đặt tính từng bước: nhân 4584 với từng chữ số của 8530 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n### Bước 1: Viết phép nhân theo cột\n\n```\n     4584\n   × 8530\n   ------\n```\n\nChú ý: 8530 có 4 chữ số: 8, 5, 3, 0  \nTa sẽ nhân 4584 lần lượt với 0, 3, 5, 8 (từ phải sang trái), và mỗi lần nhân phải dịch sang trái một vị trí.\n\n---\n\n### Bước 2: Nhân 4584 với từng chữ số của 8530\n\n#### 1. Nhân 4584 × 0 = 0  \n(đây là chữ số hàng đơn vị)\n\n```\n     4584\n   ×   0\n   ----\n      0\n```\n\nGhi: **0** (ở hàng đơn vị)\n\n---\n\n#### 2. Nhân 4584 × 3 = ?\n\nTính:  \n4584 × 3  \n= (4000 × 3) + (500 × 3) + (80 × 3) + (4 × 3)  \n= 12000 + 1500 + 240 + 12  \n= **13752**\n\nVì 3 là chữ số hàng chục → dịch sang trái 1 vị trí → thêm **0** vào cuối → **137520**\n\n```\n     4584\n   ×  30\n   ----\n   137520\n```\n\n---\n\n#### 3. Nhân 4584 × 5 = ?\n\nTính:  \n4584 × 5  \n= (4000 × 5) + (500 × 5) + (80 × 5) + (4 × 5)  \n= 20000 + 2500 + 400 + 20  \n= **22920**\n\nVì 5 là chữ số hàng trăm → dịch sang trái 2 vị trí → thêm **00** vào cuối → **2292000**\n\n```\n     4584\n   × 500\n   ----\n  2292000\n```\n\n---\n\n#### 4. Nhân 4584 × 8 = ?\n\nTính:  \n4584 × 8  \n= (4000 × 8) + (500 × 8) + (80 × 8) + (4 × 8)  \n= 32000 + 4000 + 640 + 32  \n= **36672**\n\nVì 8 là chữ số hàng nghìn → dịch sang trái 3 vị trí → thêm **000** vào cuối → **36672000**\n\n```\n     4584\n   × 8000\n   ----\n 36672000\n```\n\n---\n\n### Bước 3: Cộng tất cả các kết quả\n\nTa có:\n\n```\n       0        (từ ×0)\n     137520     (từ ×30)\n   2292000      (từ ×500)\n 36672000       (từ ×8000)\n -----------\n```\n\nCộng các số:\n\nBắt đầu cộng từ dưới lên:\n\n1. 36672000  \n2. + 2292000 = 38964000  \n3. + 137520 = 39101520  \n4. + 0 = 39101520\n\n---\n\n### Đáp án: 39101520\n\n---\n\n✅ **Đáp án: 39101520**",
+    "Ta sẽ tính \\( 5747 \\times 1352 \\) bằng cách đặt tính từng bước: nhân 5747 với từng chữ số của 1352 (từ phải sang trái), rồi cộng các kết quả lại.\n\n---\n\n**Bước 1: Nhân 5747 với 2 (chữ số hàng đơn vị của 1352)**\n\n\\[\n5747 \\times 2 = 11494\n\\]\n\n---\n\n**Bước 2: Nhân 5747 với 5 (chữ số hàng chục của 1352)**\n\n\\[\n5747 \\times 5 = 28735\n\\]\n\nVì 5 ở hàng chục, nên ta dịch sang trái 1 chữ số → thêm 1 chữ số 0 vào cuối:\n\n\\[\n28735 \\times 10 = 287350\n\\]\n\n---\n\n**Bước 3: Nhân 5747 với 3 (chữ số hàng trăm của 1352)**\n\n\\[\n5747 \\times 3 = 17241\n\\]\n\nVì 3 ở hàng trăm, nên ta dịch sang trái 2 chữ số → thêm 2 chữ số 0 vào cuối:\n\n\\[\n17241 \\times 100 = 1724100\n\\]\n\n---\n\n**Bước 4: Nhân 5747 với 1 (chữ số hàng nghìn của 1352)**\n\n\\[\n5747 \\times 1 = 5747\n\\]\n\nVì 1 ở hàng nghìn, nên ta dịch sang trái 3 chữ số → thêm 3 chữ số 0 vào cuối:\n\n\\[\n5747 \\times 1000 = 5747000\n\\]\n\n---\n\n**Bước 5: Cộng tất cả các kết quả lại**\n\n\\[\n\\begin{array}{r}\n\\phantom{+}11494 \\\\\n+287350 \\\\\n+1724100 \\\\\n+5747000 \\\\\n\\hline\n\\end{array}\n\\]\n\nTính từng bước:\n\n1. \\( 11494 + 287350 = 298844 \\)\n\n2. \\( 298844 + 1724100 = 2022944 \\)\n\n3. \\( 2022944 + 5747000 = 7769944 \\)\n\n---\n\n**Đáp án: 7769944**"
+   ],
+   "code_dem": "def dem(tu, chu):\n    return tu.count(chu)\n",
+   "code_nhan": "def nhan(a, b):\n    return a * b\n",
+   "chay_dem": [
+    3,
+    3,
+    4,
+    3,
+    2,
+    4,
+    3,
+    4,
+    2,
+    4,
+    3,
+    4,
+    4,
+    2,
+    2,
+    4,
+    4,
+    4,
+    3,
+    4
+   ],
+   "chay_nhan": [
+    6507633,
+    15179649,
+    76254588,
+    63072403,
+    11261743,
+    13165752,
+    59752740,
+    8579098,
+    25463524,
+    16578800,
+    2048865,
+    13975920,
+    8331750,
+    35997420,
+    14224900,
+    37861968,
+    43954614,
+    31862466,
+    39101520,
+    7769944
+   ]
+  }
+ }
+}

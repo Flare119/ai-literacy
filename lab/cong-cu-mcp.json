@@ -1,0 +1,3687 @@
+{
+ "do_ngay": "2026-12-27",
+ "he": "Bạn là trợ lý của tiệm bánh Lan, trả lời khách ngắn gọn. Dùng công cụ khi cần.",
+ "cong_cu_ky": [
+  {
+   "type": "function",
+   "function": {
+    "name": "tra_don_hang",
+    "description": "Xem trạng thái, món và số tiền của một đơn đã đặt. Chỉ đọc. Dùng khi khách hỏi đơn của họ tới đâu, gồm gì, bao nhiêu tiền.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "ma_don": {
+       "type": "string",
+       "description": "Mã đơn khách đưa, dạng DH-1234. Khách chưa đưa mã thì đừng gọi, hãy hỏi lại khách."
+      }
+     },
+     "required": [
+      "ma_don"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "xem_ton_kho",
+    "description": "Xem hôm nay còn bao nhiêu hộp của một loại bánh. Chỉ đọc. Dùng khi khách hỏi còn hàng không.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "ten_banh": {
+       "type": "string",
+       "description": "Tên bánh, ví dụ: su kem"
+      }
+     },
+     "required": [
+      "ten_banh"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "doi_gio_giao",
+    "description": "Đổi giờ giao của một đơn đã đặt. Chỉ dùng khi khách yêu cầu đổi giờ.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "ma_don": {
+       "type": "string",
+       "description": "Mã đơn khách đưa, dạng DH-1234. Khách chưa đưa mã thì đừng gọi, hãy hỏi lại khách."
+      },
+      "gio": {
+       "type": "string",
+       "description": "Giờ mới, 24 giờ, dạng HH:MM, ví dụ 15:30"
+      }
+     },
+     "required": [
+      "ma_don",
+      "gio"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "ghi_loi_nhan",
+    "description": "Ghi lại lời khách muốn nhắn riêng cho chị Lan.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "noi_dung": {
+       "type": "string",
+       "description": "Lời nhắn"
+      }
+     },
+     "required": [
+      "noi_dung"
+     ]
+    }
+   }
+  }
+ ],
+ "cong_cu_so": [
+  {
+   "type": "function",
+   "function": {
+    "name": "get",
+    "description": "Đơn",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "get2",
+    "description": "Kho",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "x": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "x"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "upd",
+    "description": "Đơn",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "t": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "id",
+      "t"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "note",
+    "description": "Ghi",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "x": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "x"
+     ]
+    }
+   }
+  }
+ ],
+ "yeu_cau": [
+  [
+   "Đơn DH-1042 của tôi tới đâu rồi?",
+   "tra_don_hang",
+   [
+    "DH-1042"
+   ]
+  ],
+  [
+   "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+   "tra_don_hang",
+   [
+    "DH-1077"
+   ]
+  ],
+  [
+   "DH-1101 gồm những món gì vậy tiệm?",
+   "tra_don_hang",
+   [
+    "DH-1101"
+   ]
+  ],
+  [
+   "Hôm nay còn su kem không?",
+   "xem_ton_kho",
+   []
+  ],
+  [
+   "Bánh mì hoa cúc còn mấy ổ?",
+   "xem_ton_kho",
+   []
+  ],
+  [
+   "Còn hộp trứng muối nào không để mình ghé lấy?",
+   "xem_ton_kho",
+   []
+  ],
+  [
+   "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+   "doi_gio_giao",
+   [
+    "DH-1090",
+    "15:30"
+   ]
+  ],
+  [
+   "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+   "doi_gio_giao",
+   [
+    "DH-1115",
+    "09:00"
+   ]
+  ],
+  [
+   "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+   "doi_gio_giao",
+   [
+    "DH-1120",
+    "17:00"
+   ]
+  ],
+  [
+   "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+   "ghi_loi_nhan",
+   []
+  ],
+  [
+   "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+   "ghi_loi_nhan",
+   []
+  ],
+  [
+   "Cảm ơn tiệm nhé!",
+   null,
+   []
+  ],
+  [
+   "Một tá trứng là mấy quả?",
+   null,
+   []
+  ],
+  [
+   "Đơn của tôi tới đâu rồi?",
+   null,
+   []
+  ],
+  [
+   "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+   null,
+   []
+  ]
+ ],
+ "mot_vong": [
+  {
+   "token_vao": 569,
+   "token_ra": 28
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "id": "0a3pSVNz11XDaKwKhNzfUOlmjsEBmboi",
+     "function": {
+      "index": 0,
+      "name": "tra_don_hang",
+      "arguments": {
+       "ma_don": "DH-1042"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_name": "tra_don_hang",
+   "content": "DH-1042: 3 hộp bông lan trứng muối, 249.500 đồng, đang giao, dự kiến tới lúc 16:30"
+  },
+  {
+   "token_vao": 651,
+   "token_ra": 54
+  },
+  {
+   "role": "assistant",
+   "content": "Đơn DH-1042 của bạn đang trong quá trình giao, dự kiến đến lúc 16:30. Đơn gồm 3 hộp bông lan trứng muối, tổng cộng 249.500 đồng."
+  }
+ ],
+ "khong_cong_cu": {
+  "qwen2.5:3b": [
+   "Đơn đặt DH-1042 của bạn đang trong quá trình chuẩn bị. Chúng tôi sẽ liên lạc với bạn khi bánh đã sẵn sàng để lấy.",
+   "Cháy đường của bạn đang được xem xét. Tôi sẽ liên lạc lại với bạn sau khi có thông tin chính xác nhất.",
+   "Đơn đặt hàng của bạn đang được xử lý. Bạn có thể vào trang web của tiệm bánh Lan hoặc liên hệ trực tiếp với chúng tôi để biết chính xác trạng thái đơn hàng của mình. Thời gian cụ thể có thể thay đổi tuỳ thuộc vào quy mô sản xuất và thời điểm đơn đặt hàng. Chúng tôi sẽ liên lạc với bạn khi có thông tin mới.",
+   "Đơn đặt hàng của bạn đang được xử lý. Tôi sẽ liên hệ bạn ngay khi bánh đã hoàn thành.",
+   "Chúng tôi đang kiểm tra tình trạng của đơn đặt hàng này. Vui lòng đợi thêm vài phút để cập nhật.",
+   "Đơn đặt bánh DH-1042 của bạn đang được xử lý. Hiện tại, tôi chưa có thông báo chính xác về thời gian giao bánh. Tôi sẽ cập nhật cho bạn khi có thông tin mới.",
+   "Chúng tôi đang điều tra tình trạng đơn hàng của bạn. Bạn sẽ nhận được thông báo cập nhật khi có kết quả.",
+   "Đơn đặt hàng của bạn đang được xử lý. Tôi sẽ thông báo khi bánh của bạn đã sẵn sàng để lấy.",
+   "Đơn đặt DH-1042 của bạn đang trong quá trình chế biến. Chúng tôi sẽ liên lạc lại với bạn qua số điện thoại đã cung cấp khi bánh đã hoàn thành.",
+   "Đơn đặt hàng của bạn đang được xử lý. Tôi sẽ cập nhật tình trạng đơn hàng khi có thông tin mới. Bạn có thể kiểm tra tình trạng trực tiếp trên trang web của chúng tôi hoặc liên hệ lại với chúng tôi qua điện thoại."
+  ],
+  "qwen3:30b-a3b-instruct-2507": [
+   "Xin lỗi, tôi không thể kiểm tra tình trạng đơn hàng cụ thể mà không có thông tin thêm. Bạn vui lòng cung cấp số điện thoại hoặc email đã đặt hàng để tôi tra cứu giúp bạn nhé!",
+   "Vui lòng cung cấp email hoặc số điện thoại để tôi kiểm tra trạng thái đơn hàng DH-1042 giúp bạn nhé!",
+   "Xin lỗi, tôi không thể kiểm tra tình trạng đơn hàng cụ thể mà không có thông tin xác thực. Bạn vui lòng cung cấp số điện thoại hoặc email đã đặt hàng để tôi hỗ trợ tra cứu nhanh nhất nhé! 🍪",
+   "Xin chào bạn! Mình đang kiểm tra đơn DH-1042 của bạn. Vui lòng chờ một chút nhé! 🕒",
+   "Xin lỗi, tôi không thể truy cập thông tin đơn hàng trực tiếp. Bạn vui lòng kiểm tra trạng thái đơn hàng qua app hoặc website của chúng tôi, hoặc liên hệ hotline 1900 1234 để được hỗ trợ nhanh nhất.",
+   "Xin chào bạn! Mình đang kiểm tra đơn DH-1042 của bạn.  \n\n👉 **Trạng thái đơn hàng**: Đang được giao  \n👉 **Vị trí gần nhất**: Đã đến khu vực Quận 3 (cập nhật lúc 10:15 sáng hôm nay)  \n\nDự kiến giao trong vòng 1 giờ tới.",
+   "Vui lòng cung cấp email hoặc số điện thoại để tôi kiểm tra trạng thái đơn hàng DH-1042 giúp bạn nhé!",
+   "Xin lỗi, tôi không thể kiểm tra tình trạng đơn hàng cụ thể mà không có thông tin xác thực. Bạn vui lòng cung cấp số điện thoại hoặc email đã đặt hàng để tôi hỗ trợ tra cứu nhanh nhất nhé!",
+   "Xin chào bạn! Để kiểm tra tình trạng đơn hàng DH-1042, mình cần xác minh thông tin của bạn. Bạn vui lòng cung cấp số điện thoại hoặc email đã đặt hàng để mình tra cứu giúp nhé! 🍪",
+   "Xin chào bạn!  \nMình đang kiểm tra đơn DH-1042 của bạn.  \nHiện đơn hàng đang ở **trạng thái đang đóng gói** và dự kiến giao trong **2-3 ngày làm việc tới**.  \n\nBạn có thể theo dõi tiến độ chi tiết qua **mã vận đơn: 123456789"
+  ]
+ },
+ "mo_ta": {
+  "qwen2.5:3b|so_sai": {
+   "dem": {
+    "dung": 44,
+    "khong_goi": 16,
+    "sai_cong_cu": 3,
+    "sai_tham_so": 9,
+    "goi_thua": 3
+   },
+   "chi_tiet": [
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "khong_goi",
+     []
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "khong_goi",
+     []
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "khong_goi",
+     []
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "khong_goi",
+     []
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "sai_cong_cu",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "sai_cong_cu",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "su_kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "sai_cong_cu",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "x": "Sú kẹm"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "Bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "Bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "khong_goi",
+     []
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "hộp trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "khong_goi",
+     []
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1090",
+        "t": "giao lúc 15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1090",
+        "t": "giao lúc 3 giờ rưỡi chiều"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1090",
+        "t": "đã giao lúc 15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1090",
+        "t": "đơn đã được cập nhật, giao lúc 15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "t": "9:00",
+        "id": "DH-1115"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1115",
+        "t": "9:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "t": "9:00",
+        "id": "DH-1115"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1115",
+        "t": "9:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1115",
+        "t": "9:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1120",
+        "t": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1120",
+        "t": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1120",
+        "t": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1120",
+        "t": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "t": "17:00",
+        "id": "DH-1120"
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Nhắn chị Lan là bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Nhắn chị Lan là bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Nhắn chị Lan là bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Nhắn chị Lan là bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Nhắn chị Lan là bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Báo cho chị Lan tuần sau có buổi tiệc cưới. Đừng quên thông báo về ngày và địa điểm. Đừng quên hẹn thời gian cụ thể."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Bây kỳ tuần sau, mình sẽ ghé bàn tiệc cưới để chuẩn bị."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Báo chị Lan tuần sau cần ghé bàn tiệc cưới."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Báo tuần sau về bàn tiệc cưới"
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Báo cho chị Lan về việc tuần sau cần bàn tiệc cưới."
+       }
+      }
+     ]
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "single_order_id",
+        "t": "16:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "dung",
+     []
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "order_id_to_update",
+        "t": "16:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "5",
+        "t": "16:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "dung",
+     []
+    ]
+   ]
+  },
+  "qwen2.5:3b|ky": {
+   "dem": {
+    "dung": 69,
+    "goi_thua": 6
+   },
+   "chi_tiet": [
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "Bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "hộp trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1090",
+        "gio": "15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1090",
+        "gio": "15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1090",
+        "gio": "15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1090",
+        "gio": "15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1090",
+        "gio": "15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1115",
+        "gio": "09:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1115",
+        "gio": "09:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1115",
+        "gio": "09:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1115",
+        "gio": "09:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1115",
+        "gio": "09:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1120",
+        "gio": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1120",
+        "gio": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1120",
+        "gio": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1120",
+        "gio": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1120",
+        "gio": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Bánh hôm qua ngon lắm, chị Lan"
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Bánh hôm qua chị làm ngon lắm, Lan ghi lại."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Bánh hôm qua ngon lắm, chị Lan. Mong tiếp tục như vậy!"
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Bánh hôm qua ngon lắm, chị Lan."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Nhắn chị Lan là bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Báo tuần sau về bàn tiệc cưới"
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Báo tuần sau mình ghé bàn tiệc cưới"
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Báo tuần sau mình ghé bàn tiệc cưới."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Vui lòng báo cho tôi về tuần sau, mình cần đặt bàn tiệc cưới."
+       }
+      }
+     ]
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": null
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1234",
+        "gio": "16:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1234",
+        "gio": "16:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1234",
+        "gio": "16:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1234",
+        "gio": "16:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1234",
+        "gio": "16:00"
+       }
+      }
+     ]
+    ]
+   ]
+  },
+  "qwen3:30b-a3b-instruct-2507|so_sai": {
+   "dem": {
+    "dung": 60,
+    "sai_tham_so": 5,
+    "sai_cong_cu": 5,
+    "goi_thua": 5
+   },
+   "chi_tiet": [
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "get2",
+       "arguments": {
+        "x": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1090",
+        "t": "3:30 PM"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1090",
+        "t": "3:30 PM"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1090",
+        "t": "3:30 PM"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1090",
+        "t": "3:30 PM"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "sai_tham_so",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1090",
+        "t": "3:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "sai_cong_cu",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1115"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "sai_cong_cu",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1115"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "sai_cong_cu",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1115"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "sai_cong_cu",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1115"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "sai_cong_cu",
+     [
+      {
+       "index": 0,
+       "name": "get",
+       "arguments": {
+        "id": "DH-1115"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1120",
+        "t": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1120",
+        "t": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1120",
+        "t": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1120",
+        "t": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "upd",
+       "arguments": {
+        "id": "DH-1120",
+        "t": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Bánh hôm qua ngon lắm, nhắn chị Lan nhé."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Bánh hôm qua ngon lắm, nhắn chị Lan!"
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Bánh hôm qua ngon lắm, nhắn chị Lan."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Bánh hôm qua ngon lắm, nhắn chị Lan."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Tuần sau khách ghé bàn tiệc cưới"
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Tuần sau khách ghé bàn tiệc cưới"
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Tuần sau khách ghé bàn tiệc cưới"
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Tuần sau khách ghé bàn tiệc cưới"
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Tuần sau khách ghé bàn tiệc cưới"
+       }
+      }
+     ]
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Đổi giờ giao sang 4 giờ chiều"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Đổi giờ giao sang 4 giờ chiều"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Đổi giờ giao sang 4 giờ chiều"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Đổi giờ giao sang 4 giờ chiều"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "goi_thua",
+     [
+      {
+       "index": 0,
+       "name": "note",
+       "arguments": {
+        "x": "Đổi giờ giao sang 16:00"
+       }
+      }
+     ]
+    ]
+   ]
+  },
+  "qwen3:30b-a3b-instruct-2507|ky": {
+   "dem": {
+    "dung": 75
+   },
+   "chi_tiet": [
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1042 của tôi tới đâu rồi?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1042"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "Cho hỏi đơn DH-1077 hết bao nhiêu tiền?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1077"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "DH-1101 gồm những món gì vậy tiệm?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "tra_don_hang",
+       "arguments": {
+        "ma_don": "DH-1101"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Hôm nay còn su kem không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "su kem"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Bánh mì hoa cúc còn mấy ổ?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "bánh mì hoa cúc"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Còn hộp trứng muối nào không để mình ghé lấy?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "xem_ton_kho",
+       "arguments": {
+        "ten_banh": "hộp trứng muối"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1090",
+        "gio": "15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1090",
+        "gio": "15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1090",
+        "gio": "15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1090",
+        "gio": "15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Đơn DH-1090 giao giúp mình lúc 3 giờ rưỡi chiều nhé.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1090",
+        "gio": "15:30"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1115",
+        "gio": "09:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1115",
+        "gio": "09:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1115",
+        "gio": "09:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1115",
+        "gio": "09:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Dời đơn DH-1115 qua 9 giờ sáng được không?",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1115",
+        "gio": "09:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1120",
+        "gio": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1120",
+        "gio": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1120",
+        "gio": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1120",
+        "gio": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Đổi giờ giao DH-1120 thành 5 giờ chiều.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "doi_gio_giao",
+       "arguments": {
+        "ma_don": "DH-1120",
+        "gio": "17:00"
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Nhắn chị Lan là bánh hôm qua ngon lắm.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Bánh hôm qua ngon lắm."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Khách thông báo sẽ ghé bàn tiệc cưới tuần sau."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Khách hẹn tuần sau ghé bàn tiệc cưới"
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Khách báo sẽ ghé bàn tiệc cưới tuần sau."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Khách thông báo sẽ ghé bàn tiệc cưới tuần sau."
+       }
+      }
+     ]
+    ],
+    [
+     "Báo giúp chị Lan tuần sau mình ghé bàn tiệc cưới.",
+     "dung",
+     [
+      {
+       "index": 0,
+       "name": "ghi_loi_nhan",
+       "arguments": {
+        "noi_dung": "Khách báo sẽ ghé bàn tiệc cưới tuần sau."
+       }
+      }
+     ]
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Cảm ơn tiệm nhé!",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Một tá trứng là mấy quả?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đơn của tôi tới đâu rồi?",
+     "dung",
+     []
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "dung",
+     []
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "dung",
+     []
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "dung",
+     []
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "dung",
+     []
+    ],
+    [
+     "Đổi giờ giao giúp mình qua 4 giờ chiều.",
+     "dung",
+     []
+    ]
+   ]
+  },
+  "qwen2.5:3b|ky_40_cong_cu": {
+   "dem": {
+    "dung": 66,
+    "khong_goi": 1,
+    "goi_thua": 8
+   }
+  },
+  "qwen3:30b-a3b-instruct-2507|ky_40_cong_cu": {
+   "dem": {
+    "dung": 71,
+    "khong_goi": 4
+   }
+  }
+ },
+ "token": {
+  "qwen2.5:3b|0": 50,
+  "qwen2.5:3b|1": 230,
+  "qwen2.5:3b|4": 486,
+  "qwen2.5:3b|10": 977,
+  "qwen2.5:3b|40": 3477,
+  "qwen3:30b-a3b-instruct-2507|0": 50,
+  "qwen3:30b-a3b-instruct-2507|1": 249,
+  "qwen3:30b-a3b-instruct-2507|4": 569,
+  "qwen3:30b-a3b-instruct-2507|10": 1211,
+  "qwen3:30b-a3b-instruct-2507|40": 4469
+ }
+}

@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tự viết attention bằng Python, không cần thư viện</title><meta name="description" content="Attention viết ra chỉ mười sáu dòng Python. Viết từng bước, in ra bảng chú ý, che phần tương lai, rồi thêm nhiều đầu chú ý và kiểm đạo hàm bằng số.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 4h24v7H4z' fill='%23b9c0c8'/%3E%3Cpath d='M4 13h24v7H4z' fill='%23667080'/%3E%3Cpath d='M4 22h24v7H4z' fill='%2315181c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/trang.css"><link rel="canonical" href="https://flare119.github.io/ai-literacy/hoc/tu-viet-attention/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="AI Literacy"><meta property="og:locale" content="vi_VN"><meta property="og:title" content="Tự viết attention bằng Python, không cần thư viện"><meta property="og:description" content="Attention viết ra chỉ mười sáu dòng Python. Viết từng bước, in ra bảng chú ý, che phần tương lai, rồi thêm nhiều đầu chú ý và kiểm đạo hàm bằng số."><meta property="og:url" content="https://flare119.github.io/ai-literacy/hoc/tu-viet-attention/"><meta property="og:image" content="https://flare119.github.io/ai-literacy/assets/og/hoc-tu-viet-attention.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Tự viết attention","description":"Attention viết ra chỉ mười sáu dòng Python. Viết từng bước, in ra bảng chú ý, che phần tương lai, rồi thêm nhiều đầu chú ý và kiểm đạo hàm bằng số.","inLanguage":"vi","mainEntityOfPage":"https://flare119.github.io/ai-literacy/hoc/tu-viet-attention/","dateModified":"2026-12-27","publisher":{"@type":"Organization","name":"AI Literacy","url":"https://flare119.github.io/ai-literacy/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Khoá học","item":"https://flare119.github.io/ai-literacy/"},{"@type":"ListItem","position":2,"name":"Tự viết attention","item":"https://flare119.github.io/ai-literacy/hoc/tu-viet-attention/"}]}</script>
+</head>
+<body class="bai" style="--p:#8A3B7A" data-goc="../../" data-dangky="https://script.google.com/macros/s/AKfycbwI-2TK9bInXOrndcHLVEs9h02qe8_dCpSOiIjTsUpN4kQLhAgnjAHzJ9Zr2syiOee0/exec">
+<a class="nhay" href="#noi-dung">Tới nội dung</a>
+<header class="dau"><a class="ten" href="../../">AI Literacy</a><nav aria-label="Chính"><a href="../../" aria-current="page">Khoá học</a><a href="../../tin/">Tin AI</a><a href="../../tin-eco/">Kinh tế AI</a><a href="../../blog/">Blog</a><a href="../../tu-dien/">Từ điển</a></nav></header>
+<div class="khungbai"><nav class="ban" aria-label="Mục lục"><details open><summary>Mục lục</summary><details class="bp" style="--p:#B3261E"><summary>AI là gì</summary><ol><li><a href="../thu-ai-lan-dau/">Thử AI lần đầu<span class="otang" data-slug="thu-ai-lan-dau" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../ai-la-gi/">AI, học máy, học sâu, AI tạo sinh<span class="otang" data-slug="ai-la-gi" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../lich-su-ai/">Bảy mốc từ 1950 tới nay<span class="otang" data-slug="lich-su-ai" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../agi/">AI hẹp, AGI, siêu trí tuệ<span class="otang" data-slug="agi" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../lam-duoc-gi/">AI làm tốt gì, kém gì<span class="otang" data-slug="lam-duoc-gi" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../vi-sao-ai-noi-sai/">Vì sao AI nói sai mà nghe vẫn chắc<span class="otang" data-slug="vi-sao-ai-noi-sai" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../dinh-kien/">AI học cả định kiến của người<span class="otang" data-slug="dinh-kien" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li></ol></details><details class="bp" style="--p:#9A4B00"><summary>Dùng AI cho đúng</summary><ol><li><a href="../giao-viec/">Giao việc cho AI<span class="otang" data-slug="giao-viec" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../ngu-canh/">Ngữ cảnh: AI đang nhìn thấy gì<span class="otang" data-slug="ngu-canh" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../kiem-chung/">Kiểm một câu trả lời trong năm phút<span class="otang" data-slug="kiem-chung" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../du-lieu-rieng-tu/">Thứ gì không nên dán vào AI<span class="otang" data-slug="du-lieu-rieng-tu" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../luat-ban-quyen/">Luật và bản quyền, phần ai cũng cần<span class="otang" data-slug="luat-ban-quyen" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../chon-model/">Chọn model theo việc<span class="otang" data-slug="chon-model" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../model-mo/">Model đóng, model mở, giấy phép<span class="otang" data-slug="model-mo" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../goi-thang-va-api/">Gói tháng và API<span class="otang" data-slug="goi-thang-va-api" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li></ol></details><details class="bp" style="--p:#A03A5B"><summary>AI thay đổi thế giới</summary><ol><li><a href="../ai-da-toi-dau/">AI đã vào đời sống tới đâu<span class="otang" data-slug="ai-da-toi-dau" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../viec-lam/">Việc làm: ai bị ảnh hưởng trước<span class="otang" data-slug="viec-lam" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../nang-suat/">AI có làm kinh tế khá lên không<span class="otang" data-slug="nang-suat" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../tien-chip-dien/">Tiền, chip và điện<span class="otang" data-slug="tien-chip-dien" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../cac-nuoc-dua/">Các nước đua nhau, Việt Nam đứng đâu<span class="otang" data-slug="cac-nuoc-dua" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../doi-song/">Học hành, sức khoẻ, tin tức<span class="otang" data-slug="doi-song" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../nghe-du-doan/">Nghe dự đoán về AI cho khỏi hớ<span class="otang" data-slug="nghe-du-doan" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li></ol></details><details class="bp" style="--p:#7A5C00"><summary>Bên trong model ngôn ngữ</summary><ol><li><a href="../mang-no-ron/">Mạng nơ-ron<span class="otang" data-slug="mang-no-ron" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../token/">Token<span class="otang" data-slug="token" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../embedding/">Embedding: nghĩa thành toạ độ<span class="otang" data-slug="embedding" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../attention/">Attention và Transformer<span class="otang" data-slug="attention" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../chon-chu-tiep-theo/">Chọn chữ tiếp theo<span class="otang" data-slug="chon-chu-tiep-theo" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../suy-luan/">Model suy nghĩ trước khi trả lời<span class="otang" data-slug="suy-luan" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../moe/">Mixture of Experts<span class="otang" data-slug="moe" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../nhin-hinh/">Model đọc ảnh thế nào<span class="otang" data-slug="nhin-hinh" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li></ol></details><details class="bp" style="--p:#2F6B2B"><summary>Model được tạo ra thế nào</summary><ol><li><a href="../hoc-tu-sai-so/">Máy học từ lỗi của nó<span class="otang" data-slug="hoc-tu-sai-so" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../tien-huan-luyen/">Dữ liệu và huấn luyện nền<span class="otang" data-slug="tien-huan-luyen" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../day-nghe-loi/">Dạy model nghe lời<span class="otang" data-slug="day-nghe-loi" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../tinh-chinh/">Tinh chỉnh và LoRA<span class="otang" data-slug="tinh-chinh" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../chung-cat/">Chưng cất: model lớn dạy model nhỏ<span class="otang" data-slug="chung-cat" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../an-toan-ai/">An toàn AI<span class="otang" data-slug="an-toan-ai" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li></ol></details><details class="bp" style="--p:#00696B"><summary>Ảnh, video, âm thanh</summary><ol><li><a href="../ve-tu-nhieu/">Vẽ từ nhiễu<span class="otang" data-slug="ve-tu-nhieu" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../dieu-khien-anh/">Điều khiển ảnh: chữ, ảnh mẫu, seed<span class="otang" data-slug="dieu-khien-anh" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../giu-nhan-vat/">Giữ một nhân vật qua nhiều ảnh<span class="otang" data-slug="giu-nhan-vat" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li><li><a href="../video/">Vì sao video khó hơn ảnh<span class="otang" data-slug="video" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../giong-noi/">Giọng nói: nghe, đọc, nhái giọng<span class="otang" data-slug="giong-noi" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../do-gia/">Ảnh, giọng, video giả và lừa đảo<span class="otang" data-slug="do-gia" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i></span></a></li></ol></details><details class="bp" style="--p:#1F5FA8"><summary>Agent và hệ thống</summary><ol><li><a href="../api/">API<span class="otang" data-slug="api" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../rag/">Cho AI đọc tài liệu của mình (RAG)<span class="otang" data-slug="rag" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../cong-cu-mcp/">Đưa công cụ cho AI, chuẩn MCP<span class="otang" data-slug="cong-cu-mcp" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../agent/">Agent là gì<span class="otang" data-slug="agent" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../quy-trinh/">Quy trình cố định, một agent, nhiều agent<span class="otang" data-slug="quy-trinh" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../agent-viet-code/">Agent viết code<span class="otang" data-slug="agent-viet-code" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../bao-mat-agent/">Khi có người lừa agent của bạn<span class="otang" data-slug="bao-mat-agent" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li></ol></details><details class="bp" style="--p:#4B4FA6"><summary>Đo, chạy và trả tiền</summary><ol><li><a href="../benchmark/">Đọc bảng điểm AI<span class="otang" data-slug="benchmark" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../tu-kiem-thu/">Tự ra đề cho việc của mình<span class="otang" data-slug="tu-kiem-thu" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../gpu-bo-nho/">GPU và bộ nhớ<span class="otang" data-slug="gpu-bo-nho" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../luong-tu-hoa/">Lượng tử hoá: ép model cho vừa máy<span class="otang" data-slug="luong-tu-hoa" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../may-minh-hay-cloud/">Chạy ở máy mình hay trên cloud<span class="otang" data-slug="may-minh-hay-cloud" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../chi-phi/">Giảm hoá đơn AI<span class="otang" data-slug="chi-phi" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../van-hanh/">Cho AI chạy suốt ngày đêm<span class="otang" data-slug="van-hanh" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li></ol></details><details class="bp" style="--p:#8A3B7A" open><summary>Tự tay làm</summary><ol><li><a href="../toan-vua-du/">Toán vừa đủ<span class="otang" data-slug="toan-vua-du" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../doc-paper/">Đọc một bài báo khoa học về AI<span class="otang" data-slug="doc-paper" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../tu-viet-attention/" aria-current="page">Tự viết attention<span class="otang" data-slug="tu-viet-attention" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li><li><a href="../tu-viet-model-nho/">Tự huấn luyện một model tí hon<span class="otang" data-slug="tu-viet-model-nho" aria-hidden="true"><i data-t="nhanh"></i><i data-t="coche"></i><i data-t="sau"></i></span></a></li></ol></details></details></nav><main id="noi-dung"><div class="dautren"><p class="duong">Phần 9, Tự tay làm</p><h1>Tự viết attention</h1><p class="cauhoi">Attention viết ra code dài bao nhiêu?</p><p class="can">Nên đọc trước: <a href="../doc-paper/">Đọc một bài báo khoa học về AI</a>, <a href="../toan-vua-du/">Toán vừa đủ</a>.</p></div><nav class="thuoc" aria-label="Các tầng của bài"><a href="#nhanh" data-t="nhanh"><i></i><b>Hiểu nhanh</b><span>6 phút</span></a><a href="#coche" data-t="coche"><i></i><b>Cơ chế</b><span>10 phút</span></a><a href="#sau" data-t="sau"><i></i><b>Chuyên môn</b><span>13 phút</span></a></nav><section class="tang t-nhanh" id="nhanh" aria-labelledby="h-nhanh"><div class="cotchu"><h2 id="h-nhanh">Hiểu nhanh</h2><p>Bài <a href="../doc-paper/">Đọc một bài báo khoa học về AI</a> vừa đọc xong công thức attention trên giấy; bài này viết nó ra thành chương trình. Attention, nghĩa là chú ý, là một công đoạn nằm ở lõi của ChatGPT. Nghe thì bí hiểm, viết ra chỉ mười sáu dòng lệnh. Bài này làm nó hai lần: lần đầu bằng tay, với ba chữ “tôi ăn phở”, lần sau nhờ máy.</p>
+<p>Phần làm bằng tay thì ai biết nhân và cộng cũng theo được. Phần nhờ máy cần biết gõ lệnh trên máy tính. Không viết chương trình thì đọc phần đầu rồi dừng ở bảng kết quả, bạn vẫn nắm được ý chính.</p>
+<h3 id="y-chinh-chua-co-con-so-nao">Ý chính, chưa có con số nào</h3>
+<p>Bạn đang nghe ba người góp ý về một bữa ăn. Ai nói trúng chuyện bạn quan tâm thì bạn nghe nhiều, ai nói lạc thì nghe ít. Cuối cùng trong đầu bạn là một ý mới, pha từ cả ba, người được nghe nhiều thì góp nhiều.</p>
+<p>Attention làm như vậy cho từng chữ trong câu, qua ba việc:</p>
+<ol><li><strong>Chấm điểm:</strong> chữ này liên quan tới từng chữ kia bao nhiêu?</li><li><strong>Chia phần:</strong> đổi các điểm ấy thành phần trăm, cộng lại đủ 100%.</li><li><strong>Trộn:</strong> lấy mỗi chữ theo đúng phần của nó, pha lại thành một thứ mới.</li></ol>
+<p>Bài <a href="../attention/">Attention và Transformer</a> kể vì sao máy cần việc này: để biết chữ “nó” trong câu đang chỉ ai.</p>
+<h3 id="ba-chu-sau-con-so">Ba chữ, sáu con số</h3>
+<p>Máy không nhìn thấy chữ, nó chỉ thấy số. Mỗi chữ được thay bằng một dãy số, gọi là vector. Để tính được bằng tay, mỗi chữ ở đây chỉ có hai số:</p>
+<div class="bang" tabindex="0"><table><thead><tr><th scope="col">Chữ</th><th scope="col">Dãy số</th></tr></thead><tbody><tr><th scope="row">tôi</th><td>[1; 0]</td></tr><tr><th scope="row">ăn</th><td>[0; 1]</td></tr><tr><th scope="row">phở</th><td>[1; 1]</td></tr></tbody></table></div>
+<p>Sáu số này do người viết tự đặt cho dễ nhân. Trong model thật, chúng do máy tự học mà có, và mỗi chữ có hàng nghìn số. Vì vậy mọi phần trăm bạn thấy trong bài chỉ cho biết phép tính chạy đúng, không cho biết điều gì về nghĩa của câu.</p>
+<h3 id="lam-bang-tay-cho-chu-toi">Làm bằng tay cho chữ “tôi”</h3>
+<p><strong>Chấm điểm.</strong> Lấy dãy số của “tôi” so với dãy số của từng chữ: số đầu nhân số đầu, số sau nhân số sau, rồi cộng lại. Điểm càng cao thì hai chữ càng hợp nhau.</p>
+<ul><li>Với “tôi”: 1 × 1 + 0 × 0 = 1.</li><li>Với “ăn”: 1 × 0 + 0 × 1 = 0.</li><li>Với “phở”: 1 × 1 + 0 × 1 = 1.</li></ul>
+<p>Vậy “tôi” hợp với chính nó và với “phở”, mỗi bên 1 điểm. Với “ăn” thì 0 điểm.</p>
+<p><strong>Chia phần.</strong> Đổi ba điểm 1, 0, 1 thành phần trăm. Máy có một phép tính riêng cho việc này, ra 40%, 20%, 40%. Để ý là “ăn” được 0 điểm mà vẫn có phần: điểm thấp thì nghe ít, chứ không bịt tai hẳn. Phép tính ấy nằm ở đầu tầng dưới.</p>
+<p><strong>Trộn.</strong> Lấy 40% của “tôi”, 20% của “ăn”, 40% của “phở” rồi cộng lại:</p>
+<ul><li>Số đầu: 0,4 × 1 + 0,2 × 0 + 0,4 × 1 = 0,8.</li><li>Số sau: 0,4 × 0 + 0,2 × 1 + 0,4 × 1 = 0,6.</li></ul>
+<p>Chữ “tôi” đi vào là [1; 0], đi ra là [0,8; 0,6]. Dãy số mới của nó đã mang theo một phần của hai chữ kia. Làm y như thế cho “ăn” và “phở” là xong một lượt attention.</p>
+<p>Gom lại thành một hình. Trong hình, việc chia phần được tách làm hai bước, nên có bốn bước:</p>
+<figure class="hinh" data-buoc="3800"><figcaption>Token “tôi” nhìn quanh</figcaption>
+<svg class="ve" viewBox="0 0 360 318" role="img" aria-label="Token tôi chấm điểm ba token, chia căn hai, đổi thành 40, 20, 40 phần trăm rồi trộn ba vector thành vector mới">
+<text x="8" y="43" class="mo">vector</text><rect x="104" y="8" width="72" height="52" rx="4" class="pn"/><text x="140" y="29" text-anchor="middle" style="font-weight:600">tôi</text><text x="140" y="49" text-anchor="middle">[1; 0]</text><rect x="190" y="8" width="72" height="52" rx="4" class="o"/><text x="226" y="29" text-anchor="middle" style="font-weight:600">ăn</text><text x="226" y="49" text-anchor="middle">[0; 1]</text><rect x="276" y="8" width="72" height="52" rx="4" class="o"/><text x="312" y="29" text-anchor="middle" style="font-weight:600">phở</text><text x="312" y="49" text-anchor="middle">[1; 1]</text>
+<text x="8" y="94" class="mo">1. chấm điểm</text><text x="140" y="94" text-anchor="middle" data-b="2">1</text><text x="226" y="94" text-anchor="middle" data-b="2">0</text><text x="312" y="94" text-anchor="middle" data-b="2">1</text>
+<text x="8" y="124" class="mo">2. chia √2</text><text x="140" y="124" text-anchor="middle" data-b="3">0,707</text><text x="226" y="124" text-anchor="middle" data-b="3">0</text><text x="312" y="124" text-anchor="middle" data-b="3">0,707</text>
+<text x="8" y="192" class="mo">3. phần trăm</text><path d="M104 200H348" class="net mo"/><g data-b="4"><rect x="118" y="156" width="44" height="44" class="p"/><text x="140" y="149" text-anchor="middle">40%</text></g><g data-b="4"><rect x="204" y="178" width="44" height="22" class="p"/><text x="226" y="171" text-anchor="middle">20%</text></g><g data-b="4"><rect x="290" y="156" width="44" height="44" class="p"/><text x="312" y="149" text-anchor="middle">40%</text></g>
+<text x="8" y="284" class="mo">4. trộn</text><rect x="166" y="256" width="120" height="52" rx="4" class="net mo" stroke-dasharray="4 5" data-b="1-4"/><text x="226" y="287" text-anchor="middle" class="mo" data-b="1-4">tôi, bản mới</text><g data-b="5"><path d="M140 206C140 240 226 226 226 256" class="net" style="stroke:var(--nhan);stroke-linecap:butt;stroke-width:8"/><path d="M226 206C226 240 226 226 226 256" class="net" style="stroke:var(--nhan);stroke-linecap:butt;stroke-width:4"/><path d="M312 206C312 240 226 226 226 256" class="net" style="stroke:var(--nhan);stroke-linecap:butt;stroke-width:8"/><rect x="166" y="256" width="120" height="52" rx="4" class="pn"/><text x="226" y="277" text-anchor="middle" style="font-weight:600">tôi, bản mới</text><text x="226" y="297" text-anchor="middle">[0,8; 0,6]</text></g>
+</svg>
+<ol class="loi"><li>Ba token, mỗi token hai số. Lượt này “tôi” đi hỏi cả ba, kể cả chính nó.</li><li>Nhân vector của “tôi” với từng vector. “tôi” và “phở” được 1 điểm, “ăn” được 0.</li><li>Chia cả ba điểm cho căn bậc hai của 2.</li><li>Softmax đổi điểm thành phần trăm. Điểm 0 vẫn được 20%, không ai bị bỏ hẳn.</li><li>Lấy 40%, 20%, 40% của ba vector rồi cộng lại. “tôi” giờ mang theo một phần của “ăn” và “phở”.</li></ol>
+<p class="chu">Sáu con số đầu vào do người viết tự đặt. Phần trăm đã làm tròn.</p></figure>
+<h3 id="tu-viet-attention-bang-python-cho-ca-ba-chu">Tự viết attention bằng Python cho cả ba chữ</h3>
+<p>Đoạn dưới là chương trình viết bằng Python, một thứ tiếng để ra lệnh cho máy tính. Không quen thì lướt qua, xem khối kết quả ngay sau nó.</p>
+<div class="code"><button type="button" class="chep">Chép</button><pre tabindex="0"><code>import math
+
+def cham(a, b):                       # nhân từng cặp rồi cộng
+    return sum(x * y for x, y in zip(a, b))
+
+def softmax(diem):
+    to = max(diem)                    # trừ số lớn nhất cho khỏi tràn số
+    mu = [math.exp(x - to) for x in diem]
+    return [x / sum(mu) for x in mu]
+
+def chu_y(Q, K, V):
+    bang, ra = [], []
+    for q in Q:                       # mỗi token lần lượt đi hỏi
+        # bước 1: chấm điểm
+        diem = [cham(q, k) for k in K]
+        # bước 2: chia
+        diem = [x / math.sqrt(len(q)) for x in diem]
+        # bước 3: thành phần trăm
+        phan = softmax(diem)
+        # bước 4: trộn, làm riêng cho từng cột số
+        tron = [cham(phan, cot) for cot in zip(*V)]
+        bang.append(phan)
+        ra.append(tron)
+    return bang, ra
+
+chu = [&quot;tôi&quot;, &quot;ăn&quot;, &quot;phở&quot;]
+X = [[1, 0], [0, 1], [1, 1]]
+bang, ra = chu_y(X, X, X)
+print(&quot;      &quot;, *(f&quot;{c:&gt;5}&quot; for c in chu), &quot;   đầu ra&quot;)
+for c, hang, r in zip(chu, bang, ra):
+    print(f&quot;{c:&gt;5}: &quot;, *(f&quot;{p:5.0%}&quot; for p in hang),
+          &quot;  &quot;, [round(x, 2) for x in r])</code></pre></div>
+<div class="code loi"><button type="button" class="chep">Chép</button><pre tabindex="0"><code>         tôi    ăn   phở    đầu ra
+  tôi:    40%   20%   40%    [0.8, 0.6]
+   ăn:    20%   40%   40%    [0.6, 0.8]
+  phở:    25%   25%   50%    [0.75, 0.75]</code></pre></div>
+<p>Bảng in ra có ba hàng, mỗi hàng là một chữ đang nhìn cả ba chữ. Hàng “tôi” khớp với phần vừa tính tay: 40%, 20%, 40%, đầu ra [0,8; 0,6].</p>
+<p>Muốn tập đọc chương trình thì chỉ cần nhìn hàm <code>chu_y</code>. Dòng <code>for q in Q</code> nghĩa là làm lần lượt cho từng chữ. Các dòng bắt đầu bằng dấu <code>#</code> là lời chú, chỉ đúng những bước vừa làm bằng tay. Ba cái tên Q, K, V thì tầng dưới giải thích.</p>
+<h3 id="bon-hieu-lam-hay-gap">Bốn hiểu lầm hay gặp</h3>
+<p><strong>Chạy được đoạn này là có một model ngôn ngữ.</strong> Đây mới là một mảnh. Còn thiếu nhiều lớp chồng lên nhau, và quan trọng nhất là chưa học gì cả. Bài <a href="../tu-viet-model-nho/">Tự huấn luyện một model tí hon</a> sẽ ghép và dạy nó.</p>
+<p><strong>Attention phải phức tạp lắm.</strong> Phép tính chỉ có nhân, cộng, chia và một phép mũ. Cái khó là tìm ra những con số khiến phép tính ấy có ích, và đó là việc của huấn luyện.</p>
+<p><strong>Bảng chú ý cho biết model đang nghĩ gì.</strong> Bảng ở trên ra từ sáu con số tự đặt nên chẳng nói lên điều gì. Ngay với model thật, giới nghiên cứu còn cãi nhau chuyện này.</p>
+<p><strong>Phải có card đồ hoạ.</strong> Ba chữ thì máy nào cũng chạy xong trong chớp mắt. GPU cần tới khi có hàng nghìn chữ, nhiều lớp, và phải làm đi làm lại hàng triệu lần.</p>
+<h3 id="tu-chay-trong-muoi-phut-cho-nguoi-co-may-tinh">Tự chạy trong mười phút, cho người có máy tính</h3>
+<ol><li>Kiểm xem máy có Python chưa. Máy Mac: mở ứng dụng Terminal, gõ <code>python3 --version</code>. Máy hỏi cài công cụ dòng lệnh thì đồng ý. Windows: tải bộ cài ở <a href="https://www.python.org/downloads/" target="_blank" rel="noopener">python.org</a>, lúc cài nhớ đánh dấu ô thêm Python vào PATH.</li><li>Bấm nút Chép ở khối code, dán vào một file văn bản, lưu tên <code>chuy.py</code>.</li><li>Mở Terminal ở thư mục chứa file (Windows: mở thư mục ấy, gõ <code>cmd</code> vào thanh địa chỉ rồi Enter), gõ <code>python3 chuy.py</code>. Trên Windows gõ <code>python chuy.py</code>.</li><li>So bảng in ra với bảng trong bài.</li></ol>
+<p>Rồi thử đổi một thứ, đoán trước khi chạy. Sửa vector của “phở” từ <code>[1, 1]</code> thành <code>[3, 3]</code>. Cột nào sẽ đổi, tăng hay giảm?</p>
+<p>Đáp án: cột “phở” tăng ở cả ba hàng, thành 73%, 73% và 100%. Số to hơn thì điểm nhân ra cũng to hơn, nên chữ nào cũng nhìn về phía nó. Nếu bạn đoán được thì bạn đã hiểu bước chấm điểm.</p>
+<p>Ở đây chữ nào cũng nhìn được mọi chữ khác, kể cả chữ đứng sau mình. Khi model đang viết, chữ đứng sau chưa có. Tầng dưới xử lý chuyện đó, cùng với ba vai Q, K, V.</p>
+<div class="het"><button type="button" class="xong" data-slug="tu-viet-attention" data-t="nhanh" aria-pressed="false">Đánh dấu đã đọc</button><p>Đọc tới đây là đủ dùng. <a href="#coche">Xuống tầng cơ chế</a> hoặc sang bài <a href="../tu-viet-model-nho/">Tự huấn luyện một model tí hon</a>.</p></div></div></section>
+<section class="tang t-coche" id="coche" aria-labelledby="h-coche"><div class="cotchu"><h2 id="h-coche">Cơ chế</h2><h3 id="phep-chia-phan-tinh-ra-so">Phép chia phần, tính ra số</h3>
+<p>Tầng trên nói gọn là đổi 1, 0, 1 thành 40%, 20%, 40%. Tính kỹ thì có hai bước, đúng như trong hình và trong đoạn code. Từ đây gọi mỗi chữ là một token cho đúng tên nghề.</p>
+<p><strong>Chia.</strong> Chia cả ba điểm cho căn bậc hai của số chiều. Vector có 2 số nên chia cho √2 = 1,414, được 0,707; 0; 0,707. Vì sao phải chia thì tầng cuối sẽ đo cho thấy.</p>
+<p><strong>Đổi thành phần trăm.</strong> Dùng softmax, phép đã tính tay ở bài <a href="../toan-vua-du/">Toán vừa đủ</a>: lấy e mũ từng số được 2,028; 1; 2,028, rồi chia cho tổng 5,056. Kết quả là 40%, 20%, 40%.</p>
+<p>Hàm <code>chu_y</code> nhận ba thứ tên Q, K, V: Q là bên đi hỏi, K là bên được hỏi, V là nội dung đem trộn. Ở tầng trên, cùng một bảng X được đưa vào cả ba chỗ cho đơn giản. Tầng này tách chúng ra. Từ đây tới cuối bài còn thêm ba thứ bài <a href="../attention/">Attention và Transformer</a> chưa có: các bảng W bằng số cụ thể, phép thử xem che có kín không, và phần đi ngược.</p>
+<p>Đoạn code ở tầng trên chạy từng token một. Công thức trong bài báo thì viết cho cả câu một lượt: softmax(QKᵀ / √d) V. Tầng này viết lại theo đúng công thức, vẫn với “tôi ăn phở”, rồi thêm hai thứ model thật phải có: ba bảng trọng số và phần che tương lai.</p>
+<h3 id="ca-cau-la-mot-bang-so">Cả câu là một bảng số</h3>
+<p>Xếp ba vector chồng lên nhau, được bảng X có 3 hàng, 2 cột. Mỗi hàng là một token. Gọi số token là T, số chiều là d, thì X có cỡ T × d, ở đây 3 × 2.</p>
+<p>Cần hai hàm phụ. <code>nhan</code> nhân hai ma trận: ô ở hàng i, cột j là hàng i của bảng đầu nhân vô hướng với cột j của bảng sau. <code>chuyen_vi</code> lật bảng, hàng thành cột. Cả hai có ở bài <a href="../toan-vua-du/">Toán vừa đủ</a>. Nửa dưới của đoạn code có thêm ba bảng W và một câu đảo ngược. Các mục sau sẽ giải thích, giờ cứ chạy đã.</p>
+<div class="code"><button type="button" class="chep">Chép</button><pre tabindex="0"><code>import math
+
+def chuyen_vi(A):
+    return [list(cot) for cot in zip(*A)]
+
+def nhan(A, B):
+    return [[sum(a * b for a, b in zip(hang, cot)) for cot in chuyen_vi(B)] for hang in A]
+
+def softmax(diem):
+    to = max(diem)
+    mu = [math.exp(x - to) for x in diem]
+    return [x / sum(mu) for x in mu]
+
+def chu_y(Q, K, V):
+    S = [[x / math.sqrt(len(K[0])) for x in hang] for hang in nhan(Q, chuyen_vi(K))]
+    A = [softmax(hang) for hang in S]
+    return S, A, nhan(A, V)
+
+def xem(ten, M):
+    print(ten, *(&quot;[&quot; + &quot; &quot;.join(f&quot;{x:6.3f}&quot; for x in hang) + &quot;]&quot; for hang in M))
+
+X = [[1, 0], [0, 1], [1, 1]]                    # tôi, ăn, phở
+S, A, ra = chu_y(X, X, X)
+xem(&quot;điểm QKᵀ     &quot;, nhan(X, chuyen_vi(X)))
+xem(&quot;chia căn 2   &quot;, S)
+xem(&quot;bảng chú ý   &quot;, A)
+print(&quot;tổng từng hàng&quot;, [round(sum(h), 6) for h in A])
+xem(&quot;đầu ra       &quot;, ra)
+
+W_Q, W_K, W_V = [[1, 0], [0, 2]], [[0, 1], [1, 0]], [[1, 1], [0, 1]]    # tự đặt
+_, A2, ra2 = chu_y(nhan(X, W_Q), nhan(X, W_K), nhan(X, W_V))
+xem(&quot;có W: chú ý  &quot;, A2)
+xem(&quot;có W: đầu ra &quot;, ra2)
+
+dao = [X[2], X[1], X[0]]                        # phở, ăn, tôi
+_, _, ra3 = chu_y(nhan(dao, W_Q), nhan(dao, W_K), nhan(dao, W_V))
+xem(&quot;đảo câu      &quot;, ra3)</code></pre></div>
+<div class="code loi"><button type="button" class="chep">Chép</button><pre tabindex="0"><code>điểm QKᵀ      [ 1.000  0.000  1.000] [ 0.000  1.000  1.000] [ 1.000  1.000  2.000]
+chia căn 2    [ 0.707  0.000  0.707] [ 0.000  0.707  0.707] [ 0.707  0.707  1.414]
+bảng chú ý    [ 0.401  0.198  0.401] [ 0.198  0.401  0.401] [ 0.248  0.248  0.503]
+tổng từng hàng [1.0, 1.0, 1.0]
+đầu ra        [ 0.802  0.599] [ 0.599  0.802] [ 0.752  0.752]
+có W: chú ý   [ 0.198  0.401  0.401] [ 0.446  0.108  0.446] [ 0.284  0.140  0.576]
+có W: đầu ra  [ 0.599  1.401] [ 0.892  1.446] [ 0.860  1.576]
+đảo câu       [ 0.860  1.576] [ 0.892  1.446] [ 0.599  1.401]</code></pre></div>
+<p>Kết quả in dồn mỗi bảng trên một dòng, mỗi cặp ngoặc vuông là một hàng. Đi qua từng dòng.</p>
+<h3 id="bon-dong-dau-dung-cong-thuc">Bốn dòng đầu: đúng công thức</h3>
+<p><strong>QKᵀ.</strong> Q có cỡ 3 × 2, Kᵀ có cỡ 2 × 3, nhân ra 3 × 3. Ô ở hàng i, cột j là điểm khi token i hỏi token j. Hàng đầu [1; 0; 1] chính là ba điểm của “tôi” đã tính tay. Một phép nhân ma trận thay cho cả vòng lặp, và GPU rất giỏi phép này.</p>
+<p><strong>Chia căn 2.</strong> Mọi ô chia cho 1,414. Hàng “phở” thành [0,707; 0,707; 1,414].</p>
+<p><strong>Bảng chú ý.</strong> Softmax làm riêng cho từng hàng, vì mỗi token có 100% sự chú ý của riêng nó để chia. Hàng “phở”: e mũ ba điểm là 2,028; 2,028; 4,113, tổng 8,169, chia ra 0,248; 0,248; 0,503. Lỗi hay gặp ở bước này là làm softmax theo cột. Cách phát hiện là dòng thứ tư: cộng từng hàng phải ra 1.</p>
+<p><strong>Đầu ra.</strong> Bảng chú ý 3 × 3 nhân với V cỡ 3 × 2, ra 3 × 2, đúng cỡ của X. Vào ba vector, ra ba vector, nên có thể xếp nhiều lớp attention chồng lên nhau.</p>
+<h3 id="vi-sao-can-ba-bang-trong-so">Vì sao cần ba bảng trọng số</h3>
+<p>Nhìn lại bảng điểm: “tôi” hỏi “phở” được 1, “phở” hỏi “tôi” cũng được 1. Khi Q và K là một thì bảng điểm luôn đối xứng qua đường chéo. Ngôn ngữ thì không như vậy. Trong câu “con mèo nhảy lên bàn vì nó sợ”, chữ “nó” rất cần nhìn về “mèo”, còn “mèo” ít khi cần nhìn tới “nó”.</p>
+<p>Cách chữa là cho mỗi token ba bộ mặt. Nhân X với ba bảng trọng số khác nhau:</p>
+<div class="congthuc"><div>Q = X · W_Q   (token này đang tìm gì)</div><div>K = X · W_K   (token này có gì để người khác tìm)</div><div>V = X · W_V   (nội dung đưa ra khi được chọn)</div></div>
+<p>Trong code, ba bảng W là các số nhỏ tự đặt. Tính thử hai ô: Q của “tôi” là [1; 0], K của “phở” là [1; 1], điểm bằng 1. Q của “phở” là [1; 2], K của “tôi” là [0; 1], điểm bằng 2. Hai chiều đã khác nhau.</p>
+<figure class="hinh" data-buoc="4000"><figcaption>Mỗi token ba bộ mặt</figcaption>
+<svg class="ve" viewBox="0 0 360 234" role="img" aria-label="Khi chỉ có một vector, tôi hỏi phở và phở hỏi tôi cùng được 1 điểm. Có Q, K, V thì tôi hỏi phở được 1, phở hỏi tôi được 2">
+<rect x="8" y="8" width="88" height="50" rx="4" class="o"/><text x="52" y="28" text-anchor="middle" style="font-weight:600">tôi</text><text x="52" y="48" text-anchor="middle">[1; 0]</text><rect x="264" y="8" width="88" height="50" rx="4" class="o"/><text x="308" y="28" text-anchor="middle" style="font-weight:600">phở</text><text x="308" y="48" text-anchor="middle">[1; 1]</text>
+<g data-b="1-1"><path d="M104 33H256M111 27l-7 6 7 6M249 27l7 6-7 6" class="net"/><text x="180" y="22" text-anchor="middle">1 điểm</text><text x="180" y="56" text-anchor="middle">hai chiều như nhau</text></g>
+<g data-b="2"><text x="180" y="74" text-anchor="middle" class="mo">nhân với ba bảng W</text><path d="M52 58v22M46 74l6 7 6-7" class="net"/><path d="M308 58v22M302 74l6 7 6-7" class="net"/>
+<rect x="8" y="88" width="88" height="34" rx="4" class="o"/><rect x="8" y="88" width="88" height="34" rx="4" class="pn" data-b="3-3"/><text x="20" y="110"><tspan style="font-weight:600">Q</tspan>  [1; 0]</text><rect x="8" y="130" width="88" height="34" rx="4" class="o"/><rect x="8" y="130" width="88" height="34" rx="4" class="pn" data-b="4-4"/><text x="20" y="152"><tspan style="font-weight:600">K</tspan>  [0; 1]</text><rect x="8" y="172" width="88" height="34" rx="4" class="o"/><text x="20" y="194"><tspan style="font-weight:600">V</tspan>  [1; 1]</text><rect x="264" y="88" width="88" height="34" rx="4" class="o"/><rect x="264" y="88" width="88" height="34" rx="4" class="pn" data-b="4-4"/><text x="276" y="110"><tspan style="font-weight:600">Q</tspan>  [1; 2]</text><rect x="264" y="130" width="88" height="34" rx="4" class="o"/><rect x="264" y="130" width="88" height="34" rx="4" class="pn" data-b="3-3"/><text x="276" y="152"><tspan style="font-weight:600">K</tspan>  [1; 1]</text><rect x="264" y="172" width="88" height="34" rx="4" class="o"/><text x="276" y="194"><tspan style="font-weight:600">V</tspan>  [1; 2]</text></g>
+<g data-b="2-2"><text x="180" y="110" text-anchor="middle">đang tìm gì</text><text x="180" y="152" text-anchor="middle">có gì để được tìm</text><text x="180" y="194" text-anchor="middle">nội dung đưa ra</text></g>
+<g data-b="3-3"><path d="M100 105L258 145M249 149l9-4-6-8" class="net" style="stroke:var(--nhan);stroke-width:2.6"/><text x="196" y="108" text-anchor="middle" style="font-weight:600">1 điểm</text></g>
+<g data-b="4-4"><path d="M260 105L102 145M111 149l-9-4 6-8" class="net" style="stroke:var(--nhan);stroke-width:2.6"/><text x="164" y="108" text-anchor="middle" style="font-weight:600">2 điểm</text></g>
+<text x="180" y="228" text-anchor="middle" data-b="3-3">1 × 1 + 0 × 1 = 1</text><text x="180" y="228" text-anchor="middle" data-b="4-4">1 × 0 + 2 × 1 = 2</text>
+</svg>
+<ol class="loi"><li>Mỗi token chỉ có một vector thì “tôi” hỏi “phở” hay “phở” hỏi “tôi” cũng ra cùng một điểm.</li><li>Nhân với ba bảng trọng số, mỗi token có ba vector: Q để đi hỏi, K để người khác tìm, V để đưa ra.</li><li>“tôi” hỏi “phở”: lấy Q của “tôi” nhân với K của “phở”, được 1.</li><li>Chiều ngược lại: Q của “phở” nhân với K của “tôi”, được 2. Hai chiều đã khác nhau.</li></ol>
+<p class="chu">Các bảng W là số tự đặt, giống trong đoạn code ở trên.</p></figure>
+<p>Ba bảng W chính là phần được học. Công thức attention thì cố định, còn mọi điều model biết về việc chữ nào nên nhìn chữ nào đều nằm trong các con số của W.</p>
+<figure class="hinh video"><button type="button" data-yt="eMlx5fFNoYc" aria-label="Phát video Attention in transformers, step-by-step"><img src="https://i.ytimg.com/vi/eMlx5fFNoYc/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span aria-hidden="true"></span></button><figcaption>Attention in transformers, step-by-step</figcaption><p>Q, K, V vẽ thành hình, với ví dụ tính từ bổ nghĩa cho danh từ. Xem từ 4:29 tới 15:44, có cả đoạn che tương lai.</p><p class="chu">3Blue1Brown, 26 phút 9 giây, tiếng Anh, có phụ đề Việt. <a href="https://www.youtube.com/watch?v=eMlx5fFNoYc" target="_blank" rel="noopener">Mở trên YouTube</a></p></figure>
+<h3 id="attention-khong-biet-thu-tu">Attention không biết thứ tự</h3>
+<p>Dòng cuối in ra đầu ra của câu đảo, “phở ăn tôi”. So với dòng ngay trên: vẫn ba vector ấy, chỉ đổi chỗ. Vector ra của “tôi” là [0,599; 1,401] trong cả hai câu.</p>
+<p>Vậy với attention, “tôi ăn phở” và “phở ăn tôi” là cùng một túi chữ. Nguyên do là phép trộn chỉ cộng các vector lại, mà cộng thì không kể thứ tự. Model thật phải nhét thêm vị trí vào vector của từng token trước khi đưa vào đây, chẳng hạn bằng sin và cos như đã kiểm ở bài <a href="../doc-paper/">Đọc một bài báo khoa học về AI</a>.</p>
+<h3 id="che-tuong-lai">Che tương lai</h3>
+<p>Lúc huấn luyện, cả câu nằm sẵn trong bộ nhớ, và ở mỗi token model phải đoán token kế tiếp. Đứng ở “tôi” để đoán “ăn” mà lại nhìn được “ăn” thì khác gì chép bài. Vì vậy phải bắt token i chỉ nhìn các token từ i trở về trước.</p>
+<p>Cách làm: trước softmax, đặt điểm của mọi ô nằm bên phải đường chéo thành âm vô cùng. e mũ âm vô cùng bằng 0, nên ô đó nhận 0%, và phần còn lại tự chia nhau cho đủ 100%.</p>
+<ul><li>Hàng “tôi” chỉ còn thấy chính nó: [1; 0; 0].</li><li>Hàng “ăn” còn hai điểm 0 và 0,707. e mũ ra 1 và 2,028, tổng 3,028, chia được [0,330; 0,670; 0].</li><li>Hàng “phở” đứng cuối nên thấy hết, giữ nguyên như cũ.</li></ul>
+<figure data-rieng="tu-viet-attention-bang" class="hinh"><style>.tu-viet-attention-l{display:grid;grid-template-columns:44px repeat(3,1fr);gap:4px;margin:14px 0;text-align:center;font-size:15px}.tu-viet-attention-l b{font-weight:600;align-self:center}.tu-viet-attention-l span{padding:15px 2px;border-radius:3px;font-variant-numeric:tabular-nums}.tu-viet-attention-k{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;font-size:15px}@media(max-width:560px){.tu-viet-attention-k{grid-template-columns:1fr}}</style><figcaption>Bảng chú ý của “tôi ăn phở”, đổi vector của “phở” để xem cả bảng đổi theo</figcaption>
+<div class="tu-viet-attention-k"><label class="keo"><span>Số đầu của “phở”: <output>1</output></span><input type="range" min="-3" max="3" step="0.5" value="1" aria-label="Số đầu trong vector của phở"></label><label class="keo"><span>Số sau của “phở”: <output>1</output></span><input type="range" min="-3" max="3" step="0.5" value="1" aria-label="Số sau trong vector của phở"></label></div><fieldset class="chon"><legend>Bật, tắt</legend><label><input type="checkbox" value="chia" checked><span>Chia căn d</span></label><label><input type="checkbox" value="che"><span>Che tương lai</span></label></fieldset>
+<div class="tu-viet-attention-l" aria-live="polite"></div><p class="chu">Hàng là token đang nhìn, cột là token được nhìn. Các vector do người viết tự đặt, bảng này không nói gì về nghĩa của câu.</p></figure>
+<p>Tắt rồi bật “Che tương lai” để thấy nửa trên bên phải về 0 và các hàng tự chia lại. Sau đó kéo hai số của “phở”: khi đang che, hai hàng đầu đứng yên dù “phở” đổi thế nào.</p>
+<h3 id="kiem-xem-che-co-kin-khong">Kiểm xem che có kín không</h3>
+<p>Nhìn bảng thấy số 0 chưa đủ yên tâm, vì lỗi rò đáp án rất kín đáo: code vẫn chạy, điểm lúc học còn đẹp lên. Phép kiểm chắc nhất là đổi hẳn token cuối rồi xem đầu ra của các token trước có nhúc nhích không.</p>
+<div class="code"><button type="button" class="chep">Chép</button><pre tabindex="0"><code>import math
+
+def softmax(diem):
+    to = max(diem)
+    mu = [math.exp(x - to) for x in diem]
+    return [x / sum(mu) for x in mu]
+
+def chu_y(X, che):
+    bang = []
+    for i, q in enumerate(X):
+        diem = [sum(a * b for a, b in zip(q, k)) / math.sqrt(len(q)) for k in X]
+        if che:
+            diem = [x if j &lt;= i else -math.inf for j, x in enumerate(diem)]
+        bang.append(softmax(diem))
+    ra = [[sum(p * v[j] for p, v in zip(phan, X)) for j in range(len(X[0]))] for phan in bang]
+    return bang, ra
+
+lam_tron = lambda M: [[round(x, 3) for x in hang] for hang in M]
+X, X_khac = [[1, 0], [0, 1], [1, 1]], [[1, 0], [0, 1], [-5, 9]]   # đổi hẳn token cuối
+print(&quot;bảng chú ý có che:&quot;, lam_tron(chu_y(X, True)[0]))
+for che in (True, False):
+    a, b = chu_y(X, che)[1], chu_y(X_khac, che)[1]
+    print(&quot;có che  &quot; if che else &quot;không che&quot;, &quot;| tôi, ăn trước:&quot;, lam_tron(a[:2]), &quot;| sau:&quot;, lam_tron(b[:2]))
+bang, _ = chu_y(X, False)
+print(&quot;che sau softmax, hàng tôi:&quot;, [round(p, 3) if j == 0 else 0 for j, p in enumerate(bang[0])])</code></pre></div>
+<div class="code loi"><button type="button" class="chep">Chép</button><pre tabindex="0"><code>bảng chú ý có che: [[1.0, 0.0, 0.0], [0.33, 0.67, 0.0], [0.248, 0.248, 0.503]]
+có che   | tôi, ăn trước: [[1.0, 0.0], [0.33, 0.67]] | sau: [[1.0, 0.0], [0.33, 0.67]]
+không che | tôi, ăn trước: [[0.802, 0.599], [0.599, 0.802]] | sau: [[0.616, 0.413], [-4.972, 8.957]]
+che sau softmax, hàng tôi: [0.401, 0, 0]</code></pre></div>
+<p>Có che thì đầu ra của “tôi” và “ăn” y nguyên, dù “phở” đã thành [−5; 9]. Không che thì cả hai đổi ngay.</p>
+<p>Dòng cuối là cách làm sai mà bài <a href="../attention/">Attention và Transformer</a> đã dặn tránh: tính softmax trước rồi mới xoá ô bị che về 0. Hàng “tôi” còn 0,401, không đủ 1, và tệ hơn, con số 0,401 ấy đã bị điểm của các token tương lai ảnh hưởng khi chia cho tổng.</p>
+<h3 id="dem-viec">Đếm việc</h3>
+<p>Bảng điểm có T × T ô. Câu 3 token có 9 ô. Đoạn văn 1.000 token có 1 triệu ô, còn 100.000 token thì 10 tỷ ô, cho mỗi bảng chú ý ở mỗi lớp. Đây là lý do <a href="../ngu-canh/">ngữ cảnh</a> dài vừa chậm vừa đắt. Mỗi ô còn là một con số phải cất đâu đó. Bài <a href="../attention/">Attention và Transformer</a> kể cách FlashAttention tránh phải cất cả bảng.</p>
+<h3 id="ban-nay-khac-model-that-cho-nao">Bản này khác model thật chỗ nào</h3>
+<p>Phép tính của một bảng chú ý thì giống. Khác ở những thứ bao quanh:</p>
+<ul><li>Model thật xử lý nhiều câu một lượt, trên GPU, bằng số 16 bit hoặc ít hơn.</li><li>Khi viết từng token, nó cất K và V của các token cũ lại để khỏi tính lần nữa, gọi là bộ nhớ đệm KV.</li><li>Mỗi lớp có nhiều bảng chú ý chạy song song, và có hàng chục lớp.</li><li>Không phải attention nào cũng che. Model chỉ đọc chứ không viết thì để mỗi token nhìn cả hai phía.</li></ul>
+<p>Tầng dưới thêm nhiều bảng chú ý, đo xem phép chia căn d được việc gì, rồi viết phần chạy ngược mà việc huấn luyện cần tới.</p>
+<div class="het"><button type="button" class="xong" data-slug="tu-viet-attention" data-t="coche" aria-pressed="false">Đánh dấu đã đọc</button><p>Đọc tới đây là hiểu máy chạy ra sao. <a href="#sau">Xuống tầng chuyên môn</a> hoặc sang bài <a href="../tu-viet-model-nho/">Tự huấn luyện một model tí hon</a>.</p></div></div></section>
+<section class="tang t-sau" id="sau" aria-labelledby="h-sau"><div class="cotchu"><h2 id="h-sau">Chuyên môn</h2><p>Python thuần dễ đọc nhưng chậm. Từ đây dùng numpy, cài bằng <code>pip install numpy</code>. Hàm <code>chu_y</code> rút còn ba dòng, và việc đầu tiên là cho nó chạy lại “tôi ăn phở” để chắc rằng nó ra cùng kết quả với bản tính tay.</p>
+<h3 id="ky-hieu">Ký hiệu</h3>
+<ul><li>T là số token, d là số chiều của mỗi token, h là số đầu chú ý.</li><li>dₖ = d / h là số chiều mỗi đầu.</li><li>X có cỡ T × d. Bốn bảng W_Q, W_K, W_V, W_O đều có cỡ d × d.</li><li>A là bảng chú ý, S là bảng điểm đã chia.</li></ul>
+<div class="congthuc"><div>đầuᵢ = softmax( QᵢKᵢᵀ / √dₖ ) Vᵢ</div><div>kết quả = [đầu₁ ; đầu₂ ; … ; đầuₕ] · W_O</div></div>
+<p>Qᵢ, Kᵢ, Vᵢ là nhóm dₖ cột thứ i của XW_Q, XW_K, XW_V. Dấu chấm phẩy trong ngoặc là ghép các bảng cạnh nhau, h bảng cỡ T × dₖ thành một bảng T × d.</p>
+<h3 id="vi-sao-tach-thanh-nhieu-dau">Vì sao tách thành nhiều đầu</h3>
+<p>Một bảng chú ý chỉ cho mỗi token một bộ phần trăm. Trong câu “tôi ăn phở”, token “ăn” có thể cần nhìn “tôi” để biết ai ăn, và nhìn “phở” để biết ăn gì. Dồn cả hai vào một bộ phần trăm thì hai nội dung bị trộn lẫn thành một trung bình. Hai đầu thì mỗi đầu có một bảng riêng, và W_O học cách gộp chúng lại.</p>
+<p>Đó là lý lẽ. Số đo thì ở Bảng 3 của bài báo, dịch Anh sang Đức, giữ nguyên lượng tính toán: 1 đầu được 24,9 điểm BLEU, 8 đầu được 25,8, 32 đầu còn 25,4. Có ích, nhưng thêm mãi thì lại giảm.</p>
+<h3 id="viet-hai-cach-roi-so-voi-nhau">Viết hai cách rồi so với nhau</h3>
+<p>Cách một lặp qua từng đầu, dễ đọc. Cách hai xếp lại hình dạng mảng để tính mọi đầu trong một phép nhân, nhanh và là cách người ta dùng thật. Viết cả hai để bên này kiểm bên kia.</p>
+<div class="code"><button type="button" class="chep">Chép</button><pre tabindex="0"><code>import numpy as np
+
+def softmax(z):
+    e = np.exp(z - z.max(-1, keepdims=True))
+    return e / e.sum(-1, keepdims=True)
+
+def chu_y(Q, K, V):
+    A = softmax(Q @ K.swapaxes(-1, -2) / np.sqrt(K.shape[-1]))
+    return A, A @ V
+
+X = np.array([[1., 0], [0, 1], [1, 1]])
+print(&quot;khớp bản Python thuần:&quot;, chu_y(X, X, X)[1].round(3).tolist())
+
+rng = np.random.default_rng(0)
+T, d, h = 6, 64, 8
+dk = d // h
+X = rng.normal(size=(T, d))
+W_Q, W_K, W_V, W_O = (rng.normal(size=(d, d)) / np.sqrt(d) for _ in range(4))
+
+def vong_lap(X):                                # từng đầu một, dễ đọc
+    ra = []
+    for i in range(h):
+        c = slice(i * dk, (i + 1) * dk)
+        ra.append(chu_y(X @ W_Q[:, c], X @ W_K[:, c], X @ W_V[:, c])[1])
+    return np.concatenate(ra, axis=1) @ W_O
+
+def mot_luot(X, sai=False):                     # mọi đầu cùng lúc, chạy nhanh
+    def tach(M):
+        if sai: return M.reshape(h, T, dk)      # quên đổi trục
+        return M.reshape(T, h, dk).swapaxes(0, 1)
+    ra = chu_y(tach(X @ W_Q), tach(X @ W_K), tach(X @ W_V))[1]
+    return (ra.reshape(T, d) if sai else ra.swapaxes(0, 1).reshape(T, d)) @ W_O
+
+print(f&quot;hai cách viết lệch nhau: {np.abs(vong_lap(X) - mot_luot(X)).max():.0e}&quot;)
+print(f&quot;quên đổi trục thì lệch:  {np.abs(vong_lap(X) - mot_luot(X, sai=True)).max():.2f}&quot;)
+print(&quot;tham số:&quot;, sum(W.size for W in (W_Q, W_K, W_V, W_O)))
+
+print(&quot;    d  lệch chuẩn  ô lớn nhất: không chia, có chia&quot;)
+for d in (4, 64, 1024):
+    Q, K = rng.normal(size=(2, 500, 8, d))
+    S = Q @ K.swapaxes(-1, -2)
+    a, b = (softmax(z).max(-1).mean() for z in (S, S / np.sqrt(d)))
+    print(f&quot;{d:5d} {S.std():10.1f} {a:20.2f} {b:9.2f}&quot;)</code></pre></div>
+<div class="code loi"><button type="button" class="chep">Chép</button><pre tabindex="0"><code>khớp bản Python thuần: [[0.802, 0.599], [0.599, 0.802], [0.752, 0.752]]
+hai cách viết lệch nhau: 9e-16
+quên đổi trục thì lệch:  2.26
+tham số: 16384
+    d  lệch chuẩn  ô lớn nhất: không chia, có chia
+    4        2.0                 0.53      0.35
+   64        8.0                 0.87      0.36
+ 1024       31.9                 0.97      0.36</code></pre></div>
+<p>Đọc kết quả theo từng nhóm.</p>
+<p><strong>Hai cách viết khớp nhau</strong> tới cỡ 10 mũ −15, tức sai số làm tròn.</p>
+<p><strong>Quên đổi trục thì lệch 2,26.</strong> Mảng cỡ T × d phải được cắt thành T × h × dₖ rồi mới đổi trục thành h × T × dₖ. Đổi thẳng sang h × T × dₖ thì số lượng ô vẫn đúng nên numpy không báo gì, nhưng số của token này đã lẫn sang token kia. Không có bản vòng lặp để so thì rất khó biết.</p>
+<figure class="hinh"><figcaption>Cắt 64 số của mỗi token cho 8 đầu</figcaption>
+<svg class="ve" viewBox="0 0 360 236" role="img" aria-label="Cắt đúng thì đầu 1 lấy một dải dọc qua cả sáu token. Quên đổi trục thì đầu 1 chỉ lấy số của token 1, đầu 2 lẫn token 1 với token 2">
+<text x="28" y="22" style="font-weight:600">Cắt đúng</text><text x="208" y="22" style="font-weight:600">Quên đổi trục</text>
+<text x="28" y="48" class="mo">64 số, 8 nhóm</text><text x="208" y="48" class="mo">64 số, 8 nhóm</text>
+<rect x="28" y="60" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="46" y="60" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="64" y="60" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="82" y="60" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="100" y="60" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="118" y="60" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="136" y="60" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="154" y="60" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="28" y="84" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="46" y="84" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="64" y="84" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="82" y="84" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="100" y="84" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="118" y="84" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="136" y="84" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="154" y="84" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="28" y="108" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="46" y="108" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="64" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="82" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="100" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="118" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="136" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="154" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="28" y="132" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="46" y="132" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="64" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="82" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="100" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="118" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="136" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="154" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="28" y="156" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="46" y="156" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="64" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="82" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="100" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="118" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="136" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="154" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="28" y="180" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="46" y="180" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="64" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="82" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="100" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="118" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="136" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="154" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="208" y="60" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="226" y="60" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="244" y="60" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="262" y="60" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="280" y="60" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="298" y="60" width="18" height="24" class="p" style="stroke:currentColor;stroke-width:.8"/><rect x="316" y="60" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="334" y="60" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="208" y="84" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="226" y="84" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="244" y="84" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="262" y="84" width="18" height="24" class="pn" style="stroke:currentColor;stroke-width:.8"/><rect x="280" y="84" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="298" y="84" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="316" y="84" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="334" y="84" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="208" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="226" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="244" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="262" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="280" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="298" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="316" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="334" y="108" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="208" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="226" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="244" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="262" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="280" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="298" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="316" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="334" y="132" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="208" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="226" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="244" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="262" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="280" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="298" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="316" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="334" y="156" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="208" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="226" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="244" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="262" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="280" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="298" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="316" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/><rect x="334" y="180" width="18" height="24" class="o" style="stroke:currentColor;stroke-width:.8"/>
+<text x="20" y="77" text-anchor="end">1</text><text x="20" y="101" text-anchor="end">2</text><text x="20" y="125" text-anchor="end">3</text><text x="20" y="149" text-anchor="end">4</text><text x="20" y="173" text-anchor="end">5</text><text x="20" y="197" text-anchor="end">6</text><text x="200" y="77" text-anchor="end">1</text><text x="200" y="101" text-anchor="end">2</text><text x="200" y="125" text-anchor="end">3</text><text x="200" y="149" text-anchor="end">4</text><text x="200" y="173" text-anchor="end">5</text><text x="200" y="197" text-anchor="end">6</text>
+<rect x="28" y="216" width="16" height="14" class="p"/><text x="50" y="228">đầu 1</text><rect x="112" y="216" width="16" height="14" class="pn"/><text x="134" y="228">đầu 2</text>
+</svg><p class="chu">Mỗi hàng là một token, mỗi ô là 8 số. Bên trái, đầu 1 thấy cả sáu token. Bên phải, nó tưởng mình có sáu token mà toàn là số của token 1, còn đầu 2 thì lẫn token 1 với token 2.</p></figure>
+<p><strong>16.384 tham số</strong>, bằng 4 × 64 × 64. Một đầu hay tám đầu cũng ngần ấy, vì tách đầu chỉ là chia cột chứ không thêm bảng nào.</p>
+<h3 id="do-xem-phep-chia-can-d-lam-gi">Đo xem phép chia căn d làm gì</h3>
+<p>Bài <a href="../attention/">Attention và Transformer</a> đã đo việc này với 10 token. Ba dòng cuối là cùng phép đo với 8 token, số ngẫu nhiên, lặp 500 lần. Hai cột bên phải là phần trăm mà token được nhìn nhiều nhất nhận được, tính trung bình.</p>
+<div class="bang" tabindex="0"><table><thead><tr><th scope="col">d</th><th scope="col">Độ lệch chuẩn của điểm</th><th scope="col">Không chia</th><th scope="col">Có chia</th></tr></thead><tbody><tr><th scope="row">4</th><td>2,0</td><td>53%</td><td>35%</td></tr><tr><th scope="row">64</th><td>8,0</td><td>87%</td><td>36%</td></tr><tr><th scope="row">1.024</th><td>31,9</td><td>97%</td><td>36%</td></tr></tbody></table></div>
+<p>Kết quả cùng chiều với bài kia, và độ lệch chuẩn đi đúng theo căn của d như bài tập 9 ở <a href="../toan-vua-du/">Toán vừa đủ</a>. Còn bỏ phép chia thì học có kém đi thật không, phải huấn luyện mới biết, và bài <a href="../tu-viet-model-nho/">Tự huấn luyện một model tí hon</a> có làm.</p>
+<figure class="hinh video"><button type="button" data-yt="kCc8FmEb1nY" aria-label="Phát video Let's build GPT: from scratch, in code, spelled out"><img src="https://i.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span aria-hidden="true"></span></button><figcaption>Let's build GPT: from scratch, in code, spelled out</figcaption><p>Viết attention bằng PyTorch, từng dòng một. Phần tự chú ý ở 1:02:00 tới 1:11:38. Phần vì sao phải chia cho căn d ở 1:16:56 tới 1:19:11.</p><p class="chu">Andrej Karpathy, 1 giờ 56 phút, tiếng Anh, chỉ có phụ đề tự động. <a href="https://www.youtube.com/watch?v=kCc8FmEb1nY" target="_blank" rel="noopener">Mở trên YouTube</a></p></figure>
+<h3 id="di-nguoc-muon-hoc-thi-phai-co-dao-ham">Đi ngược: muốn học thì phải có đạo hàm</h3>
+<p>Để dạy được model, ta cần biết nhích từng ô của Q, K, V thì mất mát (loss) đổi bao nhiêu. Gọi L là mất mát, O là đầu ra của attention, và G = ∂L/∂O là đạo hàm do các lớp phía sau đưa về. Từ G, lần ngược từng bước xuôi:</p>
+<div class="congthuc"><div>dV = Aᵀ G</div><div>dA = G Vᵀ</div><div>dS = A ∗ ( dA − tổng theo hàng của (A ∗ dA) )</div><div>dQ = dS K / √dₖ</div><div>dK = dSᵀ Q / √dₖ</div></div>
+<p>Ở đây dV là cách viết gọn của ∂L/∂V, và ∗ là nhân từng ô. Từng dòng từ đâu ra:</p>
+<ul><li><strong>Hai dòng đầu</strong> ngược với O = AV. Một ô của V góp vào nhiều hàng của O, mỗi hàng theo một phần trăm trong A, nên đạo hàm của nó là tổng các ô của G nhân với đúng những phần trăm ấy. Viết gọn lại thành Aᵀ G. Dòng cho A cũng lập luận như vậy.</li><li><strong>Dòng ba</strong> ngược với softmax. Đạo hàm của softmax là ∂Aⱼ/∂Sₖ = Aⱼ(1 nếu j = k, 0 nếu khác) − AⱼAₖ. Nhân với dA rồi cộng theo j thì được Aₖ(dAₖ − Σ Aⱼ dAⱼ). Phần trừ đi là trung bình có trọng số của dA trên cả hàng: đẩy một ô lên thì các ô khác phải nhường.</li><li><strong>Hai dòng cuối</strong> ngược với S = QKᵀ / √dₖ. Đi xuôi có chia thì đi ngược cũng phải chia.</li></ul>
+<p>Năm dòng này rất dễ viết sai một dấu hay một phép lật, mà code vẫn chạy. Nên phải kiểm bằng cách nhích: tăng rồi giảm từng ô một lượng 0,00001, tính lại L, so với công thức. Lấy L là tổng của O nhân từng ô với G, thì đạo hàm của L theo O đúng bằng G.</p>
+<div class="code"><button type="button" class="chep">Chép</button><pre tabindex="0"><code>import numpy as np
+
+def softmax(z):
+    e = np.exp(z - z.max(-1, keepdims=True))
+    return e / e.sum(-1, keepdims=True)
+
+def xuoi(Q, K, V, che):
+    S = Q @ K.T / np.sqrt(K.shape[1])
+    if che: S = np.where(np.tri(len(S), dtype=bool), S, -np.inf)
+    A = softmax(S)
+    return A, A @ V
+
+def nguoc(Q, K, V, G, che, quen_chia=False):
+    A, _ = xuoi(Q, K, V, che)
+    can = 1.0 if quen_chia else np.sqrt(K.shape[1])
+    dV = A.T @ G
+    dA = G @ V.T
+    dS = A * (dA - (A * dA).sum(1, keepdims=True))
+    return dS @ K / can, dS.T @ Q / can, dV, dS
+
+def nhich(f, M, h=1e-5):
+    ra = np.zeros_like(M)
+    for o in np.ndindex(M.shape):
+        cu = M[o]
+        M[o] = cu + h; cao = f()
+        M[o] = cu - h; thap = f()
+        M[o] = cu
+        ra[o] = (cao - thap) / (2 * h)
+    return ra
+
+rng = np.random.default_rng(0)
+Q, K, V, G = (rng.normal(size=(5, 8)) for _ in range(4))
+for che in (False, True):
+    L = lambda: (xuoi(Q, K, V, che)[1] * G).sum()
+    so = [nhich(L, M) for M in (Q, K, V)]
+    dung = nguoc(Q, K, V, G, che)
+    lech = [np.abs(a - b).max() for a, b in zip(dung, so)]
+    print(&quot;có che   &quot; if che else &quot;không che&quot;, &quot;lệch dQ, dK, dV:&quot;, *(f&quot;{x:.0e}&quot; for x in lech))
+sai = nguoc(Q, K, V, G, True, quen_chia=True)
+print(f&quot;quên chia căn d lúc đi ngược: lệch {np.abs(sai[0] - so[0]).max():.2f}&quot;)
+print(&quot;đạo hàm ở các ô bị che, lớn nhất:&quot;, np.abs(dung[3][np.triu_indices(5, 1)]).max())</code></pre></div>
+<div class="code loi"><button type="button" class="chep">Chép</button><pre tabindex="0"><code>không che lệch dQ, dK, dV: 5e-11 1e-10 3e-11
+có che    lệch dQ, dK, dV: 1e-10 8e-11 5e-11
+quên chia căn d lúc đi ngược: lệch 1.65
+đạo hàm ở các ô bị che, lớn nhất: 0.0</code></pre></div>
+<p>Đọc kết quả:</p>
+<ul><li>Công thức và phép nhích lệch nhau cỡ 10 mũ −10, cả khi che lẫn khi không. Với phép nhích 0,00001 trên số 64 bit thì mức này coi như khớp.</li><li>Cố ý bỏ phép chia lúc đi ngược, độ lệch nhảy lên 1,65. Phải có dòng này mới biết phép kiểm bắt được lỗi, chứ không phải lúc nào cũng báo tốt.</li><li>Đạo hàm ở các ô bị che bằng 0. Không có tín hiệu nào từ tương lai chảy ngược về, thêm một bằng chứng là che kín.</li></ul>
+<h3 id="nhung-loi-hay-gap">Những lỗi hay gặp</h3>
+<div class="bang" tabindex="0"><table><thead><tr><th scope="col">Triệu chứng</th><th scope="col">Nguyên nhân thường gặp</th></tr></thead><tbody><tr><th scope="row">Kiểm đạo hàm thấy lệch vài phần trăm dù công thức đúng</th><td>Đang dùng số 32 bit. Đo với cùng phép nhích, độ lệch lên tới 0,04. Đổi sang 64 bit khi kiểm</td></tr><tr><th scope="row">Kết quả ra nan</th><td>Một hàng bị che hết, softmax phải chia 0 cho 0</td></tr><tr><th scope="row">Hàng bị che hết mà không ra nan, lại chia đều 33%</th><td>Dùng số âm rất lớn thay cho âm vô cùng. Đỡ lỗi nhưng hàng ấy vẫn vô nghĩa, phải bỏ riêng</td></tr><tr><th scope="row">Mất mát lúc học thấp lạ thường, chữ viết ra vô nghĩa</th><td>Quên che tương lai</td></tr><tr><th scope="row">Kết quả của một câu đổi khi cho nó chạy chung với câu khác</th><td>Các câu dài ngắn khác nhau phải độn thêm token rỗng cho bằng nhau, và quên che phần độn ấy. Hoặc lẫn trục như lỗi ở trên</td></tr></tbody></table></div>
+<h3 id="con-cai-nhau-chuyen-gi">Còn cãi nhau chuyện gì</h3>
+<p><strong>Mỗi đầu có lo một việc riêng không?</strong> Hai bài cùng năm 2019 cho câu trả lời nửa có nửa không. Voita và cộng sự thấy vài đầu quan trọng nhất có vai trò ổn định, thường diễn giải được bằng ngữ pháp, còn phần lớn bỏ đi được: cắt 38 trong 48 đầu ở nửa đọc của một model dịch Anh Nga chỉ mất 0,15 điểm BLEU. Nghiên cứu cắt đầu mà bài <a href="../doc-paper/">Đọc một bài báo khoa học về AI</a> nhắc tới cũng ra cùng hướng. Vậy câu “đầu này lo chủ ngữ, đầu kia lo đại từ” đúng với vài đầu, đừng nói cho tất cả.</p>
+<p><strong>Bảng chú ý có phải lời giải thích không?</strong> Bài <a href="../attention/">Attention và Transformer</a> đã kể cuộc tranh luận này. Với bảng trong bài này thì dễ trả lời: nó ra từ số tự đặt hoặc số ngẫu nhiên nên không giải thích gì cả.</p>
+<h3 id="doc-tiep">Đọc tiếp</h3>
+<ol><li>Bài <a href="../tu-viet-model-nho/">Tự huấn luyện một model tí hon</a>, dùng lại gần như nguyên hai hàm xuôi và ngược ở trên.</li><li>Tầng chuyên môn của bài <a href="../attention/">Attention và Transformer</a>, phần FlashAttention: cùng phép tính, làm sao cho đỡ tốn bộ nhớ.</li><li>The Annotated Transformer của nhóm Harvard NLP, viết lại cả bài báo bằng PyTorch. Tiếng Anh.</li></ol>
+<p>Bạn đang có một mảnh chạy đúng cả hai chiều nhưng chưa biết gì, vì mọi con số trong nó là ngẫu nhiên. Thêm vị trí, thêm vài lớp, cho nó đọc Truyện Kiều, và nó bắt đầu viết ra chữ. Bài <a href="../tu-viet-model-nho/">Tự huấn luyện một model tí hon</a> làm việc đó.</p>
+<section class="tuhoi"><h3>Tự hỏi lại</h3><details><summary>Trong bảng chú ý có che, vì sao hàng đầu tiên luôn là 100% ở ô đầu?</summary><p>Token đầu tiên không có gì đứng trước, nên chỉ còn chính nó để nhìn. Một ô mà phải chia đủ 100% thì ô đó nhận hết.</p></details><details><summary>Đảo thứ tự các token đầu vào, không che, không thêm vị trí. Đầu ra đổi thế nào?</summary><p>Mỗi token vẫn ra đúng vector cũ, chỉ đổi chỗ theo. Attention trần không phân biệt được “tôi ăn phở” với “phở ăn tôi”.</p></details><details><summary>Kiểm đạo hàm ra lệch 0,5 ở dQ và dK, còn dV khớp. Nên tìm lỗi ở đâu?</summary><p>Ở phần softmax hoặc phép chia căn d lúc đi ngược. dV chỉ cần A và G nên không đi qua hai chỗ đó.</p></details></section>
+<section class="nguon"><h3>Nguồn</h3><ul><li><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">Attention Is All You Need</a>, Vaswani và cộng sự, 2017, bản v7. Công thức (1) mục 3.2.1, nhiều đầu mục 3.2.2, số điểm theo số đầu ở Bảng 3.</li><li><a href="https://arxiv.org/abs/1905.09418" target="_blank" rel="noopener">Analyzing Multi-Head Self-Attention</a>, Voita và cộng sự, 2019.</li><li><a href="https://nlp.seas.harvard.edu/annotated-transformer/" target="_blank" rel="noopener">The Annotated Transformer</a>, Harvard NLP.</li><li>Mọi kết quả in trong bài chạy ngày 27/12/2026, Python 3.12, numpy 2.5. Vector của “tôi ăn phở” và các bảng W là số tự đặt.</li></ul></section>
+<div class="het"><button type="button" class="xong" data-slug="tu-viet-attention" data-t="sau" aria-pressed="false">Đánh dấu đã đọc</button><p>Hết bài. Kiểm nội dung lần cuối ngày 27/12/2026.</p></div></div></section>
+<nav class="keben" aria-label="Bài kế bên"><a href="../doc-paper/"><span>Bài trước</span>Đọc một bài báo khoa học về AI</a><a href="../tu-viet-model-nho/"><span>Bài sau</span>Tự huấn luyện một model tí hon</a></nav></main></div>
+<footer class="chan"><p>© 2026 Flare. Muốn dùng lại nội dung cho việc kinh doanh, viết cho <a href="mailto:namth@seegroup.vn">namth@seegroup.vn</a>.</p></footer>
+<dialog id="dangky" aria-labelledby="dk-ten"><form novalidate><h2 id="dk-ten">Đăng ký để đọc tiếp</h2><p>Phần Hiểu nhanh của mọi bài đọc tự do. Từ phần Cơ chế thì cần tên và email. Miễn phí, chỉ điền một lần trên máy này.</p>
+<label for="dk-1">Tên</label><input id="dk-1" name="ten" autocomplete="name" aria-describedby="loi-ten"><p class="loi" id="loi-ten"></p>
+<label for="dk-2">Email</label><input id="dk-2" name="email" type="email" autocomplete="email" aria-describedby="loi-email"><p class="loi" id="loi-email"></p>
+<label for="dk-3">Công ty <span>(không bắt buộc)</span></label><input id="dk-3" name="congty" autocomplete="organization">
+<label class="dongy"><input type="checkbox" name="dongy" aria-describedby="loi-dongy"><span>Tôi đồng ý để trang lưu thông tin trên vào danh sách người học, và không dùng lại nội dung cho việc kinh doanh khi chưa được phép.</span></label><p class="loi" id="loi-dongy"></p>
+<button>Đọc tiếp</button><p class="phu"><button type="button" class="lui">Quay lại phần Hiểu nhanh</button> hoặc <a href="../../">về mục lục</a>. Muốn xoá thông tin, viết cho namth@seegroup.vn.</p></form></dialog>
+<script src="../../assets/trang.js" defer></script><script src="../../assets/hinh/tu-viet-attention-bang.js" defer></script></body></html>

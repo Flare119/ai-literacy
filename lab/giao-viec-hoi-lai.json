@@ -1,0 +1,22 @@
+{
+ "do_ngay": "2026-12-27",
+ "model": "qwen3:30b-a3b-instruct-2507",
+ "hoi_lai": [
+  {
+   "loi_dan": "Tôi là chủ tiệm bánh. Tôi cần gửi khách một tin nhắn báo giao bánh trễ. Trước khi viết, hãy hỏi tôi những điều bạn cần biết, tối đa 5 câu. Chờ tôi trả lời rồi mới viết.",
+   "tra_loi": "1. Bánh nào bị trễ giao? (Ví dụ: bánh sinh nhật, bánh mì, bánh ngọt...)  \n2. Dự kiến giao trễ bao lâu so với thời gian đã hẹn?  \n3. Có phải lý do trễ là do thời tiết, nhân sự, hay vấn đề khác?  \n4. Khách đã thanh toán trước chưa?  \n5. Bạn muốn giọng văn tin nhắn trang trọng, thân mật, hay ngắn gọn?"
+  },
+  {
+   "loi_dan": "Việc: viết tin nhắn báo khách giao bánh trễ.\nThiếu thông tin gì thì hỏi tôi trước khi làm, tối đa 5 câu.",
+   "tra_loi": "1. Bánh trễ dự kiến khoảng bao lâu?  \n2. Khách đã nhận được thông báo trước đó chưa?  \n3. Có lý do cụ thể nào khiến bánh trễ không (ví dụ: tắc đường, lỗi kỹ thuật, v.v.)?  \n4. Khách có yêu cầu đặc biệt nào về thông báo không (ví dụ: lịch sự, ngắn gọn, có lời xin lỗi)?  \n5. Cần gửi tin nhắn qua kênh nào (Zalo, SMS, Facebook, v.v.)?"
+  },
+  {
+   "loi_dan": "Việc: viết một tin nhắn Zalo báo khách giao bánh trễ.\nCho ai: chị Hạnh, khách quen.\nThiếu thông tin gì thì hỏi tôi trước khi làm, tối đa 5 câu.",
+   "tra_loi": "1. Bánh đã được chuẩn bị xong chưa ạ?  \n2. Dự kiến giao hàng vào thời gian nào?  \n3. Có phải do thời tiết xấu hay tình trạng giao hàng quá tải không ạ?  \n4. Khách có cần thông báo thêm gì cho chị Hạnh không (ví dụ: tặng thêm món, giảm giá)?  \n5. Chị Hạnh có phản ứng gì trước khi nhận tin nhắn không (ví dụ: đã gọi điện hỏi, tỏ ra bực bội)?"
+  }
+ ],
+ "sua": {
+  "loi_dan": "Bỏ câu xin lỗi thứ hai. Giữ nguyên phần còn lại.",
+  "tra_loi": "Chị Hạnh ơi, bánh giao trễ, dự kiến đến 16 giờ do xe hỏng. Tiệc bắt đầu 16h30, chị thông cảm nhé. Tiệm giảm 50k cho chị, em xin lỗi thật lòng."
+ }
+}

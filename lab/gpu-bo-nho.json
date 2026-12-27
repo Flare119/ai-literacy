@@ -1,0 +1,104 @@
+{
+ "do_ngay": "2026-12-27T19:26",
+ "tai_may": [
+  13.10400390625,
+  9.2236328125,
+  7.1171875
+ ],
+ "bang_thong_GB_s": {
+  "cpu_1_luong": {
+   "trung_vi": 128.4,
+   "thap": 119.1,
+   "cao": 135.7
+  },
+  "cpu_4_luong": {
+   "trung_vi": 193.3,
+   "thap": 189.6,
+   "cao": 201.7
+  },
+  "cpu_8_luong": {
+   "trung_vi": 226.0,
+   "thap": 207.6,
+   "cao": 239.3
+  },
+  "cpu_15_luong": {
+   "trung_vi": 244.5,
+   "thap": 238.7,
+   "cao": 248.4
+  },
+  "gpu": {
+   "trung_vi": 292.4,
+   "thap": 289.4,
+   "cao": 294.6
+  }
+ },
+ "nhan_ma_tran_ty_phep_tinh_s": {
+  "python_tung_phep": 0.115,
+  "cpu_numpy": {
+   "trung_vi": 1733.8,
+   "thap": 1643.5,
+   "cao": 1753.2
+  },
+  "gpu_mlx": {
+   "trung_vi": 18025.5,
+   "thap": 7448.6,
+   "cao": 18385.4
+  }
+ },
+ "cau_lenh": "Kể một câu chuyện dài khoảng 500 chữ về một chuyến xe đêm từ Đà Lạt về Sài Gòn.",
+ "model": [
+  {
+   "model": "qwen2.5:3b",
+   "file_GB": 1.92,
+   "doc_moi_token_GB": 1.92,
+   "chuyen_gia": [
+    0,
+    0
+   ],
+   "tok_s": [
+    101.6,
+    60.4,
+    72.8,
+    78.5,
+    75.2,
+    74.2,
+    75.3,
+    73.1,
+    77.4
+   ],
+   "trung_vi": 75.2,
+   "doc_cau_hoi_tok_s": 1699,
+   "token_cau_hoi_dai": 3644,
+   "tran_ly_thuyet": 152
+  },
+  {
+   "model": "qwen3:30b-a3b-instruct-2507",
+   "file_GB": 18.55,
+   "doc_moi_token_GB": 1.92,
+   "chuyen_gia": [
+    128,
+    8
+   ],
+   "tok_s": [
+    76.5,
+    59.0,
+    63.7,
+    62.3,
+    63.7,
+    63.1,
+    64.8,
+    54.8,
+    59.6
+   ],
+   "trung_vi": 63.1,
+   "doc_cau_hoi_tok_s": 972,
+   "token_cau_hoi_dai": 3623,
+   "tran_ly_thuyet": 152
+  }
+ ],
+ "tai_may_cuoi": [
+  4.599609375,
+  7.36181640625,
+  6.60595703125
+ ]
+}

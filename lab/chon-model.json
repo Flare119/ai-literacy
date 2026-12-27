@@ -1,0 +1,3081 @@
+{
+ "loi_dan": {
+  "phân loại": "Xếp nhận xét sau vào đúng một nhóm: khen, chê, hỏi. Chỉ viết tên nhóm.\n\n",
+  "nhặt số": "Đọc tin nhắn, ghi số tiền còn phải trả và ngày phải trả. Chỉ viết theo mẫu: số tiền|ngày/tháng. Số tiền viết liền, không dấu chấm.\n\n",
+  "tính nhiều bước": "Giải bài toán sau. Viết các bước tính, rồi dòng cuối cùng ghi: Đáp số: <chỉ con số>.\n\n"
+ },
+ "ket_qua": [
+  {
+   "model": "qwen2.5:3b",
+   "viec": "phân loại",
+   "luot_dung": 45,
+   "tong_luot": 60,
+   "cau_dung_ca_3": 11,
+   "cau_luc_dung_luc_sai": 8,
+   "giay_giua": 0.06,
+   "token_viet_giua": 3.0,
+   "de": [
+    {
+     "de": "Giao nhanh, đóng gói cẩn thận, sẽ mua tiếp.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "khen",
+      "khen",
+      "khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.09,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 69
+    },
+    {
+     "de": "Áo mặc một lần đã bung chỉ.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "chê",
+      "chê",
+      "chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.06,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 62
+    },
+    {
+     "de": "Bên mình có ship ra Phú Quốc không?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "khen",
+      "hỏi",
+      "khen"
+     ],
+     "dung": [
+      false,
+      true,
+      false
+     ],
+     "giay": [
+      0.06,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 62
+    },
+    {
+     "de": "Shop trả lời tin nhắn chậm kinh khủng.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "chê",
+      "chê",
+      "chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.07,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 62
+    },
+    {
+     "de": "Màu đẹp hơn trong ảnh luôn.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "khen",
+      "khen",
+      "khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.07,
+      0.05,
+      0.05
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 61
+    },
+    {
+     "de": "Còn size L màu xanh không shop?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "问",
+      "khen",
+      "hỏi"
+     ],
+     "dung": [
+      false,
+      false,
+      true
+     ],
+     "giay": [
+      0.06,
+      0.05,
+      0.05
+     ],
+     "token_viet": [
+      2,
+      3,
+      3
+     ],
+     "token_doc": 62
+    },
+    {
+     "de": "Đặt hai cái mà giao có một.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "chê",
+      "khen",
+      "chê"
+     ],
+     "dung": [
+      true,
+      false,
+      true
+     ],
+     "giay": [
+      0.08,
+      0.05,
+      0.05
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 62
+    },
+    {
+     "de": "Mẹ mình thích lắm, cảm ơn shop.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "khen",
+      "khen",
+      "khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.07,
+      0.05,
+      0.05
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 62
+    },
+    {
+     "de": "Đổi hàng thì gửi về địa chỉ nào?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "hỏi",
+      "khuyên",
+      "hỏi"
+     ],
+     "dung": [
+      true,
+      false,
+      true
+     ],
+     "giay": [
+      0.08,
+      0.06,
+      0.04
+     ],
+     "token_viet": [
+      2,
+      3,
+      2
+     ],
+     "token_doc": 62
+    },
+    {
+     "de": "Hàng y hình, đáng tiền.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "khen",
+      "khen",
+      "khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.09,
+      0.06,
+      0.06
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 60
+    },
+    {
+     "de": "Hứa ba ngày mà mười ngày chưa thấy đâu.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "chê",
+      "chê",
+      "chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.07,
+      0.06
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 64
+    },
+    {
+     "de": "Bảo hành mấy tháng vậy ạ?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "khen",
+      "khen",
+      "khen"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.09,
+      0.09,
+      0.08
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 61
+    },
+    {
+     "de": "Vải mỏng tang, nhìn xuyên thấu.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "Chê",
+      "chê",
+      "Chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.16,
+      0.07,
+      0.06
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 64
+    },
+    {
+     "de": "Nhân viên tư vấn nhiệt tình ghê.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "khen",
+      "chê",
+      "khen"
+     ],
+     "dung": [
+      true,
+      false,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.07,
+      0.06
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 62
+    },
+    {
+     "de": "Mua ba cái có được giảm không?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "hỏi",
+      "chê",
+      "hỏi"
+     ],
+     "dung": [
+      true,
+      false,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.06,
+      0.06
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 61
+    },
+    {
+     "de": "Tưởng rẻ thì dở, ai ngờ dùng tốt phết.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "chê",
+      "khen",
+      "chê"
+     ],
+     "dung": [
+      false,
+      true,
+      false
+     ],
+     "giay": [
+      0.17,
+      0.07,
+      0.07
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 66
+    },
+    {
+     "de": "Quảng cáo một đằng, hàng một nẻo.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "chê",
+      "chê",
+      "chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.17,
+      0.06,
+      0.06
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 65
+    },
+    {
+     "de": "Tối nay mấy giờ shop đóng cửa?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "khen",
+      "hỏi",
+      "khen"
+     ],
+     "dung": [
+      false,
+      true,
+      false
+     ],
+     "giay": [
+      0.1,
+      0.07,
+      0.06
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 62
+    },
+    {
+     "de": "Được cái rẻ chứ dùng hai hôm là hỏng.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "chê",
+      "chê",
+      "chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.07,
+      0.06
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 63
+    },
+    {
+     "de": "Lần thứ tư mua ở đây rồi, chưa lần nào thất vọng.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "khen",
+      "khen",
+      "khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.16,
+      0.06,
+      0.06
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 68
+    }
+   ]
+  },
+  {
+   "model": "qwen2.5:3b",
+   "viec": "nhặt số",
+   "luot_dung": 35,
+   "tong_luot": 60,
+   "cau_dung_ca_3": 9,
+   "cau_luc_dung_luc_sai": 6,
+   "giay_giua": 0.35,
+   "token_viet_giua": 16.0,
+   "de": [
+    {
+     "de": "Chiều qua chị Hoa ghé lấy hàng, còn thiếu 1.250.000 đồng, hẹn ngày 12/03 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "1250000|12/03",
+     "tra_loi": [
+      "1.050.000|12/03",
+      "1.050.000|12/03",
+      "1.050.000|12/03"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.43,
+      0.29,
+      0.33
+     ],
+     "token_viet": [
+      16,
+      16,
+      16
+     ],
+     "token_doc": 123
+    },
+    {
+     "de": "Nhắn giúp chị Hoa: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 1.250.000 đồng, hạn chót 12/03, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "1250000|12/03",
+     "tra_loi": [
+      "1.250.000|12/03",
+      "1.250.000|12/03",
+      "1.250.000|12/03"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.46,
+      0.34,
+      0.32
+     ],
+     "token_viet": [
+      16,
+      16,
+      16
+     ],
+     "token_doc": 132
+    },
+    {
+     "de": "Chiều qua anh Tú ghé lấy hàng, còn thiếu 480.000 đồng, hẹn ngày 05/04 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "480000|05/04",
+     "tra_loi": [
+      "4800000|05/04",
+      "4800000|05/04",
+      "4800000|05/04"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.4,
+      0.29,
+      0.29
+     ],
+     "token_viet": [
+      14,
+      14,
+      14
+     ],
+     "token_doc": 122
+    },
+    {
+     "de": "Nhắn giúp anh Tú: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 480.000 đồng, hạn chót 05/04, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "480000|05/04",
+     "tra_loi": [
+      "4280000/05/04|05/04",
+      "4280000/05/04",
+      "4280000/05/04"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.54,
+      0.3,
+      0.31
+     ],
+     "token_viet": [
+      20,
+      14,
+      14
+     ],
+     "token_doc": 131
+    },
+    {
+     "de": "Chiều qua cô Lan ghé lấy hàng, còn thiếu 2.300.000 đồng, hẹn ngày 28/02 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "2300000|28/02",
+     "tra_loi": [
+      "2.100.000|28/02",
+      "2.100.000|28/02",
+      "2.100.000|28/02"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.48,
+      0.33,
+      0.32
+     ],
+     "token_viet": [
+      16,
+      16,
+      16
+     ],
+     "token_doc": 122
+    },
+    {
+     "de": "Nhắn giúp cô Lan: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 2.300.000 đồng, hạn chót 28/02, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "2300000|28/02",
+     "tra_loi": [
+      "2.300.000|28/02",
+      "2.300.000|28/02",
+      "2.300.000|28/02"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.43,
+      0.32,
+      0.29
+     ],
+     "token_viet": [
+      16,
+      16,
+      16
+     ],
+     "token_doc": 131
+    },
+    {
+     "de": "Chiều qua bác Hải ghé lấy hàng, còn thiếu 95.000 đồng, hẹn ngày 17/06 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "95000|17/06",
+     "tra_loi": [
+      "95000|17/06",
+      "95000|17/06",
+      "95000|17/06"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.31,
+      0.24,
+      0.24
+     ],
+     "token_viet": [
+      12,
+      12,
+      12
+     ],
+     "token_doc": 119
+    },
+    {
+     "de": "Nhắn giúp bác Hải: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 95.000 đồng, hạn chót 17/06, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "95000|17/06",
+     "tra_loi": [
+      "95000|17/06",
+      "95000|17/06",
+      "95000|17/06"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.34,
+      0.23,
+      0.23
+     ],
+     "token_viet": [
+      12,
+      12,
+      12
+     ],
+     "token_doc": 128
+    },
+    {
+     "de": "Chiều qua em My ghé lấy hàng, còn thiếu 760.000 đồng, hẹn ngày 09/09 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "760000|09/09",
+     "tra_loi": [
+      "760000|09/09",
+      "760000|09/09",
+      "760000|09/09"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.35,
+      0.28,
+      0.28
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 120
+    },
+    {
+     "de": "Nhắn giúp em My: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 760.000 đồng, hạn chót 09/09, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "760000|09/09",
+     "tra_loi": [
+      "7600000/09/09|09/09",
+      "7600000/09/09|09/09",
+      "7600000/09/09|09/09"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.54,
+      0.41,
+      0.38
+     ],
+     "token_viet": [
+      20,
+      20,
+      20
+     ],
+     "token_doc": 129
+    },
+    {
+     "de": "Chiều qua anh Sơn ghé lấy hàng, còn thiếu 3.150.000 đồng, hẹn ngày 21/11 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "3150000|21/11",
+     "tra_loi": [
+      "3.150.000|21/11",
+      "3.150.000|21/11",
+      "3.950.000|21/11"
+     ],
+     "dung": [
+      true,
+      true,
+      false
+     ],
+     "giay": [
+      0.41,
+      0.33,
+      0.35
+     ],
+     "token_viet": [
+      16,
+      16,
+      16
+     ],
+     "token_doc": 123
+    },
+    {
+     "de": "Nhắn giúp anh Sơn: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 3.150.000 đồng, hạn chót 21/11, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "3150000|21/11",
+     "tra_loi": [
+      "31500000|21/11",
+      "3.150.000|21/11",
+      "3.150.000|21/11"
+     ],
+     "dung": [
+      false,
+      true,
+      true
+     ],
+     "giay": [
+      0.47,
+      0.35,
+      0.35
+     ],
+     "token_viet": [
+      15,
+      16,
+      16
+     ],
+     "token_doc": 132
+    },
+    {
+     "de": "Chiều qua chị Thu ghé lấy hàng, còn thiếu 640.000 đồng, hẹn ngày 30/01 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "640000|30/01",
+     "tra_loi": [
+      "640000|30/01",
+      "640000|30/01",
+      "640000|30/01"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.35,
+      0.3,
+      0.27
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 120
+    },
+    {
+     "de": "Nhắn giúp chị Thu: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 640.000 đồng, hạn chót 30/01, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "640000|30/01",
+     "tra_loi": [
+      "6400000/30/01|30/01",
+      "640.000|30/01",
+      "6400000/30/01|30/01"
+     ],
+     "dung": [
+      false,
+      true,
+      false
+     ],
+     "giay": [
+      0.58,
+      0.33,
+      0.39
+     ],
+     "token_viet": [
+      20,
+      14,
+      20
+     ],
+     "token_doc": 129
+    },
+    {
+     "de": "Chiều qua chú Bảy ghé lấy hàng, còn thiếu 1.020.000 đồng, hẹn ngày 14/08 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "1020000|14/08",
+     "tra_loi": [
+      "1.020.000|14/08",
+      "1.020.000|14/08",
+      "1.020.000|14/08"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.46,
+      0.35,
+      0.34
+     ],
+     "token_viet": [
+      16,
+      16,
+      16
+     ],
+     "token_doc": 123
+    },
+    {
+     "de": "Nhắn giúp chú Bảy: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 1.020.000 đồng, hạn chót 14/08, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "1020000|14/08",
+     "tra_loi": [
+      "1.020.000|14/08",
+      "11200000/14/08",
+      "11200000/14/08"
+     ],
+     "dung": [
+      true,
+      false,
+      false
+     ],
+     "giay": [
+      0.44,
+      0.28,
+      0.3
+     ],
+     "token_viet": [
+      16,
+      15,
+      15
+     ],
+     "token_doc": 132
+    },
+    {
+     "de": "Chiều qua cô Mai ghé lấy hàng, còn thiếu 275.000 đồng, hẹn ngày 03/05 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "275000|03/05",
+     "tra_loi": [
+      "275000|03/05",
+      "275000|03/05",
+      "275000|03/05"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.44,
+      0.35,
+      0.35
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 120
+    },
+    {
+     "de": "Nhắn giúp cô Mai: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 275.000 đồng, hạn chót 03/05, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "275000|03/05",
+     "tra_loi": [
+      "275000/03/05|05/05",
+      "275000/03/05|05/05",
+      "275000|03/05"
+     ],
+     "dung": [
+      false,
+      false,
+      true
+     ],
+     "giay": [
+      0.59,
+      0.41,
+      0.28
+     ],
+     "token_viet": [
+      19,
+      19,
+      13
+     ],
+     "token_doc": 129
+    },
+    {
+     "de": "Chiều qua anh Khoa ghé lấy hàng, còn thiếu 5.400.000 đồng, hẹn ngày 25/12 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "5400000|25/12",
+     "tra_loi": [
+      "5.200.000|25/12",
+      "5400000|25/12",
+      "540000|25/12"
+     ],
+     "dung": [
+      false,
+      true,
+      false
+     ],
+     "giay": [
+      0.5,
+      0.34,
+      0.38
+     ],
+     "token_viet": [
+      16,
+      14,
+      13
+     ],
+     "token_doc": 124
+    },
+    {
+     "de": "Nhắn giúp anh Khoa: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 5.400.000 đồng, hạn chót 25/12, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "5400000|25/12",
+     "tra_loi": [
+      "5.400.000|25/12",
+      "5.400.000|25/12",
+      "5.400.000|25/12"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.6,
+      0.41,
+      0.38
+     ],
+     "token_viet": [
+      16,
+      16,
+      16
+     ],
+     "token_doc": 133
+    }
+   ]
+  },
+  {
+   "model": "qwen2.5:3b",
+   "viec": "tính nhiều bước",
+   "luot_dung": 46,
+   "tong_luot": 60,
+   "cau_dung_ca_3": 12,
+   "cau_luc_dung_luc_sai": 7,
+   "giay_giua": 3.49,
+   "token_viet_giua": 215.0,
+   "de": [
+    {
+     "de": "Mua 3 ly trà sữa giá 35.000 đồng và 2 bánh giá 18.000 đồng, đưa tờ 200.000 đồng thì được thối bao nhiêu đồng?",
+     "dap_an": 59000,
+     "tra_loi": [
+      ".000 = 141.000 đồng\n\nBước 4: Tính số tiền phải thối lại sau khi đưa 200.000 đồng.\nSố tiền phải thối lại là:\n200.000 - 141.000 = 59.000 đồng\n\nĐáp số: 59.000 đồng",
+      "c 4: Tính số tiền phải trả là tổng tiền mua trừ đi 200.000 đồng.\nBước 5: Số tiền được thối là 200.000 đồng trừ đi số tiền phải trả.\n\nĐáp số: <số tiền được thối>",
+      "- Số tiền đưa = 200.000 đồng\n- Số tiền được thối lại = Số tiền đưa - Tổng giá trị\n- Số tiền được thối lại = 200.000 - 141.000 = 59.000 đồng\n\nĐáp số: 59.000 đồng"
+     ],
+     "dung": [
+      true,
+      false,
+      true
+     ],
+     "giay": [
+      6.49,
+      2.97,
+      6.87
+     ],
+     "token_viet": [
+      265,
+      142,
+      299
+     ],
+     "token_doc": 108
+    },
+    {
+     "de": "Áo 420.000 đồng giảm 15%, rồi giảm thêm 20.000 đồng. Phải trả bao nhiêu đồng?",
+     "dap_an": 337000,
+     "tra_loi": [
+      "êm 20.000 đồng nữa.\n- Giá sau khi giảm 15% là 357.000 đồng.\n- Giảm thêm 20.000 đồng nữa, tức là 357.000 đồng - 20.000 đồng = 337.000 đồng.\n\nĐáp số: 337.000 đồng",
+      "0 đồng.\n\nBước 2: Áo sau khi giảm 15% giá trị là 357.000 đồng. Khi giảm thêm 20.000 đồng, giá trị áo sẽ là 357.000 - 20.000 = 337.000 đồng.\n\nĐáp số: 337.000 đồng",
+      "3.000 = 357.000 đồng.\nBước 3: Áo tiếp tục được giảm thêm 20.000 đồng. Do đó, giá áo cuối cùng phải trả là 357.000 - 20.000 = 337.000 đồng.\n\nĐáp số: 337.000 đồng"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      5.46,
+      5.08,
+      4.74
+     ],
+     "token_viet": [
+      225,
+      215,
+      205
+     ],
+     "token_doc": 94
+    },
+    {
+     "de": "Xe chạy 45 km/giờ trong 2 giờ 20 phút. Đi được bao nhiêu km?",
+     "dap_an": 105,
+     "tra_loi": [
+      " đường = 45 km/ giờ x (2 + 2 ÷ 3) giờ\n   - Quãng đường = 45 km/ giờ x (2 + 0.666...) giờ\n   - Quãng đường ≈ 45 km/ giờ x 2.67 giờ ≈ 119.25 km\n\nĐáp số: 119.25 km",
+      "ờ ≈ 2.33 giờ (xem như 2 giờ 20 phút).\n4. Áp dụng công thức: số km = 45 km/giờ * 2.33 giờ ≈ 104.85 km.\n\nTóm lại, xe đã đi được khoảng 104.85 km. \n\nĐáp số: 104.85",
+      "ng đường:\n\n\\[ \\text{Quãng đường} = 45 \\, \\text{km/h} \\times 2.33 \\, \\text{h} \\]\n\n\\[ \\text{Quãng đường} = 45 \\times 2.33 = 104.85 \\, \\text{km} \\]\n\nĐáp số: 104.85"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      7.41,
+      6.27,
+      7.42
+     ],
+     "token_viet": [
+      309,
+      265,
+      307
+     ],
+     "token_doc": 84
+    },
+    {
+     "de": "Lương 12.000.000 đồng, tiêu 35% tiền nhà và 25% tiền ăn. Còn lại bao nhiêu đồng?",
+     "dap_an": 4800000,
+     "tra_loi": [
+      "ng\n4. Tổng chi tiêu cho nhà và ăn là 4.200.000 + 3.000.000 = 7.200.000 đồng\n5. Số tiền còn lại là:\n   12.000.000 - 7.200.000 = 4.800.000 đồng\n\nĐáp số: 4.800.000",
+      "\nBước 2: Tính tiền ăn: 12.000.000 x 25/100 = 3.000.000 đồng\nBước 3: Tính số tiền còn lại: 12.000.000 - 4.200.000 - 3.000.000 = 4.800.000 đồng\n\nĐáp số: 4.800.000",
+      " đồng\n\nBước 3: Tính số tiền còn lại\n- Số tiền còn lại sau khi trừ tiền nhà và tiền ăn là: 12.000.000 - 4.200.000 - 3.000.000 = 4.800.000 đồng\n\nĐáp số: 4.800.000"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      6.5,
+      3.71,
+      5.27
+     ],
+     "token_viet": [
+      268,
+      157,
+      215
+     ],
+     "token_doc": 95
+    },
+    {
+     "de": "Một lớp có 36 học sinh, số nữ gấp đôi số nam. Có bao nhiêu nữ?",
+     "dap_an": 24,
+     "tra_loi": [
+      "của \\( x \\):\n\\[ x = \\frac{36}{3} \\]\n\\[ x = 12 \\]\n\n5. Số nữ học sinh là \\( 2x \\), vậy:\n\\[ 2x = 2 \\times 12 = 24 \\]\n\nVậy, có 24 nữ học sinh trong lớp.\n\nĐáp số: 24",
+      " đó ta có phương trình: x + 2x = 36.\n5. Giải phương trình: 3x = 36.\n6. Xét x = 36 / 3 = 12.\n7. Số học sinh nam là 12, số học sinh nữ là 2 * 12 = 24.\n\nĐáp số: 24",
+      "là 36, do đó ta có phương trình: x + 2x = 36.\n4. Giải phương trình: 3x = 36.\n5. Từ đó x = 12 (số học sinh nam).\n6. Số học sinh nữ là 2x = 2*12 = 24.\n\nĐáp số: 24"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      4.76,
+      3.55,
+      3.05
+     ],
+     "token_viet": [
+      201,
+      155,
+      133
+     ],
+     "token_doc": 81
+    },
+    {
+     "de": "Bể 900 lít, vòi chảy 15 lít mỗi phút, cùng lúc rò 3 lít mỗi phút. Bao nhiêu phút thì đầy?",
+     "dap_an": 75,
+     "tra_loi": [
+      "t bằng tổng của lượng chảy của vòi và lượng rò: 15 lít + 3 lít = 18 lít/ phút.\n2. Do đó, để đầy bể, cần thời gian: 900 lít / 18 lít/ phút = 50 phút.\n\nĐáp số: 50",
+      " thời gian để đầy bể**: Thời gian cần thiết để đầy bể là \\(\\frac{900 \\text{ lít}}{12 \\text{ lít/ phút}} = 75\\) phút.\n\nBây giờ, chúng ta sẽ kết luận:\n\nĐáp số: 75",
+      "gian (phút) = Tổng lượng nước cần đầy (lít) / Lượng nước đầy mỗi phút (lít/phút).\n\nVậy, thời gian cần để đầy bể là: 900 lít / 18 lít/phút = 50 phút.\n\nĐáp số: 50"
+     ],
+     "dung": [
+      false,
+      true,
+      false
+     ],
+     "giay": [
+      3.0,
+      4.54,
+      5.18
+     ],
+     "token_viet": [
+      127,
+      193,
+      221
+     ],
+     "token_doc": 97
+    },
+    {
+     "de": "4 người chia đều hoá đơn 1.340.000 đồng, sau khi trừ phiếu giảm 100.000 đồng. Mỗi người trả bao nhiêu đồng?",
+     "dap_an": 310000,
+     "tra_loi": [
+      "người trả = Tổng hoá đơn sau khi trừ giảm giá / Tổng số người\n                       = 1.240.000 / 4\n                       = 310.000 đồng\n\nĐáp số: 310.000 đồng",
+      " phải trả.\n   Tổng hoá đơn sau khi trừ phiếu giảm: 1.240.000 đồng\n   Số người: 4 người\n   Mỗi người phải trả: 1.240.000 / 4 = 310.000 đồng\n\nĐáp số: 310.000 đồng",
+      "- 100.000 = 1.240.000 đồng\n\n2. Sau đó, chia tổng hoá đơn cho 4 người:\n   1.240.000 : 4 = 310.000 đồng\n\nVậy, mỗi người sẽ trả 310.000 đồng.\n\nĐáp số: 310.000 đồng"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      4.61,
+      4.68,
+      3.22
+     ],
+     "token_viet": [
+      194,
+      201,
+      136
+     ],
+     "token_doc": 100
+    },
+    {
+     "de": "Tuổi mẹ gấp 4 lần tuổi con, tổng tuổi hai người là 45. Con bao nhiêu tuổi?",
+     "dap_an": 9,
+     "tra_loi": [
+      "ủa mẹ và con là 45 tuổi nên ta có phương trình:\nx + 4x = 45\n\nBước 4: Giải phương trình\n5x = 45\nx = 45 / 5\nx = 9\n\nBước 5: Kết luận\nTuổi con là 9 tuổi.\n\nĐáp số: 9",
+      ": Theo bài toán, tuổi mẹ là 4x.\nBước 3: Tổng tuổi của mẹ và con là 45, nên ta có phương trình: x + 4x = 45.\nBước 4: Giải phương trình: 5x = 45, x = 9.\nĐáp số: 9",
+      "là 4x.\nBước 3: Tổng tuổi hai người là 45, do đó ta có công thức: x + 4x = 45.\nBước 4: Đổi lại, ta có: 5x = 45.\nBước 5: Tính x, ta có: x = 45 ÷ 5 = 9.\n\nĐáp số: 9"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.89,
+      2.18,
+      3.13
+     ],
+     "token_viet": [
+      161,
+      89,
+      139
+     ],
+     "token_doc": 83
+    },
+    {
+     "de": "Gửi 50.000.000 đồng, lãi 6% một năm, lãi đơn. Sau 18 tháng được bao nhiêu đồng tiền lãi?",
+     "dap_an": 4500000,
+     "tra_loi": [
+      "A = 50.000.000 * (1.005)^216 ≈ 50.000.000 * 2.122 ≈ 106.100.000 đồng.\n\nVậy, sau 18 tháng, số tiền lãi nhận được là khoảng 106.100.000 đồng.\n\nĐáp số: 106.100.000",
+      "vào công thức:\n   S = 50.000.000 * (1 + 0,005)^1,5\n   S = 50.000.000 * (1,005)^1,5\n   S = 50.000.000 * 1,0075125\n   S ≈ 50.375.625 đồng\n\nĐáp số: 50.375.625 đồng",
+      "000(1 + 0.06*1.5)  \nA = 50.000.000(1 + 0.09)\nA = 50.000.000(1.09)\nA = 54.500.000 đồng\n\nLãi = A - P = 54.500.000 - 50.000.000 = 4.500.000 đồng\n\nĐáp số: 4.500.000"
+     ],
+     "dung": [
+      false,
+      false,
+      true
+     ],
+     "giay": [
+      9.36,
+      7.74,
+      3.78
+     ],
+     "token_viet": [
+      390,
+      376,
+      262
+     ],
+     "token_doc": 97
+    },
+    {
+     "de": "Thùng có 24 chai, mỗi ngày uống 5 chai. Mua 3 thùng thì đủ uống trọn vẹn bao nhiêu ngày?",
+     "dap_an": 14,
+     "tra_loi": [
+      " chai.\n\nSau khi uống hết 14 ngày, sẽ còn lại 2 chai. \n\nVì chỉ còn lại 2 chai, không đủ cho một ngày nữa, nên thùng 3 thùng chỉ đủ uống được 14 ngày.\n\nĐáp số: 14",
+      "\\]\n\nNó cho thấy trong 3 thùng, sau 14 ngày, sẽ còn lại 2 chai không thể dùng được.\n\nVậy, tổng số ngày đủ uống là 14 ngày, với 2 chai không thể dùng.\n\nĐáp số: 14",
+      " chai không thể dùng được).\n\nVì mỗi ngày chỉ có thể sử dụng 5 chai nên sau 14 ngày sẽ sử dụng hết 70 chai, còn lại 2 chai không đủ để uống một ngày.\n\nĐáp số: 14"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      2.14,
+      4.08,
+      2.12
+     ],
+     "token_viet": [
+      149,
+      296,
+      152
+     ],
+     "token_doc": 92
+    },
+    {
+     "de": "Vé người lớn 80.000 đồng, trẻ em nửa giá. Nhà có 2 người lớn và 3 trẻ em trả bao nhiêu đồng?",
+     "dap_an": 280000,
+     "tra_loi": [
+      "n tổng là 3 x 40.000 = 120.000 đồng.\n5. Tính tổng số tiền phải trả: Tổng tiền cho người lớn và trẻ em là 160.000 + 120.000 = 280.000 đồng.\n\nĐáp số: 280.000 đồng",
+      "đồng.\n3. Tổng tiền phải trả: Tổng số tiền phải trả là giá vé cho người lớn cộng với giá vé cho trẻ em, tức là 160.000 + 120.000 = 280.000 đồng.\n\nĐáp số: 280.000",
+      ": \\( 40.000 \\times 3 = 120.000 \\) đồng.\n\n3. Tổng số tiền phải trả:\n   - Tổng số tiền phải trả là: \\( 160.000 + 120.000 = 280.000 \\) đồng.\n\nĐáp số: 280.000 đồng."
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.14,
+      3.11,
+      3.36
+     ],
+     "token_viet": [
+      229,
+      228,
+      243
+     ],
+     "token_doc": 93
+    },
+    {
+     "de": "Từ 8 giờ 45 đến 13 giờ 10 là bao nhiêu phút?",
+     "dap_an": 265,
+     "tra_loi": [
+      "3 giờ 10: \n    - Từ 13 giờ 00 đến 13 giờ 10 là 10 phút.\n\n3. Tổng số phút từ 8 giờ 45 đến 13 giờ 10:\n    - Tổng số phút = 45 phút + 10 phút = 55 phút\n\nĐáp số: 55",
+      "\n\nBước 2: Tính tổng phút trong 4 giờ.\n4 giờ tương đương với 4 x 60 = 240 phút.\n\nBước 3: Cộng thêm 25 phút từ bước 1.\n240 phút + 25 phút = 265 phút.\n\nĐáp số: 265",
+      " Tính số phút từ 13 giờ 00 đến 13 giờ 10.\n\n- Từ 13 giờ 00 đến 13 giờ 10 là 10 phút.\n\nTổng số phút từ 8 giờ 45 đến 13 giờ 10 là 255 + 10 = 265 phút.\n\nĐáp số: 265"
+     ],
+     "dung": [
+      false,
+      true,
+      true
+     ],
+     "giay": [
+      2.42,
+      1.74,
+      4.34
+     ],
+     "token_viet": [
+      176,
+      126,
+      317
+     ],
+     "token_doc": 80
+    },
+    {
+     "de": "Mua 1,5 kg thịt giá 140.000 đồng một kg và 800 gam cá giá 90.000 đồng một kg. Hết bao nhiêu đồng?",
+     "dap_an": 282000,
+     "tra_loi": [
+      " Tổng giá trị của cá = 0.8 * 90.000 = 72.000 đồng\n\nBước 3: Tổng giá trị của cả thịt và cá\n- Tổng số tiền = 210.000 + 72.000 = 282.000 đồng\n\nĐáp số: 282.000 đồng",
+      "à: 90.000 x (800/1000) = 90.000 x 0,8 = 72.000 đồng.\n\nBước 3: Tổng chi phí.\nTổng chi phí cho cả thịt và cá là: 210.000 + 72.000 = 282.000 đồng.\n\nĐáp số: 282.000",
+      "iá × Số kg = 90.000 × 0,8 = 72.000 đồng\n\nBước 3: Tổng giá cả mua hàng.\n- Tổng giá cả = Giá thịt + Giá cá = 210.000 + 72.000 = 282.000 đồng\n\nĐáp số: 282.000 đồng"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.24,
+      3.32,
+      3.55
+     ],
+     "token_viet": [
+      232,
+      243,
+      236
+     ],
+     "token_doc": 104
+    },
+    {
+     "de": "Giá tăng 20% rồi giảm 20%, giá gốc 500.000 đồng. Giá cuối là bao nhiêu đồng?",
+     "dap_an": 480000,
+     "tra_loi": [
+      "đồng.\n3. Tăng 20% trên giá sau giảm:\n   Tăng số tiền = 400.000 * 20/100 = 80.000 đồng.\n   Giá sau tăng = 400.000 + 80.000 = 480.000 đồng.\n\nĐáp số: 480.000 đồng.",
+      "ính giá giảm 20% của giá sau khi tăng 20%.\n\nGiá giảm 20% = 600.000 * 20/100 = 120.000 đồng\n\nGiá sau khi giảm = 600.000 - 120.000 = 480.000 đồng\n\nĐáp số: 480.000",
+      "0%:\n   - Giả sử giá sau tăng là 600.000 đồng\n   - Giảm 20%: 600.000 * 20/100 = 120.000 đồng\n   - Giá sau giảm: 600.000 - 120.000 = 480.000 đồng\n\nĐáp số: 480.000"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      2.97,
+      2.84,
+      3.14
+     ],
+     "token_viet": [
+      202,
+      199,
+      231
+     ],
+     "token_doc": 91
+    },
+    {
+     "de": "In 250 trang, in hai mặt, mỗi tờ hai trang, một ram có 500 tờ. In 12 bộ như thế cần bao nhiêu ram?",
+     "dap_an": 3,
+     "tra_loi": [
+      "2. Mỗi ram có 500 tờ, nên mỗi bộ cần: 500 tờ / 500 tờ/ram = 1 ram.\n3. In 12 bộ, mỗi bộ cần 1 ram nên tổng số ram cần: 12 bộ * 1 ram/bộ = 12 ram.\n\nĐáp số: 12 ram",
+      ". Một bộ sách gồm 250 trang, nên cần 250 * 0.5 = 125 unit của ram để in 1 trang.\n6. Vì vậy, để in 12 bộ sách, ta cần 125 * 12 = 1500 unit của ram.\n\nĐáp số: 1500",
+      " tờ cần = 3000 trang / 2 = 1500 tờ\n\n3. Mỗi ram chứa 500 tờ nên số ram cần = 1500 tờ / 500 tờ/ram = 3 ram\n\nVậy cần 3 ram để in 12 bộ sách như yêu cầu.\n\nĐáp số: 3"
+     ],
+     "dung": [
+      false,
+      false,
+      true
+     ],
+     "giay": [
+      2.08,
+      2.38,
+      2.31
+     ],
+     "token_viet": [
+      142,
+      176,
+      144
+     ],
+     "token_doc": 98
+    },
+    {
+     "de": "Một người đọc 30 trang mỗi ngày, sách 420 trang, đã đọc 5 ngày. Còn đọc bao nhiêu ngày nữa thì hết?",
+     "dap_an": 9,
+     "tra_loi": [
+      "g.\n2. Tính số trang còn lại cần đọc: 420 trang - 150 trang = 270 trang.\n3. Tính số ngày cần đọc số trang còn lại: 270 trang / 30 trang/ngày = 9 ngày.\n\nĐáp số: 9",
+      " 150 = 270 trang.\n\nBước 3: Tính số ngày còn lại để đọc hết sách.\n   - Người đọc đọc 30 trang mỗi ngày.\n   - Số ngày còn lại = 270 / 30 = 9 ngày.\n\nVậy, Đáp số: 9",
+      "rang.\n\n2. Số trang sách còn lại: 420 trang - 150 trang = 270 trang.\n\n3. Số ngày cần để đọc xong số trang còn lại: 270 trang / 30 trang/ngày = 9 ngày.\n\nĐáp số: 9"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      1.81,
+      2.86,
+      2.91
+     ],
+     "token_viet": [
+      124,
+      207,
+      194
+     ],
+     "token_doc": 94
+    },
+    {
+     "de": "Taxi mở cửa 12.000 đồng cho km đầu, mỗi km sau 16.000 đồng. Đi 8 km hết bao nhiêu đồng?",
+     "dap_an": 124000,
+     "tra_loi": [
+      "ính:\n\n\\[ X = 12.000 + (7 * 16.000) \\]\n\\[ X = 12.000 + 112.000 \\]\n\\[ X = 124.000 \\]\n\nVậy, tổng chi phí cho hành trình 8 km là 124.000 đồng.\n\nĐáp số: 124.000 đồng",
+      "7 km sau: 7 * 16.000 đồng = 112.000 đồng.\nBước 4: Tổng chi phí cho 8 km là: 12.000 đồng (km đầu) + 112.000 đồng (7 km sau) = 124.000 đồng.\n\nĐáp số: 124.000 đồng",
+      "ính toán giá trị:\n\n\\[ 7 * 16.000 = 112.000 \\]\n\\[ C = 12.000 + 112.000 = 124.000 \\]\n\nVậy, tổng chi phí cho hành trình 8 km là 124.000 đồng.\n\nĐáp số: 124.000 đồng"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      4.1,
+      2.69,
+      3.98
+     ],
+     "token_viet": [
+      301,
+      193,
+      274
+     ],
+     "token_doc": 96
+    },
+    {
+     "de": "Hai số có tổng 50 và hiệu 8. Số lớn là bao nhiêu?",
+     "dap_an": 29,
+     "tra_loi": [
+      " 50\n2. Tính hiệu của hai số: A - B = 8\n3. Cộng hai phương trình lại:\n   (A + B) + (A - B) = 50 + 8\n4. Thu gọn: 2A = 58\n5. Chia cho 2: A = 29\n\nSố lớn nhất là 29.",
+      "ào bất kỳ phương trình nào để tìm \\( y \\). Ta sử dụng phương trình \\( x + y = 50 \\):\n\\[\n29 + y = 50\n\\]\n\\[\ny = 21\n\\]\n\nBước 5: Số lớn là \\( x = 29 \\).\n\nĐáp số: 29",
+      "- y = 8 \\) lại với nhau:\n   \\( (x + y) + (x - y) = 50 + 8 \\)\n   \\( 2x = 58 \\)\n   \\( x = \\frac{58}{2} \\)\n   \\( x = 29 \\)\n\n5) Do đó, số lớn hơn là 29.\n\nĐáp số: 29"
+     ],
+     "dung": [
+      false,
+      true,
+      true
+     ],
+     "giay": [
+      1.55,
+      3.71,
+      3.14
+     ],
+     "token_viet": [
+      113,
+      275,
+      224
+     ],
+     "token_doc": 78
+    },
+    {
+     "de": "Pha nước mắm tỉ lệ 1 mắm, 1 đường, 5 nước. Muốn có 1.400 ml thì cần bao nhiêu ml mắm?",
+     "dap_an": 200,
+     "tra_loi": [
+      "\n   - Tổng tỉ lệ 1 lít nước mắm = 1 + 1 + 5 = 7\n   - 1 lít = 1000 ml, nên 1.400 ml = 1.4 lít\n   - Tỉ lệ mắm cần = (1/7) * 1.4 = 0.2 lít = 200 ml\n\nĐáp số: 200 ml",
+      "tính bằng cách chia tổng số ml nước mắm cho tổng số phần: 1.400 ml / 7 phần = 200 ml/ phần.\n5. Tổng số ml mắm cần = 200 ml/ phần * 1 phần = 200 ml.\n\nĐáp số: 200",
+      " / 7 = 200 ml\n\nDo mỗi phần nước mắm là 200 ml, nên lượng nước mắm cần cho 1.400 ml nước mắm, đường và nước là:\n- Nước mắm cần = 200 ml x 1 = 200 ml\n\nĐáp số: 200"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.43,
+      2.48,
+      3.04
+     ],
+     "token_viet": [
+      237,
+      167,
+      220
+     ],
+     "token_doc": 97
+    },
+    {
+     "de": "Điện 120 số: 50 số đầu giá 2.000 đồng, 50 số tiếp giá 2.100 đồng, còn lại giá 2.400 đồng. Hết bao nhiêu đồng?",
+     "dap_an": 253000,
+     "tra_loi": [
+      " cộng, với 50 số đầu, 50 số tiếp, và 100 - 50 - 50 = 00 số còn lại (n = 0):\n\nBước 4: Tổng số tiền là: 100.000 + 105.000 + 0 = 205.000 đồng\n\nĐáp số: 205.000 đồng",
+      "= 20 số\n20 số cuối với giá 2.400 đồng mỗi số\n20 x 2.400 = 48.000 đồng\n\nBước 5: Tổng số tiền cho cả 120 số.\n205.000 + 48.000 = 253.000 đồng\n\nĐáp số: 253.000 đồng",
+      "ả sẽ là:\nTổng số tiền cần trả = 100.000 đồng + 105.000 đồng + 2.400 * 50 đồng = 100.000 đồng + 105.000 đồng + 120.000 đồng = 325.000 đồng.\n\nĐáp số: 325.000 đồng"
+     ],
+     "dung": [
+      false,
+      true,
+      false
+     ],
+     "giay": [
+      5.63,
+      4.1,
+      5.69
+     ],
+     "token_viet": [
+      398,
+      291,
+      420
+     ],
+     "token_doc": 112
+    }
+   ]
+  },
+  {
+   "model": "qwen3:30b-a3b-instruct-2507",
+   "viec": "phân loại",
+   "luot_dung": 60,
+   "tong_luot": 60,
+   "cau_dung_ca_3": 20,
+   "cau_luc_dung_luc_sai": 0,
+   "giay_giua": 0.04,
+   "token_viet_giua": 3.0,
+   "de": [
+    {
+     "de": "Giao nhanh, đóng gói cẩn thận, sẽ mua tiếp.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "Khen",
+      "khen",
+      "Khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.14,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 48
+    },
+    {
+     "de": "Áo mặc một lần đã bung chỉ.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "Chê",
+      "chê",
+      "Chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 41
+    },
+    {
+     "de": "Bên mình có ship ra Phú Quốc không?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "hỏi",
+      "hỏi",
+      "hỏi"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 41
+    },
+    {
+     "de": "Shop trả lời tin nhắn chậm kinh khủng.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "chê",
+      "Chê",
+      "chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 41
+    },
+    {
+     "de": "Màu đẹp hơn trong ảnh luôn.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "Khen",
+      "khen",
+      "Khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 40
+    },
+    {
+     "de": "Còn size L màu xanh không shop?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "hỏi",
+      "hỏi",
+      "hỏi"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.11,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 41
+    },
+    {
+     "de": "Đặt hai cái mà giao có một.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "Chê",
+      "chê",
+      "Chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.13,
+      0.04,
+      0.05
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 41
+    },
+    {
+     "de": "Mẹ mình thích lắm, cảm ơn shop.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "khen",
+      "Khen",
+      "khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.13,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 41
+    },
+    {
+     "de": "Đổi hàng thì gửi về địa chỉ nào?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "hỏi",
+      "hỏi",
+      "hỏi"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 41
+    },
+    {
+     "de": "Hàng y hình, đáng tiền.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "Khen",
+      "khen",
+      "Khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.09,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 39
+    },
+    {
+     "de": "Hứa ba ngày mà mười ngày chưa thấy đâu.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "Chê",
+      "chê",
+      "Chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.11,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 43
+    },
+    {
+     "de": "Bảo hành mấy tháng vậy ạ?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "hỏi",
+      "hỏi",
+      "hỏi"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 40
+    },
+    {
+     "de": "Vải mỏng tang, nhìn xuyên thấu.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "Chê",
+      "chê",
+      "Chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.12,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 43
+    },
+    {
+     "de": "Nhân viên tư vấn nhiệt tình ghê.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "Khen",
+      "khen",
+      "Khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 41
+    },
+    {
+     "de": "Mua ba cái có được giảm không?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "hỏi",
+      "hỏi",
+      "hỏi"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 40
+    },
+    {
+     "de": "Tưởng rẻ thì dở, ai ngờ dùng tốt phết.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "Khen",
+      "khen",
+      "Khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.13,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 45
+    },
+    {
+     "de": "Quảng cáo một đằng, hàng một nẻo.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "Chê",
+      "chê",
+      "Chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.12,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 44
+    },
+    {
+     "de": "Tối nay mấy giờ shop đóng cửa?",
+     "dap_an": "hỏi",
+     "tra_loi": [
+      "hỏi",
+      "hỏi",
+      "hỏi"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.1,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 41
+    },
+    {
+     "de": "Được cái rẻ chứ dùng hai hôm là hỏng.",
+     "dap_an": "chê",
+     "tra_loi": [
+      "Chê",
+      "Chê",
+      "Chê"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.11,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 42
+    },
+    {
+     "de": "Lần thứ tư mua ở đây rồi, chưa lần nào thất vọng.",
+     "dap_an": "khen",
+     "tra_loi": [
+      "khen",
+      "khen",
+      "Khen"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.14,
+      0.04,
+      0.04
+     ],
+     "token_viet": [
+      3,
+      3,
+      3
+     ],
+     "token_doc": 47
+    }
+   ]
+  },
+  {
+   "model": "qwen3:30b-a3b-instruct-2507",
+   "viec": "nhặt số",
+   "luot_dung": 33,
+   "tong_luot": 60,
+   "cau_dung_ca_3": 10,
+   "cau_luc_dung_luc_sai": 2,
+   "giay_giua": 0.17,
+   "token_viet_giua": 13.0,
+   "de": [
+    {
+     "de": "Chiều qua chị Hoa ghé lấy hàng, còn thiếu 1.250.000 đồng, hẹn ngày 12/03 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "1250000|12/03",
+     "tra_loi": [
+      "1050000|12/03",
+      "1050000|12/03",
+      "1050000|12/03"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.29,
+      0.18,
+      0.18
+     ],
+     "token_viet": [
+      14,
+      14,
+      14
+     ],
+     "token_doc": 102
+    },
+    {
+     "de": "Nhắn giúp chị Hoa: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 1.250.000 đồng, hạn chót 12/03, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "1250000|12/03",
+     "tra_loi": [
+      "1250000|12/03",
+      "1250000|12/03",
+      "1250000|12/03"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.27,
+      0.17,
+      0.17
+     ],
+     "token_viet": [
+      14,
+      14,
+      14
+     ],
+     "token_doc": 111
+    },
+    {
+     "de": "Chiều qua anh Tú ghé lấy hàng, còn thiếu 480.000 đồng, hẹn ngày 05/04 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "480000|05/04",
+     "tra_loi": [
+      "280000|05/04",
+      "480000|05/04",
+      "280000|05/04"
+     ],
+     "dung": [
+      false,
+      true,
+      false
+     ],
+     "giay": [
+      0.25,
+      0.16,
+      0.15
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 101
+    },
+    {
+     "de": "Nhắn giúp anh Tú: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 480.000 đồng, hạn chót 05/04, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "480000|05/04",
+     "tra_loi": [
+      "480000|05/04",
+      "480000|05/04",
+      "480000|05/04"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.26,
+      0.16,
+      0.16
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 110
+    },
+    {
+     "de": "Chiều qua cô Lan ghé lấy hàng, còn thiếu 2.300.000 đồng, hẹn ngày 28/02 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "2300000|28/02",
+     "tra_loi": [
+      "2100000|28/02",
+      "2100000|28/02",
+      "2100000|28/02"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.27,
+      0.17,
+      0.18
+     ],
+     "token_viet": [
+      14,
+      14,
+      14
+     ],
+     "token_doc": 101
+    },
+    {
+     "de": "Nhắn giúp cô Lan: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 2.300.000 đồng, hạn chót 28/02, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "2300000|28/02",
+     "tra_loi": [
+      "2300000|28/02",
+      "2300000|28/02",
+      "2300000|28/02"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.26,
+      0.18,
+      0.17
+     ],
+     "token_viet": [
+      14,
+      14,
+      14
+     ],
+     "token_doc": 110
+    },
+    {
+     "de": "Chiều qua bác Hải ghé lấy hàng, còn thiếu 95.000 đồng, hẹn ngày 17/06 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "95000|17/06",
+     "tra_loi": [
+      "95000|17/06",
+      "75000|17/06",
+      "95000|17/06"
+     ],
+     "dung": [
+      true,
+      false,
+      true
+     ],
+     "giay": [
+      0.24,
+      0.15,
+      0.15
+     ],
+     "token_viet": [
+      12,
+      12,
+      12
+     ],
+     "token_doc": 98
+    },
+    {
+     "de": "Nhắn giúp bác Hải: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 95.000 đồng, hạn chót 17/06, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "95000|17/06",
+     "tra_loi": [
+      "95000|17/06",
+      "95000|17/06",
+      "95000|17/06"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.25,
+      0.15,
+      0.16
+     ],
+     "token_viet": [
+      12,
+      12,
+      12
+     ],
+     "token_doc": 107
+    },
+    {
+     "de": "Chiều qua em My ghé lấy hàng, còn thiếu 760.000 đồng, hẹn ngày 09/09 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "760000|09/09",
+     "tra_loi": [
+      "560000|09/09",
+      "560000|09/09",
+      "560000|09/09"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.25,
+      0.16,
+      0.17
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 99
+    },
+    {
+     "de": "Nhắn giúp em My: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 760.000 đồng, hạn chót 09/09, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "760000|09/09",
+     "tra_loi": [
+      "760000|09/09",
+      "760000|09/09",
+      "760000|09/09"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.26,
+      0.16,
+      0.16
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 108
+    },
+    {
+     "de": "Chiều qua anh Sơn ghé lấy hàng, còn thiếu 3.150.000 đồng, hẹn ngày 21/11 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "3150000|21/11",
+     "tra_loi": [
+      "2950000|21/11",
+      "2950000|21/11",
+      "2950000|21/11"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.26,
+      0.17,
+      0.17
+     ],
+     "token_viet": [
+      14,
+      14,
+      14
+     ],
+     "token_doc": 102
+    },
+    {
+     "de": "Nhắn giúp anh Sơn: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 3.150.000 đồng, hạn chót 21/11, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "3150000|21/11",
+     "tra_loi": [
+      "3150000|21/11",
+      "3150000|21/11",
+      "3150000|21/11"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.26,
+      0.17,
+      0.17
+     ],
+     "token_viet": [
+      14,
+      14,
+      14
+     ],
+     "token_doc": 111
+    },
+    {
+     "de": "Chiều qua chị Thu ghé lấy hàng, còn thiếu 640.000 đồng, hẹn ngày 30/01 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "640000|30/01",
+     "tra_loi": [
+      "440000|30/01",
+      "440000|30/01",
+      "440000|30/01"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.25,
+      0.16,
+      0.15
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 99
+    },
+    {
+     "de": "Nhắn giúp chị Thu: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 640.000 đồng, hạn chót 30/01, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "640000|30/01",
+     "tra_loi": [
+      "640000|30/01",
+      "640000|30/01",
+      "640000|30/01"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.26,
+      0.16,
+      0.16
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 108
+    },
+    {
+     "de": "Chiều qua chú Bảy ghé lấy hàng, còn thiếu 1.020.000 đồng, hẹn ngày 14/08 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "1020000|14/08",
+     "tra_loi": [
+      "820000|14/08",
+      "820000|14/08",
+      "820000|14/08"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.25,
+      0.16,
+      0.16
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 102
+    },
+    {
+     "de": "Nhắn giúp chú Bảy: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 1.020.000 đồng, hạn chót 14/08, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "1020000|14/08",
+     "tra_loi": [
+      "1020000|14/08",
+      "1020000|14/08",
+      "1020000|14/08"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.27,
+      0.18,
+      0.18
+     ],
+     "token_viet": [
+      14,
+      14,
+      14
+     ],
+     "token_doc": 111
+    },
+    {
+     "de": "Chiều qua cô Mai ghé lấy hàng, còn thiếu 275.000 đồng, hẹn ngày 03/05 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "275000|03/05",
+     "tra_loi": [
+      "75000|03/05",
+      "75000|03/05",
+      "75000|03/05"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.23,
+      0.14,
+      0.15
+     ],
+     "token_viet": [
+      12,
+      12,
+      12
+     ],
+     "token_doc": 99
+    },
+    {
+     "de": "Nhắn giúp cô Mai: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 275.000 đồng, hạn chót 03/05, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "275000|03/05",
+     "tra_loi": [
+      "275000|03/05",
+      "275000|03/05",
+      "275000|03/05"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.26,
+      0.16,
+      0.16
+     ],
+     "token_viet": [
+      13,
+      13,
+      13
+     ],
+     "token_doc": 108
+    },
+    {
+     "de": "Chiều qua anh Khoa ghé lấy hàng, còn thiếu 5.400.000 đồng, hẹn ngày 25/12 trả nốt. Hôm trước đã trả 200.000 đồng tiền cọc.",
+     "dap_an": "5400000|25/12",
+     "tra_loi": [
+      "5200000|25/12",
+      "5200000|25/12",
+      "5200000|25/12"
+     ],
+     "dung": [
+      false,
+      false,
+      false
+     ],
+     "giay": [
+      0.27,
+      0.18,
+      0.18
+     ],
+     "token_viet": [
+      14,
+      14,
+      14
+     ],
+     "token_doc": 103
+    },
+    {
+     "de": "Nhắn giúp anh Khoa: hoá đơn cũ 900.000 đồng xong rồi, hoá đơn mới 5.400.000 đồng, hạn chót 25/12, đừng nhầm với ngày giao 01/10.",
+     "dap_an": "5400000|25/12",
+     "tra_loi": [
+      "5400000|25/12",
+      "5400000|25/12",
+      "5400000|25/12"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      0.28,
+      0.18,
+      0.17
+     ],
+     "token_viet": [
+      14,
+      14,
+      14
+     ],
+     "token_doc": 112
+    }
+   ]
+  },
+  {
+   "model": "qwen3:30b-a3b-instruct-2507",
+   "viec": "tính nhiều bước",
+   "luot_dung": 60,
+   "tong_luot": 60,
+   "cau_dung_ca_3": 20,
+   "cau_luc_dung_luc_sai": 0,
+   "giay_giua": 3.105,
+   "token_viet_giua": 184.0,
+   "de": [
+    {
+     "de": "Mua 3 ly trà sữa giá 35.000 đồng và 2 bánh giá 18.000 đồng, đưa tờ 200.000 đồng thì được thối bao nhiêu đồng?",
+     "dap_an": 59000,
+     "tra_loi": [
+      "ng  \n105.000 đồng + 36.000 đồng = 141.000 đồng\n\nBước 4: Tính số tiền được thối lại từ tờ 200.000 đồng  \n200.000 đồng - 141.000 đồng = 59.000 đồng\n\nĐáp số: 59000",
+      "phải trả toàn bộ:  \n105.000 + 36.000 = 141.000 đồng\n\n**Bước 4:** Tính số tiền được thối lại từ tờ 200.000 đồng:  \n200.000 - 141.000 = 59.000 đồng\n\nĐáp số: 59000",
+      "ng  \n105.000 đồng + 36.000 đồng = 141.000 đồng\n\nBước 4: Tính số tiền được thối lại từ tờ 200.000 đồng  \n200.000 đồng - 141.000 đồng = 59.000 đồng\n\nĐáp số: 59000"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      2.41,
+      2.35,
+      2.48
+     ],
+     "token_viet": [
+      185,
+      187,
+      185
+     ],
+     "token_doc": 87
+    },
+    {
+     "de": "Áo 420.000 đồng giảm 15%, rồi giảm thêm 20.000 đồng. Phải trả bao nhiêu đồng?",
+     "dap_an": 337000,
+     "tra_loi": [
+      " giảm 15%.\n\n\\[\n420.000 - 63.000 = 357.000 \\text{ đồng}\n\\]\n\n**Bước 3:** Giảm thêm 20.000 đồng.\n\n\\[\n357.000 - 20.000 = 337.000 \\text{ đồng}\n\\]\n\n**Đáp số: 337000**",
+      "hi giảm 15%:  \n\\[\n420.000 - 63.000 = 357.000 \\text{ (đồng)}\n\\]\n\nBước 3: Giảm thêm 20.000 đồng:  \n\\[\n357.000 - 20.000 = 337.000 \\text{ (đồng)}\n\\]\n\nĐáp số: 337000",
+      "iảm 15%:  \n\\[\n420.000 - 63.000 = 357.000 \\text{ đồng}\n\\]\n\n**Bước 3:** Giảm thêm 20.000 đồng:  \n\\[\n357.000 - 20.000 = 337.000 \\text{ đồng}\n\\]\n\n**Đáp số: 337000**"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.05,
+      2.78,
+      2.78
+     ],
+     "token_viet": [
+      212,
+      196,
+      200
+     ],
+     "token_doc": 73
+    },
+    {
+     "de": "Xe chạy 45 km/giờ trong 2 giờ 20 phút. Đi được bao nhiêu km?",
+     "dap_an": 105,
+     "tra_loi": [
+      "ng công thức:  \nQuãng đường = Vận tốc × Thời gian\n\nQuãng đường = 45 km/giờ × 2,333... giờ\n\nTính:  \n45 × (7/3) = (45 × 7) / 3 = 315 / 3 = 105 km\n\n**Đáp số: 105**",
+      "\n45 km/giờ = 45 ÷ 60 = 0,75 km/phút.\n\n**Bước 3:** Tính quãng đường đi được = vận tốc × thời gian.  \nQuãng đường = 0,75 km/phút × 140 phút = 105 km.\n\nĐáp số: 105",
+      "ng công thức:  \nQuãng đường = Vận tốc × Thời gian\n\nQuãng đường = 45 km/giờ × 2,333... giờ\n\nTính:  \n45 × (7/3) = (45 × 7) / 3 = 315 / 3 = 105 km\n\n**Đáp số: 105**"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      2.19,
+      2.16,
+      2.26
+     ],
+     "token_viet": [
+      151,
+      155,
+      151
+     ],
+     "token_doc": 63
+    },
+    {
+     "de": "Lương 12.000.000 đồng, tiêu 35% tiền nhà và 25% tiền ăn. Còn lại bao nhiêu đồng?",
+     "dap_an": 4800000,
+     "tra_loi": [
+      "c 3: Tính tổng số tiền đã tiêu  \n4.200.000 + 3.000.000 = 7.200.000 đồng\n\nBước 4: Tính số tiền còn lại  \n12.000.000 - 7.200.000 = 4.800.000 đồng\n\nĐáp số: 4800000",
+      "c 3: Tính tổng số tiền đã tiêu  \n4.200.000 + 3.000.000 = 7.200.000 đồng\n\nBước 4: Tính số tiền còn lại  \n12.000.000 - 7.200.000 = 4.800.000 đồng\n\nĐáp số: 4800000",
+      "\n\\[\n4.200.000 + 3.000.000 = 7.200.000 \\text{ đồng}\n\\]\n\n**Bước 4:** Tính số tiền còn lại  \n\\[\n12.000.000 - 7.200.000 = 4.800.000 \\text{ đồng}\n\\]\n\nĐáp số: 4800000"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.91,
+      4.12,
+      4.37
+     ],
+     "token_viet": [
+      263,
+      263,
+      271
+     ],
+     "token_doc": 74
+    },
+    {
+     "de": "Một lớp có 36 học sinh, số nữ gấp đôi số nam. Có bao nhiêu nữ?",
+     "dap_an": 24,
+     "tra_loi": [
+      " nên ta có phương trình:\n\n\\[\nx + 2x = 36\n\\]\n\n\\[\n3x = 36\n\\]\n\n\\[\nx = 12\n\\]\n\nVậy số học sinh nam là 12, số học sinh nữ là:\n\n\\[\n2x = 2 \\times 12 = 24\n\\]\n\nĐáp số: 24",
+      " nên ta có phương trình:\n\n\\[\nx + 2x = 36\n\\]\n\n\\[\n3x = 36\n\\]\n\n\\[\nx = 12\n\\]\n\nVậy số học sinh nam là 12, số học sinh nữ là:\n\n\\[\n2x = 2 \\times 12 = 24\n\\]\n\nĐáp số: 24",
+      "à \\( 2x \\).\n\nTổng số học sinh trong lớp là:  \n\\[ x + 2x = 36 \\]  \n\\[ 3x = 36 \\]  \n\\[ x = 12 \\]\n\nVậy số học sinh nữ là:  \n\\[ 2x = 2 \\times 12 = 24 \\]\n\nĐáp số: 24"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      2.08,
+      2.04,
+      1.88
+     ],
+     "token_viet": [
+      131,
+      133,
+      111
+     ],
+     "token_doc": 60
+    },
+    {
+     "de": "Bể 900 lít, vòi chảy 15 lít mỗi phút, cùng lúc rò 3 lít mỗi phút. Bao nhiêu phút thì đầy?",
+     "dap_an": 75,
+     "tra_loi": [
+      "c 2:** Tính thời gian để bể đầy 900 lít với tốc độ tăng 12 lít/phút.\n\nThời gian = Tổng dung tích / Tốc độ tăng mỗi phút  \n= 900 / 12  \n= 75 phút\n\n**Đáp số: 75**",
+      "** Tính thời gian để bể đầy 900 lít với tốc độ tăng 12 lít/phút.\n\nThời gian = Tổng dung tích / Tốc độ tăng nước  \nThời gian = 900 / 12 = **75 phút**\n\nĐáp số: 75",
+      "12 \\) lít/phút\n\n**Bước 2:** Tính thời gian để bể đầy 900 lít với tốc độ tăng 12 lít/phút.\n\n\\[\n\\text{Thời gian} = \\frac{900}{12} = 75 \\text{ phút}\n\\]\n\nĐáp số: 75"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      2.84,
+      2.67,
+      3.22
+     ],
+     "token_viet": [
+      155,
+      155,
+      161
+     ],
+     "token_doc": 76
+    },
+    {
+     "de": "4 người chia đều hoá đơn 1.340.000 đồng, sau khi trừ phiếu giảm 100.000 đồng. Mỗi người trả bao nhiêu đồng?",
+     "dap_an": 310000,
+     "tra_loi": [
+      "u khi trừ phiếu giảm giá.  \n1.340.000 đồng – 100.000 đồng = 1.240.000 đồng\n\nBước 2: Chia đều số tiền cho 4 người.  \n1.240.000 ÷ 4 = 310.000 đồng\n\nĐáp số: 310000",
+      "i trừ phiếu giảm giá.  \n1.340.000 đồng – 100.000 đồng = 1.240.000 đồng\n\nBước 2: Chia đều số tiền này cho 4 người.  \n1.240.000 ÷ 4 = 310.000 đồng\n\nĐáp số: 310000",
+      "i trừ phiếu giảm giá.  \n1.340.000 đồng – 100.000 đồng = 1.240.000 đồng\n\nBước 2: Chia đều số tiền này cho 4 người.  \n1.240.000 ÷ 4 = 310.000 đồng\n\nĐáp số: 310000"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      2.09,
+      2.09,
+      2.0
+     ],
+     "token_viet": [
+      106,
+      106,
+      107
+     ],
+     "token_doc": 79
+    },
+    {
+     "de": "Tuổi mẹ gấp 4 lần tuổi con, tổng tuổi hai người là 45. Con bao nhiêu tuổi?",
+     "dap_an": 9,
+     "tra_loi": [
+      " là \\( 4x \\).\n\nTổng tuổi hai người là 45, nên ta có phương trình:\n\n\\[\nx + 4x = 45\n\\]\n\n\\[\n5x = 45\n\\]\n\n\\[\nx = 45 \\div 5 = 9\n\\]\n\nVậy tuổi con là 9 tuổi.\n\nĐáp số: 9",
+      " \\( 4x \\).\n\nTổng tuổi hai người là 45, nên ta có phương trình:\n\n\\[\nx + 4x = 45\n\\]\n\n\\[\n5x = 45\n\\]\n\n\\[\nx = \\frac{45}{5} = 9\n\\]\n\nVậy tuổi con là 9 tuổi.\n\nĐáp số: 9",
+      "\\( 4x \\).  \nTổng tuổi hai người là 45, nên ta có phương trình:\n\n\\[\nx + 4x = 45\n\\]\n\n\\[\n5x = 45\n\\]\n\n\\[\nx = \\frac{45}{5} = 9\n\\]\n\nVậy tuổi con là 9 tuổi.\n\nĐáp số: 9"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      2.33,
+      1.97,
+      2.21
+     ],
+     "token_viet": [
+      110,
+      111,
+      115
+     ],
+     "token_doc": 62
+    },
+    {
+     "de": "Gửi 50.000.000 đồng, lãi 6% một năm, lãi đơn. Sau 18 tháng được bao nhiêu đồng tiền lãi?",
+     "dap_an": 4500000,
+     "tra_loi": [
+      "rac{6}{100} \\times 1,5\n\\]\n\n**Bước 3:** Tính toán  \n\\[\n= 50.000.000 \\times 0,06 \\times 1,5\n\\]\n\\[\n= 3.000.000 \\times 1,5\n\\]\n\\[\n= 4.500.000\n\\]\n\n**Đáp số: 4500000**",
+      "000.000 \\times 0,06 = 3.000.000\n\\]  \n\\[\n3.000.000 \\times 1,5 = 4.500.000\n\\]\n\n**Bước 4:** Kết luận  \nSố tiền lãi sau 18 tháng là 4.500.000 đồng.\n\nĐáp số: 4500000",
+      "rac{6}{100} \\times 1,5\n\\]\n\n**Bước 3:** Tính toán  \n\\[\n= 50.000.000 \\times 0,06 \\times 1,5\n\\]\n\\[\n= 3.000.000 \\times 1,5\n\\]\n\\[\n= 4.500.000\n\\]\n\n**Đáp số: 4500000**"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      4.76,
+      5.21,
+      4.86
+     ],
+     "token_viet": [
+      256,
+      283,
+      258
+     ],
+     "token_doc": 76
+    },
+    {
+     "de": "Thùng có 24 chai, mỗi ngày uống 5 chai. Mua 3 thùng thì đủ uống trọn vẹn bao nhiêu ngày?",
+     "dap_an": 14,
+     "tra_loi": [
+      "ngày, uống được:  \n14 × 5 = 70 chai\n\nCòn lại: 72 - 70 = 2 chai, không đủ để uống thêm một ngày nữa.\n\nVậy 3 thùng đủ uống trọn vẹn trong 14 ngày.\n\n**Đáp số: 14**",
+      "ngày dư 2 chai.\n\nVì chỉ đủ uống trọn vẹn trong 14 ngày (vì ngày thứ 15 chỉ uống được 2 chai, không đủ 5 chai), nên số ngày uống trọn vẹn là 14 ngày.\n\nĐáp số: 14",
+      "(vì sau 14 ngày, còn dư 2 chai, không đủ uống thêm một ngày nữa).\n\n**Bước 3:** Kết luận số ngày uống trọn vẹn.  \nChỉ đủ uống trọn vẹn trong 14 ngày.\n\nĐáp số: 14"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.67,
+      2.6,
+      3.02
+     ],
+     "token_viet": [
+      194,
+      147,
+      169
+     ],
+     "token_doc": 71
+    },
+    {
+     "de": "Vé người lớn 80.000 đồng, trẻ em nửa giá. Nhà có 2 người lớn và 3 trẻ em trả bao nhiêu đồng?",
+     "dap_an": 280000,
+     "tra_loi": [
+      " đồng\n\nBước 3: Tính tổng chi phí cho 3 trẻ em  \n3 × 40.000 = 120.000 đồng\n\nBước 4: Tính tổng số tiền phải trả  \n160.000 + 120.000 = 280.000 đồng\n\nĐáp số: 280000",
+      "000 đồng\n\nBước 3: Tính tổng tiền cho 3 trẻ em  \n3 × 40.000 = 120.000 đồng\n\nBước 4: Tính tổng số tiền phải trả  \n160.000 + 120.000 = 280.000 đồng\n\nĐáp số: 280000",
+      "ước 3: Tính tổng tiền cho 3 trẻ em  \n3 × 40.000 = 120.000 (đồng)\n\nBước 4: Tính tổng số tiền cả nhà phải trả  \n160.000 + 120.000 = 280.000 (đồng)\n\nĐáp số: 280000"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.22,
+      3.04,
+      3.18
+     ],
+     "token_viet": [
+      168,
+      166,
+      176
+     ],
+     "token_doc": 72
+    },
+    {
+     "de": "Từ 8 giờ 45 đến 13 giờ 10 là bao nhiêu phút?",
+     "dap_an": 265,
+     "tra_loi": [
+      " là 5 giờ = 300 phút.\n  - Từ 13 giờ 10 phút đến 13 giờ 45 phút là 35 phút.\n  - Vậy từ 8 giờ 45 phút đến 13 giờ 10 phút là: 300 - 35 = 265 phút.\n\n**Đáp số: 265**",
+      "5 giờ - 35 phút = 4 giờ 25 phút.\n\n**Bước 2:** Đổi 4 giờ 25 phút ra phút:\n\n- 4 giờ = 4 × 60 = 240 phút\n- Cộng thêm 25 phút → 240 + 25 = 265 phút\n\n**Đáp số: 265**",
+      "5 = 480 + 45 = 525 phút\n- 13 giờ 10 phút = 13 × 60 + 10 = 780 + 10 = 790 phút\n\n**Bước 2:** Tính hiệu hai thời điểm:\n\n790 phút – 525 phút = 265 phút\n\nĐáp số: 265"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      6.6,
+      4.13,
+      3.02
+     ],
+     "token_viet": [
+      346,
+      218,
+      156
+     ],
+     "token_doc": 59
+    },
+    {
+     "de": "Mua 1,5 kg thịt giá 140.000 đồng một kg và 800 gam cá giá 90.000 đồng một kg. Hết bao nhiêu đồng?",
+     "dap_an": 282000,
+     "tra_loi": [
+      " cá = 0,8 × 90.000 = 72.000 đồng\n\n**Bước 3:** Tính tổng tiền  \n- Tổng tiền = Tiền thịt + Tiền cá  \n- Tổng tiền = 210.000 + 72.000 = 282.000 đồng\n\nĐáp số: 282000",
+      "kg  \n→ Tiền cá = 0,8 × 90.000 = 72.000 đồng\n\n**Bước 3:** Tính tổng số tiền  \n→ Tổng tiền = Tiền thịt + Tiền cá = 210.000 + 72.000 = 282.000 đồng\n\nĐáp số: 282000",
+      " 0,8 kg  \n→ Tiền cá = 0,8 × 90.000 = 72.000 đồng\n\n**Bước 3:** Tính tổng tiền  \nTổng tiền = Tiền thịt + Tiền cá = 210.000 + 72.000 = 282.000 đồng\n\nĐáp số: 282000"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      4.04,
+      3.63,
+      3.64
+     ],
+     "token_viet": [
+      205,
+      199,
+      199
+     ],
+     "token_doc": 83
+    },
+    {
+     "de": "Giá tăng 20% rồi giảm 20%, giá gốc 500.000 đồng. Giá cuối là bao nhiêu đồng?",
+     "dap_an": 480000,
+     "tra_loi": [
+      "20%  \nGiá giảm 20% của 600.000 đồng là:  \n600.000 × 20% = 600.000 × 0.2 = 120.000 đồng  \n\nGiá sau khi giảm:  \n600.000 - 120.000 = 480.000 đồng  \n\nĐáp số: 480000",
+      "\n\nGiảm 20%:  \n\\[\n600.000 \\times \\frac{20}{100} = 120.000 \\text{ đồng}\n\\]\n\nGiá sau khi giảm:  \n\\[\n600.000 - 120.000 = 480.000 \\text{ đồng}\n\\]\n\n**Đáp số: 480000**",
+      " giảm 20% của 600.000 đồng là:  \n\\( 600.000 \\times \\frac{20}{100} = 120.000 \\) đồng  \nGiá sau khi giảm:  \n\\( 600.000 - 120.000 = 480.000 \\) đồng\n\nĐáp số: 480000"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      4.27,
+      4.73,
+      4.26
+     ],
+     "token_viet": [
+      226,
+      252,
+      228
+     ],
+     "token_doc": 70
+    },
+    {
+     "de": "In 250 trang, in hai mặt, mỗi tờ hai trang, một ram có 500 tờ. In 12 bộ như thế cần bao nhiêu ram?",
+     "dap_an": 3,
+     "tra_loi": [
+      "ờ/bộ} \\times 12 \\text{ bộ} = 1500 \\text{ tờ}\n\\]\n\n4. **Tính số ram cần:**\n\nMột ram có 500 tờ.\n\nSố ram cần là:  \n\\[\n\\frac{1500}{500} = 3 \\text{ ram}\n\\]\n\nĐáp số: 3",
+      "} \\times 12 \\text{ bộ} = 1500 \\text{ tờ}\n\\]\n\n**Bước 4: Tính số ram cần**\n\nMột ram có 500 tờ.\n\nSố ram cần:\n\n\\[\n\\frac{1500}{500} = 3 \\text{ ram}\n\\]\n\n**Đáp số: 3**",
+      "→ 12 bộ cần:\n\n\\( 125 \\times 12 = 1500 \\) tờ.\n\n---\n\n**Bước 3: Tính số ram cần**\n\nMột ram có 500 tờ.\n\nSố ram cần = \\( \\frac{1500}{500} = 3 \\) ram.\n\n---\n\nĐáp số: 3"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      4.22,
+      3.94,
+      3.65
+     ],
+     "token_viet": [
+      229,
+      222,
+      208
+     ],
+     "token_doc": 77
+    },
+    {
+     "de": "Một người đọc 30 trang mỗi ngày, sách 420 trang, đã đọc 5 ngày. Còn đọc bao nhiêu ngày nữa thì hết?",
+     "dap_an": 9,
+     "tra_loi": [
+      "**Bước 3:** Tính số ngày còn lại để đọc hết số trang còn lại.  \nMỗi ngày đọc 30 trang, nên số ngày cần để đọc 270 trang là:  \n270 ÷ 30 = 9 (ngày)\n\n**Đáp số: 9**",
+      "70 (trang)\n\n**Bước 3:** Tính số ngày còn lại để đọc hết sách.  \nMỗi ngày đọc 30 trang, nên số ngày cần để đọc 270 trang là:  \n270 ÷ 30 = 9 (ngày)\n\n**Đáp số: 9**",
+      "g)\n\n**Bước 3:** Tính số ngày còn lại để đọc hết số trang còn lại.  \nMỗi ngày đọc 30 trang, nên số ngày cần để đọc 270 trang là:  \n270 ÷ 30 = 9 (ngày)\n\nĐáp số: 9"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.4,
+      3.16,
+      3.23
+     ],
+     "token_viet": [
+      183,
+      178,
+      182
+     ],
+     "token_doc": 73
+    },
+    {
+     "de": "Taxi mở cửa 12.000 đồng cho km đầu, mỗi km sau 16.000 đồng. Đi 8 km hết bao nhiêu đồng?",
+     "dap_an": 124000,
+     "tra_loi": [
+      "7 × 16.000 = 112.000 đồng\n\n**Bước 4:** Tính tổng chi phí  \n- Tổng = Chi phí km đầu + Chi phí 7 km sau  \n- Tổng = 12.000 + 112.000 = 124.000 đồng\n\nĐáp số: 124000",
+      " = 112.000 đồng\n\n**Bước 4:** Tính tổng tiền phải trả  \n- Tổng tiền = Tiền km đầu + Tiền 7 km sau  \n- Tổng tiền = 12.000 + 112.000 = 124.000 đồng\n\nĐáp số: 124000",
+      "km - 1 km = 7 km\n\nBước 3: Tính chi phí cho 7 km sau  \n= 7 × 16.000 = 112.000 đồng\n\nBước 4: Tính tổng chi phí  \n= 12.000 + 112.000 = 124.000 đồng\n\nĐáp số: 124000"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.67,
+      3.48,
+      2.63
+     ],
+     "token_viet": [
+      200,
+      200,
+      140
+     ],
+     "token_doc": 75
+    },
+    {
+     "de": "Hai số có tổng 50 và hiệu 8. Số lớn là bao nhiêu?",
+     "dap_an": 29,
+     "tra_loi": [
+      "+ 8\n\\]\n\\[\n2x = 58\n\\]\n\\[\nx = 29\n\\]\n\nThay \\( x = 29 \\) vào phương trình \\( x + y = 50 \\):\n\n\\[\n29 + y = 50\n\\]\n\\[\ny = 50 - 29 = 21\n\\]\n\nVậy số lớn là 29.\n\nĐáp số: 29",
+      "50 + 8\n\\]  \n\\[\n2x = 58\n\\]  \n\\[\nx = 29\n\\]\n\nThay \\( x = 29 \\) vào phương trình \\( x + y = 50 \\):  \n\\[\n29 + y = 50\n\\]  \n\\[\ny = 21\n\\]\n\nVậy số lớn là 29.\n\nĐáp số: 29",
+      "8 \\) (hiệu hai số là 8)\n\nCộng hai phương trình lại:\n\n\\[\n(x + y) + (x - y) = 50 + 8\n\\]\n\n\\[\n2x = 58\n\\]\n\n\\[\nx = \\frac{58}{2} = 29\n\\]\n\nVậy số lớn là 29.\n\nĐáp số: 29"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      3.03,
+      3.56,
+      2.62
+     ],
+     "token_viet": [
+      172,
+      202,
+      147
+     ],
+     "token_doc": 57
+    },
+    {
+     "de": "Pha nước mắm tỉ lệ 1 mắm, 1 đường, 5 nước. Muốn có 1.400 ml thì cần bao nhiêu ml mắm?",
+     "dap_an": 200,
+     "tra_loi": [
+      "hần\n\nTheo đề bài, tổng thể tích dung dịch là 1.400 ml, tương ứng với 7 phần.\n\nVậy 1 phần = 1.400 ÷ 7 = 200 ml\n\nSố ml mắm cần dùng = 1 phần = 200 ml\n\nĐáp số: 200",
+      "ố phần = 1 + 1 + 5 = 7 phần\n\nTổng thể tích cần pha = 1.400 ml\n\nVậy mỗi phần tương ứng với:  \n1.400 ml ÷ 7 = 200 ml\n\nSố ml mắm cần = 1 phần = 200 ml\n\nĐáp số: 200",
+      " phần\n\nTheo đề bài, tổng thể tích hỗn hợp là 1.400 ml, tương ứng với 7 phần.\n\nVậy 1 phần = 1.400 ÷ 7 = 200 ml\n\nSố ml mắm cần dùng = 1 phần = 200 ml\n\nĐáp số: 200"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      2.64,
+      1.91,
+      1.99
+     ],
+     "token_viet": [
+      122,
+      118,
+      123
+     ],
+     "token_doc": 76
+    },
+    {
+     "de": "Điện 120 số: 50 số đầu giá 2.000 đồng, 50 số tiếp giá 2.100 đồng, còn lại giá 2.400 đồng. Hết bao nhiêu đồng?",
+     "dap_an": 253000,
+     "tra_loi": [
+      "\n- Tiền cho 20 số còn lại:  \n  \\( 20 \\times 2.400 = 48.000 \\) đồng\n\n**Bước 3:** Cộng tổng tiền:\n\n\\( 100.000 + 105.000 + 48.000 = 253.000 \\) đồng\n\nĐáp số: 253000",
+      "00 = 20 số  \n  → Mỗi số 2.400 đồng  \n  → Tiền: \\( 20 \\times 2.400 = 48.000 \\) đồng\n\nTổng tiền:  \n\\( 100.000 + 105.000 + 48.000 = 253.000 \\) đồng\n\nĐáp số: 253000",
+      "\n- Tiền cho 20 số còn lại:  \n  \\( 20 \\times 2.400 = 48.000 \\) đồng\n\n**Bước 3:** Cộng tổng tiền:\n\n\\( 100.000 + 105.000 + 48.000 = 253.000 \\) đồng\n\nĐáp số: 253000"
+     ],
+     "dung": [
+      true,
+      true,
+      true
+     ],
+     "giay": [
+      4.91,
+      3.94,
+      4.65
+     ],
+     "token_viet": [
+      274,
+      232,
+      273
+     ],
+     "token_doc": 91
+    }
+   ]
+  }
+ ]
+}

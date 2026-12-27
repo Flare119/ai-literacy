@@ -1,0 +1,3 @@
+(() => { const { $, $$, esc, so, cot } = window.AIL; document.querySelectorAll('[data-rieng="nang-suat-gia-dinh"]').forEach(f => {
+const ve = () => { const v = {}; $$('.keo', f).forEach(k => { const i = $('input', k); v[i.dataset.k] = +i.value / 100; $('output', k).textContent = i.value; }); const g = v.e * v.a * v.c * 0.535, n = Math.pow(1 + g, 0.1) - 1; $('.so', f).innerHTML = 'Số việc đổi sang AI: <b>' + so(v.e * v.a * 100) + '%</b>. Sau 10 năm năng suất tổng hợp tăng thêm <b>' + so(g * 100, 2) + '%</b>, tức khoảng <b>' + so(n * 100, 2) + '</b> điểm mỗi năm'; }; f.addEventListener('input', ve); ve();
+}); })();

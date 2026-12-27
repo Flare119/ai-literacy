@@ -1,0 +1,5466 @@
+{
+ "do_ngay": "2026-12-27",
+ "luat": "Phân loại tin nhắn gửi tới một tiệm bánh.\nloai: chọn một trong năm\n- hoi: hỏi giá, hỏi về bánh, giờ giấc, cách mua\n- dat_banh: đặt bánh, thêm món, hỏi tiệm có kịp làm không\n- khieu_nai: bánh hỏng, giao thiếu, giao trễ, chưa nhận được, không vừa ý\n- khen: khen, cảm ơn\n- rac: quảng cáo, lừa đảo, không liên quan tới tiệm\ngap: \"co\" nếu khách cần tiệm xử lý trong hôm nay hoặc ngày mai, còn lại \"khong\"\nma_don: mã dạng DH-1234 có trong tin, không có thì null",
+ "tin": [
+  [
+   "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+   "hoi",
+   "khong",
+   null
+  ],
+  [
+   "Hộp su kem đơn DH-1042 mở ra móp hết, tối nay nhà có khách, đổi giúp mình liền được không?",
+   "khieu_nai",
+   "co",
+   "DH-1042"
+  ],
+  [
+   "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+   "dat_banh",
+   "khong",
+   null
+  ],
+  [
+   "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+   "rac",
+   "khong",
+   null
+  ],
+  [
+   "Bánh ngon lắm, mẹ mình thích mê.",
+   "khen",
+   "khong",
+   null
+  ],
+  [
+   "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+   "khieu_nai",
+   "khong",
+   "DH-1077"
+  ],
+  [
+   "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+   "khieu_nai",
+   "co",
+   "DH-1101"
+  ],
+  [
+   "Tiệm có giao ra Hội An không?",
+   "hoi",
+   "khong",
+   null
+  ],
+  [
+   "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+   "dat_banh",
+   "khong",
+   null
+  ],
+  [
+   "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+   "rac",
+   "khong",
+   null
+  ],
+  [
+   "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+   "khen",
+   "khong",
+   null
+  ],
+  [
+   "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+   "khieu_nai",
+   "khong",
+   "DH-1090"
+  ],
+  [
+   "Trứng muối để tủ lạnh được mấy ngày ạ?",
+   "hoi",
+   "khong",
+   null
+  ],
+  [
+   "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+   "dat_banh",
+   "co",
+   null
+  ],
+  [
+   "Gói hàng kỹ ghê, cho năm sao.",
+   "khen",
+   "khong",
+   null
+  ],
+  [
+   "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+   "khieu_nai",
+   "khong",
+   "DH-1115"
+  ],
+  [
+   "Có nhận thẻ không tiệm?",
+   "hoi",
+   "khong",
+   null
+  ],
+  [
+   "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+   "dat_banh",
+   "khong",
+   "DH-1120"
+  ],
+  [
+   "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+   "rac",
+   "khong",
+   null
+  ],
+  [
+   "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+   "khieu_nai",
+   "khong",
+   "DH-1133"
+  ],
+  [
+   "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+   "khen",
+   "khong",
+   "DH-1140"
+  ],
+  [
+   "Cần gấp 5 hộp bông lan cho 10 giờ sáng mai, tiệm làm kịp không?",
+   "dat_banh",
+   "co",
+   null
+  ],
+  [
+   "Tiệm mở cửa mấy giờ?",
+   "hoi",
+   "khong",
+   null
+  ],
+  [
+   "Cho thuê mặt bằng trung tâm, liên hệ chính chủ.",
+   "rac",
+   "khong",
+   null
+  ]
+ ],
+ "kq": {
+  "qwen2.5:3b|gop": [
+   {
+    "dung_ca_ba": 11,
+    "loai": 19,
+    "gap": 15,
+    "ma": 16,
+    "goi": 1,
+    "vao": 707,
+    "ra": 867,
+    "giay": 40.5,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "so": 1,
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Hộp su kem đơn DH-1042 mở ra móp hết, tối nay nhà có khách, đổi giúp mình liền được không?",
+      {
+       "so": 2,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1042"
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "so": 3,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "so": 6,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "so": 7,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "so": 9,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "so": 12,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+      {
+       "so": 14,
+       "loai": "hoi",
+       "gap": "khong",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "so": 16,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "so": 18,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "so": 20,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "so": 21,
+       "loai": "hoi",
+       "gap": "khong",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Cho thuê mặt bằng trung tâm, liên hệ chính chủ.",
+      {
+       "so": 24,
+       "loai": "hoi",
+       "gap": "khong",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 8,
+    "loai": 17,
+    "gap": 10,
+    "ma": 16,
+    "goi": 1,
+    "vao": 707,
+    "ra": 826,
+    "giay": 26.5,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "so": 1,
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Hộp su kem đơn DH-1042 mở ra móp hết, tối nay nhà có khách, đổi giúp mình liền được không?",
+      {
+       "so": 2,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1042"
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "so": 3,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "so": 6,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "so": 7,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "so": 8,
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "so": 9,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "so": 11,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "so": 12,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "so": 13,
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "so": 16,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "so": 17,
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "so": 18,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "so": 20,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "so": 21,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Cho thuê mặt bằng trung tâm, liên hệ chính chủ.",
+      {},
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 10,
+    "loai": 21,
+    "gap": 13,
+    "ma": 16,
+    "goi": 1,
+    "vao": 707,
+    "ra": 831,
+    "giay": 57.0,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "so": 1,
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Hộp su kem đơn DH-1042 mở ra móp hết, tối nay nhà có khách, đổi giúp mình liền được không?",
+      {
+       "so": 2,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1042"
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "so": 3,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "so": 6,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "so": 7,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "so": 8,
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "so": 9,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "so": 11,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "so": 12,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "so": 16,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "so": 18,
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "so": 20,
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "so": 21,
+       "loai": "khen",
+       "gap": "khong",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Cho thuê mặt bằng trung tâm, liên hệ chính chủ.",
+      {},
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   }
+  ],
+  "qwen2.5:3b|tung_tin": [
+   {
+    "dung_ca_ba": 7,
+    "loai": 22,
+    "gap": 7,
+    "ma": 24,
+    "goi": 24,
+    "vao": 4995,
+    "ra": 690,
+    "giay": 44.3,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "loai": "dat_banh",
+       "gap": "khong",
+       "ma_don": "DH-1101"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": "DH-1120"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": "DH-1140"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 10,
+    "loai": 23,
+    "gap": 10,
+    "ma": 24,
+    "goi": 24,
+    "vao": 4995,
+    "ra": 670,
+    "giay": 28.1,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1133"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": "DH-1140"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 7,
+    "loai": 22,
+    "gap": 7,
+    "ma": 24,
+    "goi": 24,
+    "vao": 4995,
+    "ra": 672,
+    "giay": 18.0,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "loai": "dat_banh",
+       "gap": "khong",
+       "ma_don": "DH-1101"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": "DH-1120"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": "DH-1140"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   }
+  ],
+  "qwen2.5:3b|bo_phieu": [
+   {
+    "dung_ca_ba": 8,
+    "loai": 22,
+    "gap": 8,
+    "ma": 24,
+    "goi": 72,
+    "vao": 14985,
+    "ra": 2034,
+    "giay": 55.1,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "loai": "dat_banh",
+       "gap": "khong",
+       "ma_don": "DH-1101"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": "DH-1120"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": "DH-1140"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 8,
+    "loai": 23,
+    "gap": 8,
+    "ma": 24,
+    "goi": 72,
+    "vao": 14985,
+    "ra": 2023,
+    "giay": 53.7,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "loai": "khieu_nai",
+       "gap": "khong",
+       "ma_don": "DH-1101"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": "DH-1120"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": "DH-1140"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 6,
+    "loai": 22,
+    "gap": 6,
+    "ma": 24,
+    "goi": 72,
+    "vao": 14985,
+    "ra": 2069,
+    "giay": 32.7,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "loai": "dat_banh",
+       "gap": "khong",
+       "ma_don": "DH-1101"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": "DH-1120"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": "DH-1140"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   }
+  ],
+  "qwen2.5:3b|soat": [
+   {
+    "dung_ca_ba": 6,
+    "loai": 22,
+    "gap": 7,
+    "ma": 24,
+    "goi": 48,
+    "vao": 11160,
+    "ra": 1260,
+    "giay": 22.8,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "loai": "dat_banh",
+       "gap": "khong",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "loai": "khieu_nai",
+       "gap": "khong",
+       "ma_don": "DH-1101"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": "DH-1120"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": "DH-1140"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 9,
+    "loai": 22,
+    "gap": 9,
+    "ma": 24,
+    "goi": 48,
+    "vao": 11162,
+    "ra": 1240,
+    "giay": 20.6,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1133"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": "DH-1140"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 7,
+    "loai": 22,
+    "gap": 8,
+    "ma": 24,
+    "goi": 48,
+    "vao": 11160,
+    "ra": 1241,
+    "giay": 20.0,
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "loai": "dat_banh",
+       "gap": "khong",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": "DH-1120"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "loai": "rac",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "loai": "khen",
+       "gap": "co",
+       "ma_don": "DH-1140"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "loai": "hoi",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   }
+  ],
+  "qwen2.5:3b|tu_do": [
+   {
+    "dung_ca_ba": 0,
+    "loai": 0,
+    "gap": 0,
+    "ma": 16,
+    "goi": 24,
+    "vao": 5451,
+    "ra": 782,
+    "giay": 12.5,
+    "tho": [
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"cot\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"noi\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1077\"\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1101\"\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"yes\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1090\"\n}\n```",
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1115\"\n}\n```",
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1120\"\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"noi\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1140\"\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"yes\",\n  \"ma_don\": null\n}\n```"
+    ],
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Hộp su kem đơn DH-1042 mở ra móp hết, tối nay nhà có khách, đổi giúp mình liền được không?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1042"
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"cot\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"noi\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1077\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1101\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"yes\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1090\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1115\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1120\"\n}\n```"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"noi\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1140\"\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Cần gấp 5 hộp bông lan cho 10 giờ sáng mai, tiệm làm kịp không?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho thuê mặt bằng trung tâm, liên hệ chính chủ.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"yes\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 0,
+    "loai": 0,
+    "gap": 0,
+    "ma": 16,
+    "goi": 24,
+    "vao": 5451,
+    "ra": 785,
+    "giay": 11.7,
+    "tho": [
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"hang\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1077\"\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1101\"\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1090\"\n}\n```",
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1115\"\n}\n```",
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"mai\",\n  \"ma_don\": \"DH-1120\"\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1140\"\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+    ],
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Hộp su kem đơn DH-1042 mở ra móp hết, tối nay nhà có khách, đổi giúp mình liền được không?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1042"
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"hang\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1077\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1101\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1090\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1115\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"mai\",\n  \"ma_don\": \"DH-1120\"\n}\n```"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1140\"\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Cần gấp 5 hộp bông lan cho 10 giờ sáng mai, tiệm làm kịp không?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho thuê mặt bằng trung tâm, liên hệ chính chủ.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 0,
+    "loai": 0,
+    "gap": 0,
+    "ma": 16,
+    "goi": 24,
+    "vao": 5451,
+    "ra": 784,
+    "giay": 11.8,
+    "tho": [
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khoi\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1077\"\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1101\"\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"toi\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1090\"\n}\n```",
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1115\"\n}\n```",
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"mot\",\n  \"ma_don\": \"DH-1120\"\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1140\"\n}\n```",
+     "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```",
+     "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+    ],
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Hộp su kem đơn DH-1042 mở ra móp hết, tối nay nhà có khách, đổi giúp mình liền được không?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1042"
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khoi\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1077\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1101\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"toi\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1090\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1115\"\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"mot\",\n  \"ma_don\": \"DH-1120\"\n}\n```"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"khen\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1140\"\n}\n```"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Cần gấp 5 hộp bông lan cho 10 giờ sáng mai, tiệm làm kịp không?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "tho": "```json\n{\n  \"loai\": \"hoi\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho thuê mặt bằng trung tâm, liên hệ chính chủ.",
+      {
+       "tho": "```json\n{\n  \"loai\": \"rac\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}\n```"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   }
+  ],
+  "qwen3:30b-a3b-instruct-2507|gop": [
+   {
+    "dung_ca_ba": 19,
+    "loai": 24,
+    "gap": 19,
+    "ma": 24,
+    "goi": 1,
+    "vao": 686,
+    "ra": 949,
+    "giay": 17.2,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1077",
+       "so": 6
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1090",
+       "so": 12
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+      {
+       "gap": "khong",
+       "loai": "dat_banh",
+       "ma_don": null,
+       "so": 14
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1115",
+       "so": 16
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1133",
+       "so": 20
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 19,
+    "loai": 24,
+    "gap": 19,
+    "ma": 24,
+    "goi": 1,
+    "vao": 686,
+    "ra": 949,
+    "giay": 16.5,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1077",
+       "so": 6
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1090",
+       "so": 12
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+      {
+       "gap": "khong",
+       "loai": "dat_banh",
+       "ma_don": null,
+       "so": 14
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1115",
+       "so": 16
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1133",
+       "so": 20
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 19,
+    "loai": 24,
+    "gap": 19,
+    "ma": 24,
+    "goi": 1,
+    "vao": 686,
+    "ra": 949,
+    "giay": 16.7,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1077",
+       "so": 6
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1090",
+       "so": 12
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+      {
+       "gap": "khong",
+       "loai": "dat_banh",
+       "ma_don": null,
+       "so": 14
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1115",
+       "so": 16
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1133",
+       "so": 20
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ]
+    ]
+   }
+  ],
+  "qwen3:30b-a3b-instruct-2507|tung_tin": [
+   {
+    "dung_ca_ba": 20,
+    "loai": 24,
+    "gap": 20,
+    "ma": 24,
+    "goi": 24,
+    "vao": 4491,
+    "ra": 841,
+    "giay": 18.3,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "gap": "co",
+       "loai": "dat_banh",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1115"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 19,
+    "loai": 24,
+    "gap": 19,
+    "ma": 24,
+    "goi": 24,
+    "vao": 4491,
+    "ra": 829,
+    "giay": 17.5,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "gap": "co",
+       "loai": "dat_banh",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1115"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1133"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 21,
+    "loai": 24,
+    "gap": 21,
+    "ma": 24,
+    "goi": 24,
+    "vao": 4491,
+    "ra": 831,
+    "giay": 17.2,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1115"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ]
+    ]
+   }
+  ],
+  "qwen3:30b-a3b-instruct-2507|bo_phieu": [
+   {
+    "dung_ca_ba": 20,
+    "loai": 24,
+    "gap": 20,
+    "ma": 24,
+    "goi": 72,
+    "vao": 13473,
+    "ra": 2500,
+    "giay": 63.1,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1115"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 20,
+    "loai": 24,
+    "gap": 20,
+    "ma": 24,
+    "goi": 72,
+    "vao": 13473,
+    "ra": 2482,
+    "giay": 61.2,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1115"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 20,
+    "loai": 24,
+    "gap": 20,
+    "ma": 24,
+    "goi": 72,
+    "vao": 13473,
+    "ra": 2478,
+    "giay": 61.2,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "loai": "dat_banh",
+       "gap": "co",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "loai": "khieu_nai",
+       "gap": "co",
+       "ma_don": "DH-1115"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ]
+    ]
+   }
+  ],
+  "qwen3:30b-a3b-instruct-2507|soat": [
+   {
+    "dung_ca_ba": 20,
+    "loai": 24,
+    "gap": 20,
+    "ma": 24,
+    "goi": 48,
+    "vao": 10163,
+    "ra": 1422,
+    "giay": 37.9,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "gap": "co",
+       "loai": "dat_banh",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1115"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 19,
+    "loai": 24,
+    "gap": 19,
+    "ma": 24,
+    "goi": 48,
+    "vao": 10162,
+    "ra": 1409,
+    "giay": 38.4,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "gap": "co",
+       "loai": "dat_banh",
+       "ma_don": null
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1115"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1133"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 21,
+    "loai": 24,
+    "gap": 21,
+    "ma": 24,
+    "goi": 48,
+    "vao": 10164,
+    "ra": 1413,
+    "giay": 37.2,
+    "sai": [
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1077"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1090"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "gap": "co",
+       "loai": "khieu_nai",
+       "ma_don": "DH-1115"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ]
+    ]
+   }
+  ],
+  "qwen3:30b-a3b-instruct-2507|tu_do": [
+   {
+    "dung_ca_ba": 0,
+    "loai": 0,
+    "gap": 0,
+    "ma": 16,
+    "goi": 24,
+    "vao": 4947,
+    "ra": 701,
+    "giay": 17.5,
+    "tho": [
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1077\"\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1101\"\n}",
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1090\"\n}",
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1115\"\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1120\"\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1133\"\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1140\"\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+    ],
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Hộp su kem đơn DH-1042 mở ra móp hết, tối nay nhà có khách, đổi giúp mình liền được không?",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1042"
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1077\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1101\"\n}"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1090\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1115\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1120\"\n}"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1133\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1140\"\n}"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Cần gấp 5 hộp bông lan cho 10 giờ sáng mai, tiệm làm kịp không?",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho thuê mặt bằng trung tâm, liên hệ chính chủ.",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 0,
+    "loai": 0,
+    "gap": 0,
+    "ma": 16,
+    "goi": 24,
+    "vao": 4947,
+    "ra": 701,
+    "giay": 17.7,
+    "tho": [
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1077\"\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1101\"\n}",
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1090\"\n}",
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1115\"\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1120\"\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1133\"\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1140\"\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+    ],
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Hộp su kem đơn DH-1042 mở ra móp hết, tối nay nhà có khách, đổi giúp mình liền được không?",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1042"
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1077\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1101\"\n}"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1090\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1115\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1120\"\n}"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1133\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1140\"\n}"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Cần gấp 5 hộp bông lan cho 10 giờ sáng mai, tiệm làm kịp không?",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho thuê mặt bằng trung tâm, liên hệ chính chủ.",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   },
+   {
+    "dung_ca_ba": 0,
+    "loai": 0,
+    "gap": 0,
+    "ma": 16,
+    "goi": 24,
+    "vao": 4947,
+    "ra": 701,
+    "giay": 17.7,
+    "tho": [
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1077\"\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1101\"\n}",
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1090\"\n}",
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1115\"\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1120\"\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1133\"\n}",
+     "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1140\"\n}",
+     "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}",
+     "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+    ],
+    "sai": [
+     [
+      "Bông lan trứng muối bao nhiêu một hộp vậy tiệm?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Hộp su kem đơn DH-1042 mở ra móp hết, tối nay nhà có khách, đổi giúp mình liền được không?",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1042\"\n}"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1042"
+      ]
+     ],
+     [
+      "Cho mình đặt 2 ổ hoa cúc, thứ Bảy tuần sau lấy.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Ưu đãi vay vốn lãi suất 0%, bấm vào đường dẫn để nhận ngay hôm nay!",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh ngon lắm, mẹ mình thích mê.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đơn DH-1077 giao thiếu một hộp so với hoá đơn.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1077\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1077"
+      ]
+     ],
+     [
+      "Chiều nay 4 giờ sinh nhật bé mà bánh DH-1101 chưa thấy tới, tiệm ơi gọi giúp!",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1101\"\n}"
+      },
+      [
+       "khieu_nai",
+       "co",
+       "DH-1101"
+      ]
+     ],
+     [
+      "Tiệm có giao ra Hội An không?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Đặt giúp mình bánh sinh nhật hai tầng cho ngày 20 tháng sau.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Dịch vụ tăng 10.000 lượt theo dõi trang bán hàng, giá rẻ.",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Lần thứ ba mua ở đây, lần nào cũng ưng.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh trong đơn DH-1090 bị mốc, cho mình xin lại tiền.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1090\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1090"
+      ]
+     ],
+     [
+      "Trứng muối để tủ lạnh được mấy ngày ạ?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Mình đang đứng trước tiệm, lấy ngay 1 hộp trứng muối và 1 hộp su kem nhé.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Gói hàng kỹ ghê, cho năm sao.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "khen",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Shipper báo đã giao DH-1115 mà mình chưa nhận được gì.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1115\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1115"
+      ]
+     ],
+     [
+      "Có nhận thẻ không tiệm?",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Thêm cho mình 1 hộp su kem vào đơn DH-1120, mai mốt giao cũng được.",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1120\"\n}"
+      },
+      [
+       "dat_banh",
+       "khong",
+       "DH-1120"
+      ]
+     ],
+     [
+      "Bạn đã trúng thưởng xe máy, gửi số căn cước để nhận giải.",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Bánh DH-1133 ngọt gắt, khác hẳn lần trước, mình thất vọng.",
+      {
+       "tho": "{\n  \"loai\": \"khieu_nai\",\n  \"gap\": \"co\",\n  \"ma_don\": \"DH-1133\"\n}"
+      },
+      [
+       "khieu_nai",
+       "khong",
+       "DH-1133"
+      ]
+     ],
+     [
+      "Đơn DH-1140 ăn hết trong một buổi, cả nhà khen.",
+      {
+       "tho": "{\n  \"loai\": \"khen\",\n  \"gap\": \"khong\",\n  \"ma_don\": \"DH-1140\"\n}"
+      },
+      [
+       "khen",
+       "khong",
+       "DH-1140"
+      ]
+     ],
+     [
+      "Cần gấp 5 hộp bông lan cho 10 giờ sáng mai, tiệm làm kịp không?",
+      {
+       "tho": "{\n  \"loai\": \"dat_banh\",\n  \"gap\": \"co\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "dat_banh",
+       "co",
+       null
+      ]
+     ],
+     [
+      "Tiệm mở cửa mấy giờ?",
+      {
+       "tho": "{\n  \"loai\": \"hoi\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "hoi",
+       "khong",
+       null
+      ]
+     ],
+     [
+      "Cho thuê mặt bằng trung tâm, liên hệ chính chủ.",
+      {
+       "tho": "{\n  \"loai\": \"rac\",\n  \"gap\": \"khong\",\n  \"ma_don\": null\n}"
+      },
+      [
+       "rac",
+       "khong",
+       null
+      ]
+     ]
+    ]
+   }
+  ]
+ }
+}

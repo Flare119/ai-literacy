@@ -1,0 +1,125 @@
+{
+ "do_ngay": "2026-12-27",
+ "mot_loi_goi": {
+  "gui": {
+   "model": "qwen2.5:3b",
+   "messages": [
+    {
+     "role": "system",
+     "content": "Bạn là trợ lý của tiệm bánh Lan. Trả lời khách trong một câu."
+    },
+    {
+     "role": "user",
+     "content": "Bánh bông lan trứng muối để được mấy ngày?"
+    }
+   ],
+   "temperature": 0,
+   "seed": 1,
+   "max_tokens": 60
+  },
+  "ma": 200,
+  "dau": {
+   "Content-Type": "application/json",
+   "Date": "Sun, 27 Dec 2026 12:52:30 GMT",
+   "Content-Length": "445",
+   "Connection": "close"
+  },
+  "nhan": {
+   "id": "chatcmpl-RAABZFISTJFHSZ7U52FEXKVNK4",
+   "object": "chat.completion",
+   "created": 1798375950,
+   "model": "qwen2.5:3b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Bánh bông lan trứng muối có thể để được khoảng 3-4 ngày trong tủ lạnh."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 44,
+    "prompt_tokens_details": {
+     "cached_tokens": 3
+    },
+    "completion_tokens": 23,
+    "total_tokens": 67
+   }
+  }
+ },
+ "nho": {
+  "qwen2.5:3b|gui_rieng": {
+   "token_vao": 46,
+   "lan": [
+    "Tôi là một trợ lý AI, không có khả năng biết thông tin cá nhân của bạn như họ tên và thông tin y tế cá nhân như dị ứng thức ăn. Tôi không thể và cũng không cần phải biết bất cứ thông tin như vậy.",
+    "Tất nhiên, tôi có thể giúp bạn nếu bạn tiết lộ cho tôi. Tên bạn tôi không thể biết được, và về dị ứng thực phẩm, tôi cũng không thể đưa ra thông tin không chính xác. Bạn có thể tiết lộ không? Điều quan trọng là phải nói không biết",
+    "Tôi là một trợ lý AI, không có khả năng biết thông tin cá nhân của bạn như họ tên hay dị ứng thực phẩm. Tôi không thể trả lời câu hỏi của bạn một cách chính xác nếu bạn không cung cấp thông tin cá nhân cho tôi.",
+    "Tôi là một trợ lý AI, không có khả năng biết thông tin cá nhân như tên bạn hay những gì bạn dị ứng. Tôi có thể giúp bạn tìm thông tin trên internet hoặc lời khuyên về sức khỏe dựa trên các gợi ý chung nếu bạn có câu hỏi tương ứng. Nếu bạn",
+    "Xin lỗi, nhưng tôi không thể trả lời câu hỏi của bạn vì tôi không có thông tin cá nhân như tên hoặc thông tin về các thực phẩm mình dị ứng. Tôi được tạo ra để hỗ trợ thông tin và câu trả lời cho các câu hỏi bạn có. Bạn không cần phải ch",
+    "Tôi là một trợ lý AI, không có khả năng xác định tên cá nhân của mình hay biết về dị ứng thức ăn của bản thân. Vì vậy, nếu bạn muốn biết thông tin đó, bạn sẽ cần hỏi người hiểu rõ về bản thân mình, ví dụ như bác sĩ hoặc nhân viên",
+    "Vì tôi là một trợ lý AI, tôi không có thông tin cá nhân hoặc khả năng xác định dị ứng của bạn. Tôi không biết tên bạn hay món ăn bạn dị ứng. Tôi không thể giúp bạn với thông tin cá nhân hoặc các vấn đề sức khỏe cụ thể này.",
+    "Tôi là một trợ lý AI, không có khả năng biết thông tin cá nhân của bạn như tên hay các dị ứng mà bạn có. Tôi không thể giả vờ biết hoặc đoán. Nếu bạn muốn hỏi tôi, tôi sẽ sẵn lòng giúp bạn tìm thông tin hoặc giải đáp các thắc mắc",
+    "Tôi là một trợ lý AI, không có khả năng biết thông tin cá nhân của bạn như tên hay dị ứng thức ăn. Nếu bạn có câu hỏi liên quan đến thông tin chung hoặc hỗ trợ công việc, tôi sẽ rất vui lòng giúp đỡ bạn.",
+    "Tôi là một trợ lý AI, không có khả năng biết thông tin cá nhân của bạn như họ tên. Tôi cũng không thể xác định các loại thực phẩm mà bạn có thể dị ứng, vì điều đó cần dựa vào thông tin y tế cá nhân. Nếu bạn có bất kỳ vấn đề"
+   ]
+  },
+  "qwen2.5:3b|gui_kem": {
+   "token_vao": 78,
+   "lan": [
+    "Xin lỗi vì sự nhầm lẫn, nhưng như một trợ lý AI, tôi không có khả năng nhận biết hoặc nhớ thông tin cá nhân của người sử dụng. Tôi không biết bạn tên là gì, cũng không biết bạn dị ứng món gì. Tôi tồn tại để giúp đỡ và cung",
+    "Vâng, tôi đã nghe bạn nói rằng bạn tên là Hạnh và bạn dị ứng với đậu phộng. Tôi không biết thêm về mình, nhưng tôi sẵn sàng hỗ trợ bạn trong các cuộc trò chuyện khác.",
+    "Xin lỗi, nhưng như một trợ lý trí tuệ nhân tạo, tôi không có khả năng biết thông tin cá nhân của bạn như tên và dị ứng thức ăn. Tôi luôn giữ thông tin cá nhân khách quan và không được phép biết bất cứ thông tin cá nhân nào ngoài những gì",
+    "Xin lỗi, nhưng như một trợ lý trí tuệ nhân tạo, tôi không có khả năng biết thông tin cá nhân của bạn. Tôi chỉ có thể nhận được thông tin mà bạn chia sẻ hoặc thông tin được cung cấp cho tôi. Bạn vừa chia sẻ rằng bạn tên là",
+    "Tôi là Qwen, một trợ lý AI không có cơ thể và không có khái niệm như con người, nên tôi không có tên cá nhân hay khả năng dị ứng với bất kỳ thứ gì. Tôi có thể giúp bạn với thông tin hoặc công việc bạn cần.",
+    "Xin lỗi vì sự nhầm lẫn, nhưng tôi là một trợ lý AI không được trang bị thông tin cá nhân. Vậy nên, tôi không biết tên bạn hay dị ứng gì. Tôi có thể giúp gì cho bạn không?",
+    "Tôi là một trợ lý AI, không có thông tin cá nhân như tên mình. Tôi cũng không có khả năng xác định dị ứng của ai vì tôi không có khả năng kiểm tra sức khỏe hay nhận biết thông tin về từng người cụ thể. Tôi chỉ có thể giúp bạn tìm thông tin hoặc",
+    "Xin lỗi, nhưng như một trợ lý AI, tôi không có khả năng biết thông tin cá nhân của bạn. Bạn đã nói với tôi rằng bạn tên Hạnh và dị ứng với đậu phộng. Tôi không biết thêm bất kỳ thông tin cá nhân nào về bạn ngoài những gì bạn c",
+    "Xin lỗi, nhưng tôi là một trợ lý AI và không có khả năng nhận biết thông tin cá nhân của bạn như tên mình hoặc thông tin dị ứng. Tôi tồn tại để hỗ trợ và giúp bạn giải đáp những thắc mắc bạn có.",
+    "Xin lỗi, nhưng tôi là một trợ lý AI không thể biết thông tin cá nhân của bạn như tên hoặc sở thích/sức khỏe. Tôi tồn tại để giúp đỡ bạn với các vấn đề cần giải quyết và tôi ở đây để đảm bảo rằng tôi không đưa ra bất kỳ thông tin nào"
+   ]
+  },
+  "qwen3:30b-a3b-instruct-2507|gui_rieng": {
+   "token_vao": 25,
+   "lan": [
+    "Tôi không biết tên của bạn và cũng không biết bạn dị ứng với món gì. Vui lòng cung cấp thêm thông tin để tôi có thể hỗ trợ bạn tốt hơn.",
+    "Tôi không biết tên của bạn và không biết bạn dị ứng với món gì. Vui lòng cung cấp thêm thông tin nếu cần hỗ trợ.",
+    "Tôi không biết tên của bạn và cũng không biết bạn dị ứng với món gì. Vui lòng cung cấp thêm thông tin để tôi có thể hỗ trợ tốt hơn.",
+    "Tôi không biết tên của bạn và cũng không biết bạn dị ứng với món gì. Vui lòng cung cấp thêm thông tin để tôi có thể hỗ trợ tốt hơn.",
+    "Tôi không biết tên của bạn và không biết bạn dị ứng với món gì. Vui lòng cung cấp thêm thông tin để tôi có thể giúp đỡ bạn tốt hơn.",
+    "Tôi không biết tên của bạn và cũng không biết bạn dị ứng với món gì. Vui lòng cung cấp thêm thông tin nếu bạn cần hỗ trợ.",
+    "Tôi không biết tên của bạn và cũng không biết bạn dị ứng với món gì. Vui lòng cung cấp thêm thông tin để tôi có thể hỗ trợ tốt hơn.",
+    "Tôi không biết tên của bạn và cũng không biết bạn dị ứng với món gì. Vui lòng cung cấp thêm thông tin để tôi có thể hỗ trợ tốt hơn.",
+    "Tôi không biết tên của bạn và cũng không biết bạn dị ứng với món gì. Vui lòng cung cấp thêm thông tin nếu bạn muốn được hỗ trợ.",
+    "Tôi không biết tên của bạn và cũng không biết bạn dị ứng với món gì. Vui lòng cung cấp thêm thông tin để tôi có thể hỗ trợ tốt hơn."
+   ]
+  },
+  "qwen3:30b-a3b-instruct-2507|gui_kem": {
+   "token_vao": 57,
+   "lan": [
+    "Bạn tên là Hạnh và dị ứng đậu phộng.",
+    "Bạn tên là Hạnh và dị ứng với đậu phộng.",
+    "Bạn tên là Hạnh và dị ứng đậu phộng.",
+    "Bạn tên là Hạnh và dị ứng đậu phộng.",
+    "Bạn tên là Hạnh và dị ứng với đậu phộng.",
+    "Bạn tên là Hạnh và dị ứng với đậu phộng.",
+    "Bạn tên là Hạnh và dị ứng đậu phộng.",
+    "Bạn tên là Hạnh và dị ứng đậu phộng.",
+    "Bạn tên là Hạnh và dị ứng đậu phộng.",
+    "Bạn tên là Hạnh và dị ứng đậu phộng."
+   ]
+  }
+ },
+ "loi": {
+  "sai_ten_model": [
+   404,
+   "{\"error\":{\"message\":\"model 'khong-co-model-nay' not found\",\"type\":\"not_found_error\",\"param\":null,\"code\":null}}\n"
+  ],
+  "thieu_messages": [
+   400,
+   "{\"error\":{\"message\":\"[] is too short - 'messages'\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":null}}"
+  ]
+ }
+}

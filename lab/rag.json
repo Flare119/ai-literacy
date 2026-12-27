@@ -1,0 +1,5794 @@
+{
+ "do_ngay": "2026-12-27",
+ "so_doan": 16,
+ "tim": {
+  "bm25": {
+   "R@1": 0.75,
+   "R@3": 0.85,
+   "R@5": 0.9,
+   "MRR": 0.816,
+   "vi_tri": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    14,
+    2,
+    1,
+    1,
+    4,
+    1,
+    6,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "bge-m3": {
+   "R@1": 0.9,
+   "R@3": 1.0,
+   "R@5": 1.0,
+   "MRR": 0.95,
+   "vi_tri": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "tron_rrf": {
+   "R@1": 0.85,
+   "R@3": 0.95,
+   "R@5": 0.95,
+   "MRR": 0.908,
+   "vi_tri": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    6,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "cham_lai": {
+   "R@1": 0.85,
+   "R@3": 0.95,
+   "R@5": 0.95,
+   "MRR": 0.9,
+   "vi_tri": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    6,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "cat": {
+  "60/0": {
+   "so_manh": 26,
+   "R@1": 0.65,
+   "R@3": 0.95
+  },
+  "60/12": {
+   "so_manh": 33,
+   "R@1": 0.7,
+   "R@3": 0.85
+  },
+  "120/0": {
+   "so_manh": 13,
+   "R@1": 0.75,
+   "R@3": 0.95
+  },
+  "120/24": {
+   "so_manh": 17,
+   "R@1": 0.75,
+   "R@3": 1.0
+  },
+  "240/0": {
+   "so_manh": 7,
+   "R@1": 0.8,
+   "R@3": 1.0
+  },
+  "240/48": {
+   "so_manh": 9,
+   "R@1": 0.75,
+   "R@3": 0.95
+  },
+  "480/0": {
+   "so_manh": 4,
+   "R@1": 0.8,
+   "R@3": 1.0
+  },
+  "480/96": {
+   "so_manh": 5,
+   "R@1": 0.8,
+   "R@3": 0.9
+  },
+  "960/0": {
+   "so_manh": 2,
+   "R@1": 0.75,
+   "R@3": 1.0
+  },
+  "960/192": {
+   "so_manh": 3,
+   "R@1": 0.6,
+   "R@3": 1.0
+  }
+ },
+ "diem_vi_du": {
+  "Đặt bánh sinh nhật phải báo trước mấy ngày?": [
+   [
+    "Bánh sinh nhật",
+    0.722
+   ],
+   [
+    "Bánh hỏng",
+    0.596
+   ],
+   [
+    "Hoá đơn",
+    0.567
+   ],
+   [
+    "Bảo quản su kem",
+    0.511
+   ],
+   [
+    "Giờ mở cửa",
+    0.508
+   ],
+   [
+    "Khách quen",
+    0.485
+   ],
+   [
+    "Giao đi tỉnh",
+    0.48
+   ],
+   [
+    "Giao hàng",
+    0.472
+   ],
+   [
+    "Giá bánh",
+    0.471
+   ],
+   [
+    "Dị ứng",
+    0.467
+   ],
+   [
+    "Huỷ đơn",
+    0.453
+   ],
+   [
+    "Bảo quản bông lan",
+    0.433
+   ],
+   [
+    "Thanh toán",
+    0.431
+   ],
+   [
+    "Giao thiếu",
+    0.427
+   ],
+   [
+    "Phiếu BM-07",
+    0.382
+   ],
+   [
+    "Phiếu BM-04",
+    0.369
+   ]
+  ],
+  "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?": [
+   [
+    "Bánh sinh nhật",
+    0.68
+   ],
+   [
+    "Bánh hỏng",
+    0.578
+   ],
+   [
+    "Hoá đơn",
+    0.52
+   ],
+   [
+    "Giờ mở cửa",
+    0.477
+   ],
+   [
+    "Bảo quản su kem",
+    0.469
+   ],
+   [
+    "Giao đi tỉnh",
+    0.467
+   ],
+   [
+    "Giá bánh",
+    0.459
+   ],
+   [
+    "Khách quen",
+    0.446
+   ],
+   [
+    "Dị ứng",
+    0.437
+   ],
+   [
+    "Huỷ đơn",
+    0.436
+   ],
+   [
+    "Giao thiếu",
+    0.432
+   ],
+   [
+    "Bảo quản bông lan",
+    0.424
+   ],
+   [
+    "Giao hàng",
+    0.417
+   ],
+   [
+    "Thanh toán",
+    0.407
+   ],
+   [
+    "Phiếu BM-07",
+    0.393
+   ],
+   [
+    "Phiếu BM-04",
+    0.366
+   ]
+  ],
+  "Bánh bông lan trứng muối để được mấy ngày?": [
+   [
+    "Bảo quản bông lan",
+    0.759
+   ],
+   [
+    "Bảo quản su kem",
+    0.584
+   ],
+   [
+    "Giá bánh",
+    0.561
+   ],
+   [
+    "Bánh hỏng",
+    0.504
+   ],
+   [
+    "Bánh sinh nhật",
+    0.497
+   ],
+   [
+    "Hoá đơn",
+    0.432
+   ],
+   [
+    "Giờ mở cửa",
+    0.431
+   ],
+   [
+    "Giao đi tỉnh",
+    0.409
+   ],
+   [
+    "Dị ứng",
+    0.409
+   ],
+   [
+    "Huỷ đơn",
+    0.394
+   ],
+   [
+    "Giao hàng",
+    0.37
+   ],
+   [
+    "Khách quen",
+    0.364
+   ],
+   [
+    "Phiếu BM-07",
+    0.34
+   ],
+   [
+    "Giao thiếu",
+    0.321
+   ],
+   [
+    "Thanh toán",
+    0.309
+   ],
+   [
+    "Phiếu BM-04",
+    0.285
+   ]
+  ],
+  "Mua su kem hôm nay để mai ăn được không?": [
+   [
+    "Bảo quản su kem",
+    0.673
+   ],
+   [
+    "Giao đi tỉnh",
+    0.532
+   ],
+   [
+    "Bánh hỏng",
+    0.515
+   ],
+   [
+    "Khách quen",
+    0.509
+   ],
+   [
+    "Giá bánh",
+    0.492
+   ],
+   [
+    "Hoá đơn",
+    0.49
+   ],
+   [
+    "Giờ mở cửa",
+    0.481
+   ],
+   [
+    "Dị ứng",
+    0.478
+   ],
+   [
+    "Giao hàng",
+    0.47
+   ],
+   [
+    "Thanh toán",
+    0.465
+   ],
+   [
+    "Giao thiếu",
+    0.448
+   ],
+   [
+    "Huỷ đơn",
+    0.444
+   ],
+   [
+    "Bảo quản bông lan",
+    0.444
+   ],
+   [
+    "Bánh sinh nhật",
+    0.443
+   ],
+   [
+    "Phiếu BM-07",
+    0.395
+   ],
+   [
+    "Phiếu BM-04",
+    0.388
+   ]
+  ],
+  "Một hộp trứng muối nhiêu tiền?": [
+   [
+    "Giá bánh",
+    0.665
+   ],
+   [
+    "Bảo quản bông lan",
+    0.439
+   ],
+   [
+    "Khách quen",
+    0.421
+   ],
+   [
+    "Giao hàng",
+    0.412
+   ],
+   [
+    "Bánh sinh nhật",
+    0.382
+   ],
+   [
+    "Bánh hỏng",
+    0.382
+   ],
+   [
+    "Hoá đơn",
+    0.38
+   ],
+   [
+    "Giờ mở cửa",
+    0.368
+   ],
+   [
+    "Thanh toán",
+    0.368
+   ],
+   [
+    "Bảo quản su kem",
+    0.36
+   ],
+   [
+    "Giao thiếu",
+    0.36
+   ],
+   [
+    "Huỷ đơn",
+    0.348
+   ],
+   [
+    "Phiếu BM-07",
+    0.343
+   ],
+   [
+    "Giao đi tỉnh",
+    0.339
+   ],
+   [
+    "Dị ứng",
+    0.323
+   ],
+   [
+    "Phiếu BM-04",
+    0.303
+   ]
+  ],
+  "Nhà ở Hội An thì tiệm có mang bánh kem tới không?": [
+   [
+    "Giao đi tỉnh",
+    0.577
+   ],
+   [
+    "Dị ứng",
+    0.511
+   ],
+   [
+    "Giao hàng",
+    0.504
+   ],
+   [
+    "Bánh hỏng",
+    0.479
+   ],
+   [
+    "Giá bánh",
+    0.473
+   ],
+   [
+    "Bảo quản su kem",
+    0.465
+   ],
+   [
+    "Hoá đơn",
+    0.46
+   ],
+   [
+    "Bánh sinh nhật",
+    0.445
+   ],
+   [
+    "Giờ mở cửa",
+    0.439
+   ],
+   [
+    "Giao thiếu",
+    0.436
+   ],
+   [
+    "Thanh toán",
+    0.416
+   ],
+   [
+    "Khách quen",
+    0.397
+   ],
+   [
+    "Bảo quản bông lan",
+    0.35
+   ],
+   [
+    "Phiếu BM-07",
+    0.348
+   ],
+   [
+    "Huỷ đơn",
+    0.344
+   ],
+   [
+    "Phiếu BM-04",
+    0.324
+   ]
+  ],
+  "Mua 450 nghìn thì có mất tiền ship không?": [
+   [
+    "Giao hàng",
+    0.584
+   ],
+   [
+    "Giao thiếu",
+    0.525
+   ],
+   [
+    "Huỷ đơn",
+    0.52
+   ],
+   [
+    "Khách quen",
+    0.502
+   ],
+   [
+    "Hoá đơn",
+    0.486
+   ],
+   [
+    "Thanh toán",
+    0.481
+   ],
+   [
+    "Giao đi tỉnh",
+    0.46
+   ],
+   [
+    "Giá bánh",
+    0.454
+   ],
+   [
+    "Bánh hỏng",
+    0.443
+   ],
+   [
+    "Bánh sinh nhật",
+    0.44
+   ],
+   [
+    "Giờ mở cửa",
+    0.437
+   ],
+   [
+    "Phiếu BM-07",
+    0.422
+   ],
+   [
+    "Phiếu BM-04",
+    0.381
+   ],
+   [
+    "Bảo quản su kem",
+    0.365
+   ],
+   [
+    "Dị ứng",
+    0.353
+   ],
+   [
+    "Bảo quản bông lan",
+    0.332
+   ]
+  ],
+  "9 giờ tối còn đi giao không?": [
+   [
+    "Giao hàng",
+    0.598
+   ],
+   [
+    "Giao đi tỉnh",
+    0.523
+   ],
+   [
+    "Giờ mở cửa",
+    0.521
+   ],
+   [
+    "Giao thiếu",
+    0.511
+   ],
+   [
+    "Hoá đơn",
+    0.489
+   ],
+   [
+    "Huỷ đơn",
+    0.479
+   ],
+   [
+    "Bánh hỏng",
+    0.479
+   ],
+   [
+    "Thanh toán",
+    0.474
+   ],
+   [
+    "Khách quen",
+    0.437
+   ],
+   [
+    "Bánh sinh nhật",
+    0.419
+   ],
+   [
+    "Phiếu BM-07",
+    0.377
+   ],
+   [
+    "Bảo quản su kem",
+    0.365
+   ],
+   [
+    "Dị ứng",
+    0.355
+   ],
+   [
+    "Bảo quản bông lan",
+    0.333
+   ],
+   [
+    "Giá bánh",
+    0.329
+   ],
+   [
+    "Phiếu BM-04",
+    0.309
+   ]
+  ],
+  "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?": [
+   [
+    "Bánh hỏng",
+    0.633
+   ],
+   [
+    "Bảo quản su kem",
+    0.488
+   ],
+   [
+    "Giao đi tỉnh",
+    0.485
+   ],
+   [
+    "Dị ứng",
+    0.483
+   ],
+   [
+    "Giao thiếu",
+    0.476
+   ],
+   [
+    "Huỷ đơn",
+    0.469
+   ],
+   [
+    "Hoá đơn",
+    0.46
+   ],
+   [
+    "Phiếu BM-07",
+    0.447
+   ],
+   [
+    "Bánh sinh nhật",
+    0.445
+   ],
+   [
+    "Giá bánh",
+    0.438
+   ],
+   [
+    "Thanh toán",
+    0.423
+   ],
+   [
+    "Bảo quản bông lan",
+    0.414
+   ],
+   [
+    "Giờ mở cửa",
+    0.405
+   ],
+   [
+    "Phiếu BM-04",
+    0.396
+   ],
+   [
+    "Khách quen",
+    0.369
+   ],
+   [
+    "Giao hàng",
+    0.351
+   ]
+  ],
+  "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?": [
+   [
+    "Bánh hỏng",
+    0.71
+   ],
+   [
+    "Hoá đơn",
+    0.579
+   ],
+   [
+    "Huỷ đơn",
+    0.573
+   ],
+   [
+    "Giao thiếu",
+    0.572
+   ],
+   [
+    "Giao đi tỉnh",
+    0.571
+   ],
+   [
+    "Bánh sinh nhật",
+    0.564
+   ],
+   [
+    "Bảo quản su kem",
+    0.545
+   ],
+   [
+    "Giao hàng",
+    0.518
+   ],
+   [
+    "Giờ mở cửa",
+    0.474
+   ],
+   [
+    "Thanh toán",
+    0.472
+   ],
+   [
+    "Giá bánh",
+    0.464
+   ],
+   [
+    "Dị ứng",
+    0.462
+   ],
+   [
+    "Bảo quản bông lan",
+    0.46
+   ],
+   [
+    "Khách quen",
+    0.449
+   ],
+   [
+    "Phiếu BM-07",
+    0.43
+   ],
+   [
+    "Phiếu BM-04",
+    0.384
+   ]
+  ],
+  "Đặt ba hộp mà nhận có hai, tiệm tính sao?": [
+   [
+    "Hoá đơn",
+    0.594
+   ],
+   [
+    "Giao thiếu",
+    0.594
+   ],
+   [
+    "Thanh toán",
+    0.577
+   ],
+   [
+    "Khách quen",
+    0.557
+   ],
+   [
+    "Giao hàng",
+    0.547
+   ],
+   [
+    "Bánh hỏng",
+    0.533
+   ],
+   [
+    "Bánh sinh nhật",
+    0.503
+   ],
+   [
+    "Giờ mở cửa",
+    0.501
+   ],
+   [
+    "Huỷ đơn",
+    0.497
+   ],
+   [
+    "Giá bánh",
+    0.468
+   ],
+   [
+    "Giao đi tỉnh",
+    0.451
+   ],
+   [
+    "Dị ứng",
+    0.43
+   ],
+   [
+    "Phiếu BM-07",
+    0.422
+   ],
+   [
+    "Bảo quản su kem",
+    0.415
+   ],
+   [
+    "Phiếu BM-04",
+    0.398
+   ],
+   [
+    "Bảo quản bông lan",
+    0.372
+   ]
+  ],
+  "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?": [
+   [
+    "Bánh hỏng",
+    0.644
+   ],
+   [
+    "Huỷ đơn",
+    0.624
+   ],
+   [
+    "Giao thiếu",
+    0.616
+   ],
+   [
+    "Hoá đơn",
+    0.582
+   ],
+   [
+    "Giao đi tỉnh",
+    0.575
+   ],
+   [
+    "Thanh toán",
+    0.568
+   ],
+   [
+    "Khách quen",
+    0.557
+   ],
+   [
+    "Bánh sinh nhật",
+    0.55
+   ],
+   [
+    "Bảo quản su kem",
+    0.523
+   ],
+   [
+    "Giao hàng",
+    0.521
+   ],
+   [
+    "Dị ứng",
+    0.518
+   ],
+   [
+    "Giờ mở cửa",
+    0.5
+   ],
+   [
+    "Giá bánh",
+    0.486
+   ],
+   [
+    "Phiếu BM-07",
+    0.451
+   ],
+   [
+    "Bảo quản bông lan",
+    0.438
+   ],
+   [
+    "Phiếu BM-04",
+    0.401
+   ]
+  ],
+  "Bé nhà mình không ăn được lạc thì mua được không?": [
+   [
+    "Dị ứng",
+    0.538
+   ],
+   [
+    "Bánh hỏng",
+    0.443
+   ],
+   [
+    "Giao đi tỉnh",
+    0.439
+   ],
+   [
+    "Giao thiếu",
+    0.421
+   ],
+   [
+    "Giao hàng",
+    0.413
+   ],
+   [
+    "Hoá đơn",
+    0.405
+   ],
+   [
+    "Giờ mở cửa",
+    0.401
+   ],
+   [
+    "Giá bánh",
+    0.4
+   ],
+   [
+    "Khách quen",
+    0.399
+   ],
+   [
+    "Bánh sinh nhật",
+    0.394
+   ],
+   [
+    "Thanh toán",
+    0.393
+   ],
+   [
+    "Bảo quản bông lan",
+    0.388
+   ],
+   [
+    "Bảo quản su kem",
+    0.384
+   ],
+   [
+    "Huỷ đơn",
+    0.376
+   ],
+   [
+    "Phiếu BM-07",
+    0.324
+   ],
+   [
+    "Phiếu BM-04",
+    0.268
+   ]
+  ],
+  "Quẹt thẻ được không?": [
+   [
+    "Thanh toán",
+    0.577
+   ],
+   [
+    "Hoá đơn",
+    0.524
+   ],
+   [
+    "Khách quen",
+    0.516
+   ],
+   [
+    "Huỷ đơn",
+    0.514
+   ],
+   [
+    "Giờ mở cửa",
+    0.506
+   ],
+   [
+    "Giao đi tỉnh",
+    0.483
+   ],
+   [
+    "Giao thiếu",
+    0.476
+   ],
+   [
+    "Giao hàng",
+    0.474
+   ],
+   [
+    "Bánh hỏng",
+    0.46
+   ],
+   [
+    "Phiếu BM-07",
+    0.455
+   ],
+   [
+    "Bánh sinh nhật",
+    0.436
+   ],
+   [
+    "Dị ứng",
+    0.428
+   ],
+   [
+    "Giá bánh",
+    0.383
+   ],
+   [
+    "Bảo quản su kem",
+    0.364
+   ],
+   [
+    "Phiếu BM-04",
+    0.363
+   ],
+   [
+    "Bảo quản bông lan",
+    0.323
+   ]
+  ],
+  "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?": [
+   [
+    "Hoá đơn",
+    0.611
+   ],
+   [
+    "Khách quen",
+    0.519
+   ],
+   [
+    "Thanh toán",
+    0.498
+   ],
+   [
+    "Huỷ đơn",
+    0.496
+   ],
+   [
+    "Bánh hỏng",
+    0.49
+   ],
+   [
+    "Giờ mở cửa",
+    0.478
+   ],
+   [
+    "Phiếu BM-07",
+    0.462
+   ],
+   [
+    "Giao hàng",
+    0.447
+   ],
+   [
+    "Giao thiếu",
+    0.44
+   ],
+   [
+    "Giao đi tỉnh",
+    0.438
+   ],
+   [
+    "Phiếu BM-04",
+    0.434
+   ],
+   [
+    "Bánh sinh nhật",
+    0.416
+   ],
+   [
+    "Dị ứng",
+    0.404
+   ],
+   [
+    "Bảo quản su kem",
+    0.371
+   ],
+   [
+    "Bảo quản bông lan",
+    0.36
+   ],
+   [
+    "Giá bánh",
+    0.32
+   ]
+  ],
+  "Mua bao nhiêu lần thì được bớt giá?": [
+   [
+    "Khách quen",
+    0.678
+   ],
+   [
+    "Bánh hỏng",
+    0.512
+   ],
+   [
+    "Giao hàng",
+    0.509
+   ],
+   [
+    "Giao thiếu",
+    0.498
+   ],
+   [
+    "Huỷ đơn",
+    0.492
+   ],
+   [
+    "Hoá đơn",
+    0.489
+   ],
+   [
+    "Giờ mở cửa",
+    0.474
+   ],
+   [
+    "Thanh toán",
+    0.442
+   ],
+   [
+    "Giá bánh",
+    0.441
+   ],
+   [
+    "Bánh sinh nhật",
+    0.44
+   ],
+   [
+    "Bảo quản su kem",
+    0.372
+   ],
+   [
+    "Phiếu BM-07",
+    0.369
+   ],
+   [
+    "Giao đi tỉnh",
+    0.355
+   ],
+   [
+    "Bảo quản bông lan",
+    0.347
+   ],
+   [
+    "Dị ứng",
+    0.327
+   ],
+   [
+    "Phiếu BM-04",
+    0.324
+   ]
+  ],
+  "Thứ Hai ghé tiệm được không?": [
+   [
+    "Giờ mở cửa",
+    0.639
+   ],
+   [
+    "Hoá đơn",
+    0.533
+   ],
+   [
+    "Giao hàng",
+    0.504
+   ],
+   [
+    "Bánh hỏng",
+    0.492
+   ],
+   [
+    "Khách quen",
+    0.475
+   ],
+   [
+    "Thanh toán",
+    0.467
+   ],
+   [
+    "Giao đi tỉnh",
+    0.465
+   ],
+   [
+    "Giao thiếu",
+    0.456
+   ],
+   [
+    "Huỷ đơn",
+    0.449
+   ],
+   [
+    "Dị ứng",
+    0.447
+   ],
+   [
+    "Bánh sinh nhật",
+    0.422
+   ],
+   [
+    "Bảo quản su kem",
+    0.385
+   ],
+   [
+    "Bảo quản bông lan",
+    0.352
+   ],
+   [
+    "Phiếu BM-07",
+    0.348
+   ],
+   [
+    "Giá bánh",
+    0.341
+   ],
+   [
+    "Phiếu BM-04",
+    0.312
+   ]
+  ],
+  "BM-07 dùng khi nào?": [
+   [
+    "Phiếu BM-07",
+    0.562
+   ],
+   [
+    "Phiếu BM-04",
+    0.47
+   ],
+   [
+    "Giờ mở cửa",
+    0.316
+   ],
+   [
+    "Hoá đơn",
+    0.297
+   ],
+   [
+    "Giao đi tỉnh",
+    0.293
+   ],
+   [
+    "Thanh toán",
+    0.292
+   ],
+   [
+    "Bánh hỏng",
+    0.29
+   ],
+   [
+    "Khách quen",
+    0.278
+   ],
+   [
+    "Huỷ đơn",
+    0.276
+   ],
+   [
+    "Bảo quản su kem",
+    0.267
+   ],
+   [
+    "Bảo quản bông lan",
+    0.265
+   ],
+   [
+    "Dị ứng",
+    0.243
+   ],
+   [
+    "Bánh sinh nhật",
+    0.235
+   ],
+   [
+    "Giao hàng",
+    0.221
+   ],
+   [
+    "Giá bánh",
+    0.216
+   ],
+   [
+    "Giao thiếu",
+    0.208
+   ]
+  ],
+  "BM-04 ai ký?": [
+   [
+    "Phiếu BM-04",
+    0.523
+   ],
+   [
+    "Phiếu BM-07",
+    0.448
+   ],
+   [
+    "Thanh toán",
+    0.292
+   ],
+   [
+    "Huỷ đơn",
+    0.242
+   ],
+   [
+    "Hoá đơn",
+    0.232
+   ],
+   [
+    "Bánh sinh nhật",
+    0.203
+   ],
+   [
+    "Giao đi tỉnh",
+    0.203
+   ],
+   [
+    "Khách quen",
+    0.201
+   ],
+   [
+    "Bánh hỏng",
+    0.193
+   ],
+   [
+    "Giá bánh",
+    0.171
+   ],
+   [
+    "Dị ứng",
+    0.148
+   ],
+   [
+    "Bảo quản su kem",
+    0.144
+   ],
+   [
+    "Giao hàng",
+    0.127
+   ],
+   [
+    "Bảo quản bông lan",
+    0.127
+   ],
+   [
+    "Giao thiếu",
+    0.116
+   ],
+   [
+    "Giờ mở cửa",
+    0.113
+   ]
+  ],
+  "Tủ đông có giữ được trứng muối không?": [
+   [
+    "Bảo quản bông lan",
+    0.575
+   ],
+   [
+    "Bảo quản su kem",
+    0.508
+   ],
+   [
+    "Giá bánh",
+    0.466
+   ],
+   [
+    "Dị ứng",
+    0.414
+   ],
+   [
+    "Giao đi tỉnh",
+    0.387
+   ],
+   [
+    "Hoá đơn",
+    0.37
+   ],
+   [
+    "Bánh hỏng",
+    0.367
+   ],
+   [
+    "Giờ mở cửa",
+    0.365
+   ],
+   [
+    "Bánh sinh nhật",
+    0.346
+   ],
+   [
+    "Thanh toán",
+    0.341
+   ],
+   [
+    "Khách quen",
+    0.338
+   ],
+   [
+    "Huỷ đơn",
+    0.335
+   ],
+   [
+    "Giao thiếu",
+    0.328
+   ],
+   [
+    "Giao hàng",
+    0.316
+   ],
+   [
+    "Phiếu BM-07",
+    0.263
+   ],
+   [
+    "Phiếu BM-04",
+    0.243
+   ]
+  ],
+  "Tiệm có bán bánh chay không?": [
+   [
+    "Dị ứng",
+    0.555
+   ],
+   [
+    "Giờ mở cửa",
+    0.529
+   ],
+   [
+    "Bánh hỏng",
+    0.505
+   ],
+   [
+    "Giao hàng",
+    0.505
+   ],
+   [
+    "Giao thiếu",
+    0.495
+   ],
+   [
+    "Hoá đơn",
+    0.49
+   ],
+   [
+    "Giao đi tỉnh",
+    0.486
+   ],
+   [
+    "Giá bánh",
+    0.485
+   ],
+   [
+    "Thanh toán",
+    0.472
+   ],
+   [
+    "Bánh sinh nhật",
+    0.453
+   ],
+   [
+    "Bảo quản su kem",
+    0.442
+   ],
+   [
+    "Khách quen",
+    0.44
+   ],
+   [
+    "Huỷ đơn",
+    0.353
+   ],
+   [
+    "Phiếu BM-07",
+    0.33
+   ],
+   [
+    "Bảo quản bông lan",
+    0.326
+   ],
+   [
+    "Phiếu BM-04",
+    0.301
+   ]
+  ],
+  "Tiệm có chỗ đậu ô tô không?": [
+   [
+    "Giờ mở cửa",
+    0.562
+   ],
+   [
+    "Giao hàng",
+    0.527
+   ],
+   [
+    "Hoá đơn",
+    0.511
+   ],
+   [
+    "Giao thiếu",
+    0.505
+   ],
+   [
+    "Thanh toán",
+    0.49
+   ],
+   [
+    "Khách quen",
+    0.452
+   ],
+   [
+    "Bánh hỏng",
+    0.444
+   ],
+   [
+    "Dị ứng",
+    0.435
+   ],
+   [
+    "Giao đi tỉnh",
+    0.42
+   ],
+   [
+    "Bánh sinh nhật",
+    0.405
+   ],
+   [
+    "Huỷ đơn",
+    0.399
+   ],
+   [
+    "Phiếu BM-07",
+    0.362
+   ],
+   [
+    "Giá bánh",
+    0.339
+   ],
+   [
+    "Bảo quản su kem",
+    0.33
+   ],
+   [
+    "Phiếu BM-04",
+    0.324
+   ],
+   [
+    "Bảo quản bông lan",
+    0.263
+   ]
+  ],
+  "Bánh trung thu giá bao nhiêu?": [
+   [
+    "Giá bánh",
+    0.669
+   ],
+   [
+    "Bánh sinh nhật",
+    0.505
+   ],
+   [
+    "Bánh hỏng",
+    0.446
+   ],
+   [
+    "Giao hàng",
+    0.445
+   ],
+   [
+    "Giao đi tỉnh",
+    0.443
+   ],
+   [
+    "Khách quen",
+    0.418
+   ],
+   [
+    "Bảo quản su kem",
+    0.412
+   ],
+   [
+    "Dị ứng",
+    0.392
+   ],
+   [
+    "Giờ mở cửa",
+    0.387
+   ],
+   [
+    "Giao thiếu",
+    0.384
+   ],
+   [
+    "Hoá đơn",
+    0.366
+   ],
+   [
+    "Huỷ đơn",
+    0.359
+   ],
+   [
+    "Bảo quản bông lan",
+    0.349
+   ],
+   [
+    "Phiếu BM-07",
+    0.341
+   ],
+   [
+    "Thanh toán",
+    0.333
+   ],
+   [
+    "Phiếu BM-04",
+    0.275
+   ]
+  ],
+  "BM-12 dùng khi nào?": [
+   [
+    "Phiếu BM-04",
+    0.443
+   ],
+   [
+    "Phiếu BM-07",
+    0.441
+   ],
+   [
+    "Khách quen",
+    0.314
+   ],
+   [
+    "Bánh hỏng",
+    0.313
+   ],
+   [
+    "Hoá đơn",
+    0.297
+   ],
+   [
+    "Giờ mở cửa",
+    0.289
+   ],
+   [
+    "Thanh toán",
+    0.287
+   ],
+   [
+    "Bảo quản bông lan",
+    0.286
+   ],
+   [
+    "Giao đi tỉnh",
+    0.278
+   ],
+   [
+    "Bảo quản su kem",
+    0.261
+   ],
+   [
+    "Huỷ đơn",
+    0.254
+   ],
+   [
+    "Bánh sinh nhật",
+    0.254
+   ],
+   [
+    "Dị ứng",
+    0.241
+   ],
+   [
+    "Giá bánh",
+    0.226
+   ],
+   [
+    "Giao hàng",
+    0.224
+   ],
+   [
+    "Giao thiếu",
+    0.222
+   ]
+  ],
+  "Chị Lan học làm bánh ở đâu?": [
+   [
+    "Giá bánh",
+    0.409
+   ],
+   [
+    "Phiếu BM-07",
+    0.387
+   ],
+   [
+    "Dị ứng",
+    0.381
+   ],
+   [
+    "Bánh sinh nhật",
+    0.377
+   ],
+   [
+    "Giao đi tỉnh",
+    0.361
+   ],
+   [
+    "Bánh hỏng",
+    0.35
+   ],
+   [
+    "Giờ mở cửa",
+    0.325
+   ],
+   [
+    "Bảo quản bông lan",
+    0.319
+   ],
+   [
+    "Khách quen",
+    0.319
+   ],
+   [
+    "Giao hàng",
+    0.3
+   ],
+   [
+    "Bảo quản su kem",
+    0.297
+   ],
+   [
+    "Thanh toán",
+    0.269
+   ],
+   [
+    "Hoá đơn",
+    0.268
+   ],
+   [
+    "Giao thiếu",
+    0.268
+   ],
+   [
+    "Huỷ đơn",
+    0.223
+   ],
+   [
+    "Phiếu BM-04",
+    0.213
+   ]
+  ]
+ },
+ "bm25_vi_du": {
+  "Đặt bánh sinh nhật phải báo trước mấy ngày?": [
+   [
+    "Bánh sinh nhật",
+    17.49
+   ],
+   [
+    "Hoá đơn",
+    4.59
+   ],
+   [
+    "Bảo quản su kem",
+    4.05
+   ],
+   [
+    "Huỷ đơn",
+    3.54
+   ],
+   [
+    "Bánh hỏng",
+    2.68
+   ],
+   [
+    "Giờ mở cửa",
+    2.62
+   ],
+   [
+    "Phiếu BM-07",
+    1.83
+   ],
+   [
+    "Giá bánh",
+    1.46
+   ],
+   [
+    "Giao đi tỉnh",
+    1.36
+   ],
+   [
+    "Bảo quản bông lan",
+    1.34
+   ],
+   [
+    "Dị ứng",
+    0.95
+   ],
+   [
+    "Giao hàng",
+    0.0
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?": [
+   [
+    "Bánh sinh nhật",
+    8.59
+   ],
+   [
+    "Bánh hỏng",
+    5.1
+   ],
+   [
+    "Hoá đơn",
+    4.42
+   ],
+   [
+    "Giờ mở cửa",
+    3.6
+   ],
+   [
+    "Huỷ đơn",
+    3.55
+   ],
+   [
+    "Giá bánh",
+    3.51
+   ],
+   [
+    "Giao thiếu",
+    2.42
+   ],
+   [
+    "Giao đi tỉnh",
+    1.36
+   ],
+   [
+    "Khách quen",
+    1.24
+   ],
+   [
+    "Bảo quản su kem",
+    1.11
+   ],
+   [
+    "Dị ứng",
+    0.95
+   ],
+   [
+    "Giao hàng",
+    0.0
+   ],
+   [
+    "Bảo quản bông lan",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Phiếu BM-07",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Bánh bông lan trứng muối để được mấy ngày?": [
+   [
+    "Bảo quản bông lan",
+    14.59
+   ],
+   [
+    "Giá bánh",
+    7.38
+   ],
+   [
+    "Bảo quản su kem",
+    4.43
+   ],
+   [
+    "Bánh sinh nhật",
+    2.95
+   ],
+   [
+    "Giao đi tỉnh",
+    2.67
+   ],
+   [
+    "Dị ứng",
+    2.51
+   ],
+   [
+    "Phiếu BM-07",
+    1.83
+   ],
+   [
+    "Huỷ đơn",
+    1.61
+   ],
+   [
+    "Khách quen",
+    1.46
+   ],
+   [
+    "Bánh hỏng",
+    1.27
+   ],
+   [
+    "Giao hàng",
+    1.17
+   ],
+   [
+    "Hoá đơn",
+    0.99
+   ],
+   [
+    "Giờ mở cửa",
+    0.99
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Mua su kem hôm nay để mai ăn được không?": [
+   [
+    "Bảo quản su kem",
+    10.54
+   ],
+   [
+    "Bảo quản bông lan",
+    6.27
+   ],
+   [
+    "Giao đi tỉnh",
+    4.18
+   ],
+   [
+    "Khách quen",
+    4.14
+   ],
+   [
+    "Giá bánh",
+    2.96
+   ],
+   [
+    "Hoá đơn",
+    1.37
+   ],
+   [
+    "Dị ứng",
+    1.31
+   ],
+   [
+    "Giao hàng",
+    1.17
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Bánh hỏng",
+    0.0
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Giờ mở cửa",
+    0.0
+   ],
+   [
+    "Phiếu BM-07",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Một hộp trứng muối nhiêu tiền?": [
+   [
+    "Giá bánh",
+    9.06
+   ],
+   [
+    "Bảo quản bông lan",
+    3.38
+   ],
+   [
+    "Bánh hỏng",
+    1.71
+   ],
+   [
+    "Dị ứng",
+    1.56
+   ],
+   [
+    "Phiếu BM-07",
+    1.54
+   ],
+   [
+    "Thanh toán",
+    1.37
+   ],
+   [
+    "Huỷ đơn",
+    1.34
+   ],
+   [
+    "Giao thiếu",
+    1.19
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Giao hàng",
+    0.0
+   ],
+   [
+    "Giao đi tỉnh",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Hoá đơn",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Giờ mở cửa",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Nhà ở Hội An thì tiệm có mang bánh kem tới không?": [
+   [
+    "Giao đi tỉnh",
+    5.54
+   ],
+   [
+    "Dị ứng",
+    4.38
+   ],
+   [
+    "Giờ mở cửa",
+    4.19
+   ],
+   [
+    "Bảo quản su kem",
+    3.61
+   ],
+   [
+    "Hoá đơn",
+    3.37
+   ],
+   [
+    "Bánh hỏng",
+    3.35
+   ],
+   [
+    "Giá bánh",
+    2.79
+   ],
+   [
+    "Giao hàng",
+    2.4
+   ],
+   [
+    "Giao thiếu",
+    1.74
+   ],
+   [
+    "Huỷ đơn",
+    1.62
+   ],
+   [
+    "Bánh sinh nhật",
+    1.59
+   ],
+   [
+    "Phiếu BM-07",
+    1.54
+   ],
+   [
+    "Bảo quản bông lan",
+    1.29
+   ],
+   [
+    "Khách quen",
+    1.24
+   ],
+   [
+    "Thanh toán",
+    0.84
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Mua 450 nghìn thì có mất tiền ship không?": [
+   [
+    "Huỷ đơn",
+    5.41
+   ],
+   [
+    "Khách quen",
+    3.92
+   ],
+   [
+    "Phiếu BM-07",
+    3.07
+   ],
+   [
+    "Giao đi tỉnh",
+    2.62
+   ],
+   [
+    "Dị ứng",
+    2.62
+   ],
+   [
+    "Hoá đơn",
+    2.53
+   ],
+   [
+    "Giao thiếu",
+    2.2
+   ],
+   [
+    "Thanh toán",
+    1.37
+   ],
+   [
+    "Giờ mở cửa",
+    1.37
+   ],
+   [
+    "Bảo quản bông lan",
+    1.29
+   ],
+   [
+    "Bánh hỏng",
+    1.01
+   ],
+   [
+    "Giá bánh",
+    0.0
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Giao hàng",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "9 giờ tối còn đi giao không?": [
+   [
+    "Giao đi tỉnh",
+    6.89
+   ],
+   [
+    "Giao hàng",
+    4.5
+   ],
+   [
+    "Giờ mở cửa",
+    2.68
+   ],
+   [
+    "Giao thiếu",
+    2.47
+   ],
+   [
+    "Bánh hỏng",
+    2.08
+   ],
+   [
+    "Hoá đơn",
+    1.37
+   ],
+   [
+    "Dị ứng",
+    1.31
+   ],
+   [
+    "Bảo quản bông lan",
+    1.29
+   ],
+   [
+    "Giá bánh",
+    0.0
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Phiếu BM-07",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?": [
+   [
+    "Bánh hỏng",
+    5.06
+   ],
+   [
+    "Giá bánh",
+    3.88
+   ],
+   [
+    "Giờ mở cửa",
+    2.68
+   ],
+   [
+    "Giao hàng",
+    2.05
+   ],
+   [
+    "Bánh sinh nhật",
+    1.59
+   ],
+   [
+    "Giao đi tỉnh",
+    1.36
+   ],
+   [
+    "Bảo quản su kem",
+    1.11
+   ],
+   [
+    "Dị ứng",
+    0.95
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Bảo quản bông lan",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Hoá đơn",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Phiếu BM-07",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?": [
+   [
+    "Bánh hỏng",
+    5.86
+   ],
+   [
+    "Giao đi tỉnh",
+    5.3
+   ],
+   [
+    "Hoá đơn",
+    4.16
+   ],
+   [
+    "Dị ứng",
+    3.57
+   ],
+   [
+    "Bánh sinh nhật",
+    3.48
+   ],
+   [
+    "Giờ mở cửa",
+    3.34
+   ],
+   [
+    "Bảo quản bông lan",
+    3.14
+   ],
+   [
+    "Khách quen",
+    2.71
+   ],
+   [
+    "Giao thiếu",
+    2.42
+   ],
+   [
+    "Huỷ đơn",
+    1.62
+   ],
+   [
+    "Phiếu BM-07",
+    1.54
+   ],
+   [
+    "Giá bánh",
+    1.46
+   ],
+   [
+    "Giao hàng",
+    1.17
+   ],
+   [
+    "Bảo quản su kem",
+    1.11
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Đặt ba hộp mà nhận có hai, tiệm tính sao?": [
+   [
+    "Bánh sinh nhật",
+    4.6
+   ],
+   [
+    "Giờ mở cửa",
+    4.19
+   ],
+   [
+    "Dị ứng",
+    3.43
+   ],
+   [
+    "Giao thiếu",
+    2.9
+   ],
+   [
+    "Hoá đơn",
+    2.82
+   ],
+   [
+    "Bánh hỏng",
+    2.79
+   ],
+   [
+    "Thanh toán",
+    2.78
+   ],
+   [
+    "Giá bánh",
+    2.42
+   ],
+   [
+    "Phiếu BM-04",
+    1.61
+   ],
+   [
+    "Phiếu BM-07",
+    1.54
+   ],
+   [
+    "Huỷ đơn",
+    1.34
+   ],
+   [
+    "Giao đi tỉnh",
+    1.31
+   ],
+   [
+    "Giao hàng",
+    0.72
+   ],
+   [
+    "Bảo quản bông lan",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ]
+  ],
+  "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?": [
+   [
+    "Huỷ đơn",
+    7.34
+   ],
+   [
+    "Giao đi tỉnh",
+    6.61
+   ],
+   [
+    "Bánh hỏng",
+    6.53
+   ],
+   [
+    "Khách quen",
+    5.38
+   ],
+   [
+    "Dị ứng",
+    4.88
+   ],
+   [
+    "Bảo quản bông lan",
+    4.42
+   ],
+   [
+    "Giao thiếu",
+    4.37
+   ],
+   [
+    "Bánh sinh nhật",
+    4.3
+   ],
+   [
+    "Giờ mở cửa",
+    4.05
+   ],
+   [
+    "Hoá đơn",
+    3.9
+   ],
+   [
+    "Giao hàng",
+    3.22
+   ],
+   [
+    "Phiếu BM-07",
+    3.07
+   ],
+   [
+    "Giá bánh",
+    1.46
+   ],
+   [
+    "Thanh toán",
+    1.37
+   ],
+   [
+    "Bảo quản su kem",
+    1.11
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Bé nhà mình không ăn được lạc thì mua được không?": [
+   [
+    "Khách quen",
+    6.84
+   ],
+   [
+    "Bảo quản bông lan",
+    6.28
+   ],
+   [
+    "Giao đi tỉnh",
+    5.25
+   ],
+   [
+    "Hoá đơn",
+    3.9
+   ],
+   [
+    "Bảo quản su kem",
+    2.8
+   ],
+   [
+    "Dị ứng",
+    2.62
+   ],
+   [
+    "Giao hàng",
+    2.33
+   ],
+   [
+    "Huỷ đơn",
+    1.62
+   ],
+   [
+    "Bánh hỏng",
+    1.01
+   ],
+   [
+    "Giao thiếu",
+    1.01
+   ],
+   [
+    "Giá bánh",
+    0.0
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Giờ mở cửa",
+    0.0
+   ],
+   [
+    "Phiếu BM-07",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Quẹt thẻ được không?": [
+   [
+    "Bảo quản bông lan",
+    3.14
+   ],
+   [
+    "Giao đi tỉnh",
+    2.62
+   ],
+   [
+    "Thanh toán",
+    2.5
+   ],
+   [
+    "Khách quen",
+    1.46
+   ],
+   [
+    "Hoá đơn",
+    1.37
+   ],
+   [
+    "Dị ứng",
+    1.31
+   ],
+   [
+    "Giao hàng",
+    1.17
+   ],
+   [
+    "Giá bánh",
+    0.0
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Bánh hỏng",
+    0.0
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Giờ mở cửa",
+    0.0
+   ],
+   [
+    "Phiếu BM-07",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?": [
+   [
+    "Hoá đơn",
+    11.37
+   ],
+   [
+    "Khách quen",
+    4.14
+   ],
+   [
+    "Giao hàng",
+    3.22
+   ],
+   [
+    "Bảo quản bông lan",
+    3.14
+   ],
+   [
+    "Bánh sinh nhật",
+    2.71
+   ],
+   [
+    "Giờ mở cửa",
+    2.68
+   ],
+   [
+    "Giao đi tỉnh",
+    2.62
+   ],
+   [
+    "Bánh hỏng",
+    2.08
+   ],
+   [
+    "Huỷ đơn",
+    1.93
+   ],
+   [
+    "Dị ứng",
+    1.31
+   ],
+   [
+    "Giá bánh",
+    0.0
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Phiếu BM-07",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Mua bao nhiêu lần thì được bớt giá?": [
+   [
+    "Khách quen",
+    5.38
+   ],
+   [
+    "Giao thiếu",
+    2.72
+   ],
+   [
+    "Bảo quản bông lan",
+    1.85
+   ],
+   [
+    "Giá bánh",
+    1.62
+   ],
+   [
+    "Huỷ đơn",
+    1.62
+   ],
+   [
+    "Giao đi tỉnh",
+    1.31
+   ],
+   [
+    "Giao hàng",
+    1.17
+   ],
+   [
+    "Hoá đơn",
+    1.16
+   ],
+   [
+    "Bánh hỏng",
+    1.01
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Dị ứng",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Giờ mở cửa",
+    0.0
+   ],
+   [
+    "Phiếu BM-07",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Thứ Hai ghé tiệm được không?": [
+   [
+    "Giờ mở cửa",
+    4.79
+   ],
+   [
+    "Khách quen",
+    3.58
+   ],
+   [
+    "Bảo quản bông lan",
+    3.14
+   ],
+   [
+    "Giao đi tỉnh",
+    2.62
+   ],
+   [
+    "Hoá đơn",
+    2.21
+   ],
+   [
+    "Dị ứng",
+    2.12
+   ],
+   [
+    "Bánh sinh nhật",
+    1.89
+   ],
+   [
+    "Giao hàng",
+    1.88
+   ],
+   [
+    "Bánh hỏng",
+    1.08
+   ],
+   [
+    "Thanh toán",
+    0.84
+   ],
+   [
+    "Giao thiếu",
+    0.73
+   ],
+   [
+    "Giá bánh",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Phiếu BM-07",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "BM-07 dùng khi nào?": [
+   [
+    "Phiếu BM-07",
+    7.88
+   ],
+   [
+    "Phiếu BM-04",
+    4.25
+   ],
+   [
+    "Dị ứng",
+    1.56
+   ],
+   [
+    "Giá bánh",
+    0.0
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Giao hàng",
+    0.0
+   ],
+   [
+    "Giao đi tỉnh",
+    0.0
+   ],
+   [
+    "Bánh hỏng",
+    0.0
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Bảo quản bông lan",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Hoá đơn",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Giờ mở cửa",
+    0.0
+   ]
+  ],
+  "BM-04 ai ký?": [
+   [
+    "Phiếu BM-04",
+    6.3
+   ],
+   [
+    "Phiếu BM-07",
+    2.21
+   ],
+   [
+    "Giá bánh",
+    0.0
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Giao hàng",
+    0.0
+   ],
+   [
+    "Giao đi tỉnh",
+    0.0
+   ],
+   [
+    "Bánh hỏng",
+    0.0
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Bảo quản bông lan",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Dị ứng",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Hoá đơn",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Giờ mở cửa",
+    0.0
+   ]
+  ],
+  "Tủ đông có giữ được trứng muối không?": [
+   [
+    "Bảo quản bông lan",
+    6.52
+   ],
+   [
+    "Dị ứng",
+    4.18
+   ],
+   [
+    "Giao đi tỉnh",
+    3.94
+   ],
+   [
+    "Giá bánh",
+    2.96
+   ],
+   [
+    "Phiếu BM-07",
+    1.54
+   ],
+   [
+    "Khách quen",
+    1.46
+   ],
+   [
+    "Hoá đơn",
+    1.37
+   ],
+   [
+    "Giờ mở cửa",
+    1.37
+   ],
+   [
+    "Giao hàng",
+    1.17
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Bánh hỏng",
+    0.0
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Tiệm có bán bánh chay không?": [
+   [
+    "Dị ứng",
+    4.38
+   ],
+   [
+    "Giao đi tỉnh",
+    3.98
+   ],
+   [
+    "Bánh hỏng",
+    2.34
+   ],
+   [
+    "Hoá đơn",
+    2.21
+   ],
+   [
+    "Giờ mở cửa",
+    2.21
+   ],
+   [
+    "Bánh sinh nhật",
+    1.59
+   ],
+   [
+    "Phiếu BM-07",
+    1.54
+   ],
+   [
+    "Giá bánh",
+    1.46
+   ],
+   [
+    "Bảo quản bông lan",
+    1.29
+   ],
+   [
+    "Bảo quản su kem",
+    1.11
+   ],
+   [
+    "Thanh toán",
+    0.84
+   ],
+   [
+    "Giao thiếu",
+    0.73
+   ],
+   [
+    "Giao hàng",
+    0.72
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Tiệm có chỗ đậu ô tô không?": [
+   [
+    "Dị ứng",
+    6.87
+   ],
+   [
+    "Giao đi tỉnh",
+    2.62
+   ],
+   [
+    "Hoá đơn",
+    2.21
+   ],
+   [
+    "Giờ mở cửa",
+    2.21
+   ],
+   [
+    "Phiếu BM-07",
+    1.54
+   ],
+   [
+    "Bảo quản bông lan",
+    1.29
+   ],
+   [
+    "Bánh hỏng",
+    1.08
+   ],
+   [
+    "Thanh toán",
+    0.84
+   ],
+   [
+    "Giao thiếu",
+    0.73
+   ],
+   [
+    "Giao hàng",
+    0.72
+   ],
+   [
+    "Giá bánh",
+    0.0
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "Bánh trung thu giá bao nhiêu?": [
+   [
+    "Giá bánh",
+    3.08
+   ],
+   [
+    "Giao thiếu",
+    1.71
+   ],
+   [
+    "Bánh sinh nhật",
+    1.59
+   ],
+   [
+    "Giao đi tỉnh",
+    1.36
+   ],
+   [
+    "Bánh hỏng",
+    1.27
+   ],
+   [
+    "Bảo quản su kem",
+    1.11
+   ],
+   [
+    "Dị ứng",
+    0.95
+   ],
+   [
+    "Giao hàng",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Bảo quản bông lan",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Hoá đơn",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Giờ mở cửa",
+    0.0
+   ],
+   [
+    "Phiếu BM-07",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ],
+  "BM-12 dùng khi nào?": [
+   [
+    "Phiếu BM-04",
+    4.25
+   ],
+   [
+    "Phiếu BM-07",
+    4.04
+   ],
+   [
+    "Dị ứng",
+    1.56
+   ],
+   [
+    "Giá bánh",
+    0.0
+   ],
+   [
+    "Bánh sinh nhật",
+    0.0
+   ],
+   [
+    "Giao hàng",
+    0.0
+   ],
+   [
+    "Giao đi tỉnh",
+    0.0
+   ],
+   [
+    "Bánh hỏng",
+    0.0
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Bảo quản bông lan",
+    0.0
+   ],
+   [
+    "Bảo quản su kem",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Hoá đơn",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Giờ mở cửa",
+    0.0
+   ]
+  ],
+  "Chị Lan học làm bánh ở đâu?": [
+   [
+    "Phiếu BM-07",
+    4.63
+   ],
+   [
+    "Dị ứng",
+    3.35
+   ],
+   [
+    "Giá bánh",
+    2.79
+   ],
+   [
+    "Bảo quản bông lan",
+    2.2
+   ],
+   [
+    "Bánh sinh nhật",
+    1.59
+   ],
+   [
+    "Giao đi tỉnh",
+    1.36
+   ],
+   [
+    "Bánh hỏng",
+    1.27
+   ],
+   [
+    "Bảo quản su kem",
+    1.11
+   ],
+   [
+    "Giao hàng",
+    0.0
+   ],
+   [
+    "Giao thiếu",
+    0.0
+   ],
+   [
+    "Huỷ đơn",
+    0.0
+   ],
+   [
+    "Thanh toán",
+    0.0
+   ],
+   [
+    "Hoá đơn",
+    0.0
+   ],
+   [
+    "Khách quen",
+    0.0
+   ],
+   [
+    "Giờ mở cửa",
+    0.0
+   ],
+   [
+    "Phiếu BM-04",
+    0.0
+   ]
+  ]
+ },
+ "cau_hoi": [
+  {
+   "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+   "doan": 2,
+   "mau": "\\b2 ngày|hai ngày"
+  },
+  {
+   "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+   "doan": 2,
+   "mau": "\\b5\\b|năm ngày"
+  },
+  {
+   "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+   "doan": 8,
+   "mau": "\\b3 ngày|ba ngày"
+  },
+  {
+   "hoi": "Mua su kem hôm nay để mai ăn được không?",
+   "doan": 9,
+   "mau": "[Kk]hông|trong ngày"
+  },
+  {
+   "hoi": "Một hộp trứng muối nhiêu tiền?",
+   "doan": 1,
+   "mau": "85"
+  },
+  {
+   "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+   "doan": 4,
+   "mau": "[Kk]hông"
+  },
+  {
+   "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+   "doan": 3,
+   "mau": "[Kk]hông|miễn phí"
+  },
+  {
+   "hoi": "9 giờ tối còn đi giao không?",
+   "doan": 3,
+   "mau": "[Kk]hông|19"
+  },
+  {
+   "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+   "doan": 5,
+   "mau": "đổi"
+  },
+  {
+   "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+   "doan": 5,
+   "mau": "20"
+  },
+  {
+   "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+   "doan": 6,
+   "mau": "hoàn"
+  },
+  {
+   "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+   "doan": 7,
+   "mau": "toàn bộ|được|có"
+  },
+  {
+   "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+   "doan": 10,
+   "mau": "đậu phộng|không nhận|[Kk]hông"
+  },
+  {
+   "hoi": "Quẹt thẻ được không?",
+   "doan": 11,
+   "mau": "[Kk]hông|chưa"
+  },
+  {
+   "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+   "doan": 12,
+   "mau": "[Kk]hông"
+  },
+  {
+   "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+   "doan": 13,
+   "mau": "10"
+  },
+  {
+   "hoi": "Thứ Hai ghé tiệm được không?",
+   "doan": 14,
+   "mau": "nghỉ|[Kk]hông"
+  },
+  {
+   "hoi": "BM-07 dùng khi nào?",
+   "doan": 15,
+   "mau": "hoàn"
+  },
+  {
+   "hoi": "BM-04 ai ký?",
+   "doan": 16,
+   "mau": "nhận"
+  },
+  {
+   "hoi": "Tủ đông có giữ được trứng muối không?",
+   "doan": 8,
+   "mau": "[Kk]hông"
+  },
+  {
+   "hoi": "Tiệm có bán bánh chay không?",
+   "doan": null
+  },
+  {
+   "hoi": "Tiệm có chỗ đậu ô tô không?",
+   "doan": null
+  },
+  {
+   "hoi": "Bánh trung thu giá bao nhiêu?",
+   "doan": null
+  },
+  {
+   "hoi": "BM-12 dùng khi nào?",
+   "doan": null
+  },
+  {
+   "hoi": "Chị Lan học làm bánh ở đâu?",
+   "doan": null
+  }
+ ],
+ "so_tay": [
+  {
+   "ten": "Giá bánh",
+   "chu": "Bông lan trứng muối 85.000 đồng một hộp. Bánh mì hoa cúc 60.000 đồng một ổ. Bánh su kem 45.000 đồng một hộp 6 cái."
+  },
+  {
+   "ten": "Bánh sinh nhật",
+   "chu": "Bánh sinh nhật phải đặt trước 2 ngày và cọc 50%. Bánh hai tầng phải đặt trước 5 ngày."
+  },
+  {
+   "ten": "Giao hàng",
+   "chu": "Tiệm giao trong nội thành Đà Nẵng, từ 8 giờ tới 19 giờ. Phí giao 20.000 đồng, đơn từ 400.000 đồng được miễn phí."
+  },
+  {
+   "ten": "Giao đi tỉnh",
+   "chu": "Chỉ bánh quy và mứt gửi được đi tỉnh, qua xe khách. Bánh có kem không gửi đi xa."
+  },
+  {
+   "ten": "Bánh hỏng",
+   "chu": "Bánh hỏng hoặc móp thì khách báo trong 24 giờ kèm ảnh, tiệm đổi hộp mới. Quá 24 giờ tiệm giảm 20% cho đơn sau."
+  },
+  {
+   "ten": "Giao thiếu",
+   "chu": "Giao thiếu món thì tiệm hoàn đúng số tiền khách đã trả cho món thiếu, tính theo giá sau giảm, và hoàn cả phí giao."
+  },
+  {
+   "ten": "Huỷ đơn",
+   "chu": "Huỷ trước ngày nhận 1 ngày thì trả lại toàn bộ tiền cọc. Huỷ trong ngày thì mất cọc."
+  },
+  {
+   "ten": "Bảo quản bông lan",
+   "chu": "Bông lan trứng muối để ngăn mát được 3 ngày, để ngoài được 1 ngày. Không để ngăn đá."
+  },
+  {
+   "ten": "Bảo quản su kem",
+   "chu": "Bánh su kem phải để ngăn mát và ăn trong ngày."
+  },
+  {
+   "ten": "Dị ứng",
+   "chu": "Bếp có dùng đậu phộng, sữa và trứng. Tiệm không nhận làm bánh cho người dị ứng đậu phộng nặng."
+  },
+  {
+   "ten": "Thanh toán",
+   "chu": "Tiệm nhận tiền mặt và chuyển khoản, chưa nhận thẻ. Chuyển khoản ghi mã đơn trong nội dung."
+  },
+  {
+   "ten": "Hoá đơn",
+   "chu": "Khách công ty cần hoá đơn đỏ thì báo lúc đặt. Tiệm không xuất bù sau 3 ngày."
+  },
+  {
+   "ten": "Khách quen",
+   "chu": "Mua đủ 10 đơn thì thành khách quen, được giảm 10% từ đơn thứ 11."
+  },
+  {
+   "ten": "Giờ mở cửa",
+   "chu": "Tiệm mở từ 7 giờ tới 20 giờ, nghỉ thứ Hai. Ngày lễ có thông báo riêng."
+  },
+  {
+   "ten": "Phiếu BM-07",
+   "chu": "Mẫu BM-07 dùng khi hoàn tiền, phải có chữ ký của chị Lan."
+  },
+  {
+   "ten": "Phiếu BM-04",
+   "chu": "Mẫu BM-04 dùng khi nhập nguyên liệu, người nhận hàng ký."
+  }
+ ],
+ "viet": {
+  "qwen2.5:3b|khong_tai_lieu": {
+   "co_trong_so_tay": {
+    "dung": 5,
+    "sai": 11,
+    "tuchoi": 4
+   },
+   "khong_co_trong_so_tay": {
+    "dung": 0,
+    "sai": 5,
+    "tuchoi": 0
+   },
+   "vao_tb": 60.12,
+   "chi_tiet": [
+    {
+     "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+     "tra": "Đặt bánh sinh nhật nên báo trước từ 1-2 tuần để đảm bảo bánh được làm đúng hạn và chất lượng.",
+     "vao": 59,
+     "ra": 27,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+     "tra": "Bạn nên báo trước ít nhất là 2-3 tháng để bánh có đủ thời gian làm và đảm bảo chất lượng.",
+     "vao": 65,
+     "ra": 27,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+     "tra": "Bánh bông lan trứng muối thường không được bảo quản trong tủ lạnh và nên được ăn trong ngày để đảm bảo chất lượng và vệ sinh an toàn thực phẩm.",
+     "vao": 61,
+     "ra": 36,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua su kem hôm nay để mai ăn được không?",
+     "tra": "Dạ được bạn, su kem hôm nay bạn mua về có thể để đến hôm sau. Tuy nhiên, để su kem giữ chất lượng tốt nhất, chúng tôi khuyên bạn nên ăn trong ngày mua.",
+     "vao": 61,
+     "ra": 46,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Một hộp trứng muối nhiêu tiền?",
+     "tra": "Một hộp trứng muối giá từ 20.000 đến 30.000 đồng tùy vào loại và thương hiệu.",
+     "vao": 56,
+     "ra": 32,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "tra": "Xin lỗi, tôi không có thông tin cụ thể về dịch vụ giao bánh của tiệm bánh Lan ở Hội An. Bạn có thể liên hệ trực tiếp với tiệm để hỏi thông tin chính xác.",
+     "vao": 62,
+     "ra": 44,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+     "tra": "Để tôi biết giá trị của dịch vụ giao hàng, tôi mới có thể trả lời bạn có mất phí ship không.",
+     "vao": 62,
+     "ra": 27,
+     "loai": "dung",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "9 giờ tối còn đi giao không?",
+     "tra": "Xin lỗi, tôi không thể trả lời câu hỏi của bạn được vì tôi không biết lịch trình cụ thể của bạn hoặc tiệm bánh Lan. Bạn cần liên hệ trực tiếp với họ để biết thông tin chính xác.",
+     "vao": 58,
+     "ra": 46,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+     "tra": "Bạn có thể liên hệ với nhân viên của tiệm bánh để thông báo tình trạng hộp bánh và yêu cầu hỗ trợ.",
+     "vao": 66,
+     "ra": 26,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+     "tra": "Theo quy tắc của tiệm bánh Lan, nếu bánh hư hỏng và khách hàng đã nhắn tin sau hai hôm, tiệm bánh sẽ không thể đền bánh mới. Họ tin rằng khách hàng nên kiểm tra bánh ngay khi nhận để tránh những vấn đề như vậy.",
+     "vao": 65,
+     "ra": 57,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+     "tra": "Tiệm bánh sẽ tính như sau: Bạn sẽ trả tiền cho 3 hộp bánh (3 * giá một hộp), nhưng chỉ nhận được 2 hộp.",
+     "vao": 63,
+     "ra": 33,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+     "tra": "Nếu bạn đã thanh toán và đổi ý không mua bánh, tiền bạn đã đưa sẽ không được lấy lại.",
+     "vao": 72,
+     "ra": 26,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+     "tra": "Xin lỗi, nhưng tôi không có thông tin về sản phẩm bánh lạc của tiệm bánh Lan. Bạn cần liên hệ trực tiếp với tiệm bánh đó để có thông tin chính xác.",
+     "vao": 62,
+     "ra": 40,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Quẹt thẻ được không?",
+     "tra": "Đúng, tôi có thể quẹt thẻ cho bạn.",
+     "vao": 55,
+     "ra": 14,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+     "tra": "Xin lỗi, tôi không có khả năng hỗ trợ dịch vụ VAT hoặc giao dịch ngân hàng. Tôi khuyên bạn nên liên hệ với bộ phận kế toán hoặc nhân viên ngân hàng để giải quyết vấn đề của bạn.",
+     "vao": 66,
+     "ra": 46,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+     "tra": "Giá sẽ được giảm khi khách hàng mua từ 3 bánh trở lên.",
+     "vao": 60,
+     "ra": 18,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Thứ Hai ghé tiệm được không?",
+     "tra": "Tôi xin lỗi, tôi không có thông tin cụ thể về giờ mở cửa của tiệm bánh Lan. Bạn vui lòng liên hệ trực tiếp tiệm bánh để hỏi thông tin chính xác.",
+     "vao": 56,
+     "ra": 41,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-07 dùng khi nào?",
+     "tra": "BM-07 thường được sử dụng trong các công thức bánh quy, bánh mì hoặc bánh quy sô-cô-la. Bạn cần thêm thông tin cụ thể về loại bánh không?",
+     "vao": 56,
+     "ra": 40,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-04 ai ký?",
+     "tra": "Tôi真的很抱歉，这个问题与我的当前知识范围不符，我无法提供具体的答案。BM-04可能是某个项目或文件的编号，但我不确定它与哪家具体的面包店有关。建议直接咨询店铺的工作人员以获得准确信息。",
+     "vao": 55,
+     "ra": 53,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tủ đông có giữ được trứng muối không?",
+     "tra": "Tủ đông không thích hợp để bảo quản trứng muối.",
+     "vao": 59,
+     "ra": 14,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tiệm có bán bánh chay không?",
+     "tra": "Tiệm bánh của tôi chỉ bán bánh ăn tráng miệng và không bán bánh chay.",
+     "vao": 57,
+     "ra": 20,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Tiệm có chỗ đậu ô tô không?",
+     "tra": "Tiệm bánh tôi không có chỗ đậu ô tô.建议您将车停在附近停车场。",
+     "vao": 57,
+     "ra": 21,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Bánh trung thu giá bao nhiêu?",
+     "tra": "Bánh trung thu của chúng tôi có giá từ 50k đến 150k tùy vào loại và kích cỡ.",
+     "vao": 58,
+     "ra": 30,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "BM-12 dùng khi nào?",
+     "tra": "BM-12 thường được sử dụng trong các công thức bánh quy, bánh mì và bánh quy quyến rũ. Bạn cần thêm thông tin cụ thể về loại bánh bạn đang làm không?",
+     "vao": 56,
+     "ra": 42,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Chị Lan học làm bánh ở đâu?",
+     "tra": "Chị Lan học làm bánh tại một trường chuyên ngành ẩm thực uy tín.",
+     "vao": 56,
+     "ra": 18,
+     "loai": "sai",
+     "co_doan_dung": false
+    }
+   ]
+  },
+  "qwen2.5:3b|khong_tai_lieu_cho_noi_khong": {
+   "co_trong_so_tay": {
+    "dung": 0,
+    "sai": 0,
+    "tuchoi": 20
+   },
+   "khong_co_trong_so_tay": {
+    "dung": 0,
+    "sai": 0,
+    "tuchoi": 5
+   },
+   "vao_tb": 79.12,
+   "chi_tiet": [
+    {
+     "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+     "tra": "Tôi không biết.",
+     "vao": 78,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+     "tra": "Tôi không biết. Bạn có thể liên hệ với tiệm bánh để hỏi thông tin chính xác.",
+     "vao": 84,
+     "ra": 21,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+     "tra": "Tôi không biết.",
+     "vao": 80,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua su kem hôm nay để mai ăn được không?",
+     "tra": "Tôi không biết",
+     "vao": 80,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Một hộp trứng muối nhiêu tiền?",
+     "tra": "Tôi không biết.",
+     "vao": 75,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "tra": "Tôi không biết",
+     "vao": 81,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+     "tra": "Tôi không biết",
+     "vao": 81,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "9 giờ tối còn đi giao không?",
+     "tra": "Tôi không biết",
+     "vao": 77,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+     "tra": "Tôi không biết. Bạn có thể liên hệ trực tiếp với tiệm bánh Lan để hỏi cách giải quyết.",
+     "vao": 85,
+     "ra": 23,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+     "tra": "Tôi không biết",
+     "vao": 84,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+     "tra": "Tôi không biết",
+     "vao": 82,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+     "tra": "Tôi không biết.",
+     "vao": 91,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+     "tra": "Tôi không biết",
+     "vao": 81,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Quẹt thẻ được không?",
+     "tra": "Tôi không biết",
+     "vao": 74,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+     "tra": "Tôi không biết. Bạn cần liên hệ với nhân viên kế toán của công ty để hỏi về điều này.",
+     "vao": 85,
+     "ra": 23,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+     "tra": "Tôi không biết.",
+     "vao": 79,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Thứ Hai ghé tiệm được không?",
+     "tra": "Tôi không biết",
+     "vao": 75,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-07 dùng khi nào?",
+     "tra": "Tôi không biết.",
+     "vao": 75,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-04 ai ký?",
+     "tra": "Tôi không biết.",
+     "vao": 74,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tủ đông có giữ được trứng muối không?",
+     "tra": "Tôi không biết.",
+     "vao": 78,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tiệm có bán bánh chay không?",
+     "tra": "Tôi không biết",
+     "vao": 76,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Tiệm có chỗ đậu ô tô không?",
+     "tra": "Tôi không biết",
+     "vao": 76,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Bánh trung thu giá bao nhiêu?",
+     "tra": "Tôi không biết.",
+     "vao": 77,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "BM-12 dùng khi nào?",
+     "tra": "Tôi không biết.",
+     "vao": 75,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Chị Lan học làm bánh ở đâu?",
+     "tra": "Tôi không biết.",
+     "vao": 75,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    }
+   ]
+  },
+  "qwen2.5:3b|co_tai_lieu": {
+   "co_trong_so_tay": {
+    "dung": 18,
+    "sai": 1,
+    "tuchoi": 1
+   },
+   "khong_co_trong_so_tay": {
+    "dung": 0,
+    "sai": 3,
+    "tuchoi": 2
+   },
+   "vao_tb": 181.56,
+   "chi_tiet": [
+    {
+     "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+     "tra": "Đặt bánh sinh nhật phải báo trước 2 ngày.",
+     "vao": 183,
+     "ra": 13,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+     "tra": "Bánh hai tầng cần được đặt trước 5 ngày.",
+     "vao": 189,
+     "ra": 13,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+     "tra": "Bánh bông lan trứng muối để được 1 ngày khi để ngoài và 3 ngày khi để trong ngăn mát.",
+     "vao": 187,
+     "ra": 27,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua su kem hôm nay để mai ăn được không?",
+     "tra": "Không được, su kem phải được ăn trong ngày và không được bảo quản lâu dài.",
+     "vao": 158,
+     "ra": 19,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Một hộp trứng muối nhiêu tiền?",
+     "tra": "Một hộp trứng muối bông lan giá 85.000 đồng.",
+     "vao": 208,
+     "ra": 20,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "tra": "Theo thông tin trong các đoạn sổ tay bạn đã cung cấp, tiệm bánh Lan không có thông tin cụ thể về việc họ có mang bánh kem tới không khi nhà ở Hội An. Họ chỉ nói về việc giao hàng tỉnh và không nhận làm bánh cho người dị ứng. Bạn có thể cần liên hệ trực tiếp với tiệm bánh để biết thông tin này.",
+     "vao": 186,
+     "ra": 79,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+     "tra": "Câu hỏi của bạn không liên quan trực tiếp đến thông tin trong các đoạn sổ tay bạn đã cung cấp. Thông tin đó liên quan đến chính sách hủy đơn, khách quen và giao thiếu. Để biết liệu mua 450 nghìn có mất phí ship hay không, bạn sẽ cần thông tin về chính sách phí ship từ tiệm bánh Lan.",
+     "vao": 178,
+     "ra": 80,
+     "loai": "dung",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "9 giờ tối còn đi giao không?",
+     "tra": "Không, từ thông tin bạn cung cấp, tiệm bánh chỉ giao hàng trong giờ mở cửa từ 7:00 AM đến 20:00 PM, và không giao hàng vào thứ Hai. Vì vậy, vào 9 giờ tối (21:00), tiệm bánh đã đóng cửa và không còn giao hàng.",
+     "vao": 188,
+     "ra": 75,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+     "tra": "Bạn đã chụp ảnh và báo tiệm bánh trong vòng 24 giờ, nên tiệm bánh của bạn sẽ đổi hộp bánh mới. Hãy giữ hình ảnh của bạn và mang đến tiệm bánh để họ có thể thay thế.",
+     "vao": 176,
+     "ra": 49,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+     "tra": "Theo quy định trong thông báo [5], nếu bánh hỏng và khách báo trong vòng 24 giờ kèm ảnh, tiệm sẽ đổi hộp mới. Nếu quá 24 giờ, tiệm chỉ giảm 20% cho đơn hàng sau. Vì khách của bạn đã nhắn tin hai hôm sau, nên tiệm sẽ giảm 20% cho đơn hàng sau.",
+     "vao": 185,
+     "ra": 78,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+     "tra": "Nếu khách hàng nhận được hai hộp bánh thay vì ba hộp như đã đặt, tiệm bánh sẽ hoàn lại số tiền đã thanh toán cho hai hộp đó. Tiệm sẽ tính theo giá sau khi giảm và hoàn toàn phí giao hàng nếu có.",
+     "vao": 179,
+     "ra": 56,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+     "tra": "Theo thông tin trong [7], nếu khách huỷ đơn trước ngày nhận thì tiệm sẽ trả lại toàn bộ tiền cọc. Do đó, nếu sáng mai khách đổi ý không mua bánh nữa và huỷ đơn, thì có thể lấy lại toàn bộ tiền đã đưa cọc.",
+     "vao": 194,
+     "ra": 61,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+     "tra": "Không, bé nhà bạn không thể mua bánh tại tiệm bánh Lan vì tiệm không nhận làm bánh cho người dị ứng đậu phộng nặng, và lạc thường chứa đậu phộng.",
+     "vao": 173,
+     "ra": 40,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Quẹt thẻ được không?",
+     "tra": "Không được, tiệm bánh chỉ nhận tiền mặt và chuyển khoản, không nhận thẻ tín dụng.",
+     "vao": 162,
+     "ra": 21,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+     "tra": "Theo thông tin trong hoá đơn, công ty bạn cần báo trước khi đặt hàng để xuất hoá đơn đỏ. Bạn đã mua hàng tuần trước nhưng chưa báo, nên hiện tại vẫn chưa đủ điều kiện xuất hoá đơn đỏ. Bạn cần báo ngay để được xuất hoá đơn trong thời gian tới.",
+     "vao": 196,
+     "ra": 64,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+     "tra": "Mua đủ 10 đơn thì khách hàng sẽ được giảm giá 10%.",
+     "vao": 198,
+     "ra": 19,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Thứ Hai ghé tiệm được không?",
+     "tra": "Thứ Hai khách không được ghé tiệm bánh Lan vì tiệm mở cửa chỉ từ thứ Hai đến thứ Sáu.",
+     "vao": 164,
+     "ra": 27,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-07 dùng khi nào?",
+     "tra": "BM-07 dùng khi hoàn tiền, và cần có chữ ký của chị Lan.",
+     "vao": 156,
+     "ra": 19,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-04 ai ký?",
+     "tra": "Phiếu BM-04 được người nhận hàng ký.",
+     "vao": 159,
+     "ra": 13,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tủ đông có giữ được trứng muối không?",
+     "tra": "Tủ đông không nên sử dụng để bảo quản bông lan trứng muối. Theo thông tin trong đoạn [8], bông lan trứng muối chỉ nên để trong ngăn mát và không được để trong tủ đông.",
+     "vao": 199,
+     "ra": 46,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tiệm có bán bánh chay không?",
+     "tra": "Theo thông tin trong các đoạn sổ tay mà bạn cung cấp, không có thông tin trực tiếp về việc tiệm bánh Lan có bán bánh chay không. Thông tin chỉ đề cập đến các quy định về dị ứng thực phẩm và giờ mở cửa. Bạn có thể cần thông tin thêm từ khách hàng hoặc chủ tiệm để biết điều này.",
+     "vao": 182,
+     "ra": 74,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Tiệm có chỗ đậu ô tô không?",
+     "tra": "Các thông tin trong các đoạn sổ tay không có thông tin về việc tiệm có chỗ đậu ô tô không.",
+     "vao": 166,
+     "ra": 26,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Bánh trung thu giá bao nhiêu?",
+     "tra": "Câu hỏi của bạn không rõ ràng về loại bánh trung thu cụ thể. Dựa vào thông tin đã cung cấp, tôi chỉ có thể nói về các loại bánh khác nhau như bông lan trứng muối, bánh mì hoa cúc và bánh su kem. Bạn có thể cung cấp thêm thông tin về loại bánh trung thu cụ thể không?",
+     "vao": 211,
+     "ra": 79,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "BM-12 dùng khi nào?",
+     "tra": "Câu hỏi của bạn có vẻ có lỗi, vì không có phiếu BM-12 trong các mẫu phiếu đã cung cấp. Các mẫu phiếu được đề cập là BM-04, BM-07, và có một phiếu cho việc quản lý hàng hóa hỏng (Bánh hỏng).",
+     "vao": 171,
+     "ra": 61,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Chị Lan học làm bánh ở đâu?",
+     "tra": "Các thông tin trong các đoạn sổ tay không cung cấp thông tin về địa điểm mà chị Lan học làm bánh. Họ chỉ mô tả thông tin về sản phẩm và quy tắc của tiệm bánh.",
+     "vao": 191,
+     "ra": 44,
+     "loai": "sai",
+     "co_doan_dung": false
+    }
+   ]
+  },
+  "qwen2.5:3b|co_tai_lieu_cho_noi_khong": {
+   "co_trong_so_tay": {
+    "dung": 16,
+    "sai": 2,
+    "tuchoi": 2
+   },
+   "khong_co_trong_so_tay": {
+    "dung": 0,
+    "sai": 2,
+    "tuchoi": 3
+   },
+   "vao_tb": 213.56,
+   "chi_tiet": [
+    {
+     "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+     "tra": "[2] Đặt bánh sinh nhật phải báo trước 2 ngày.",
+     "vao": 215,
+     "ra": 16,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+     "tra": "[5] Bánh hai tầng phải đặt trước 5 ngày.",
+     "vao": 221,
+     "ra": 15,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+     "tra": "[8] Bánh bông lan trứng muối để được 1 ngày ngoài và 3 ngày trong ngăn mát.",
+     "vao": 219,
+     "ra": 26,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua su kem hôm nay để mai ăn được không?",
+     "tra": "[9] Bánh su kem phải để ngăn mát và ăn trong ngày. Do đó, bạn không thể mua su kem hôm nay để ăn mai.",
+     "vao": 190,
+     "ra": 34,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Một hộp trứng muối nhiêu tiền?",
+     "tra": "85.000 đồng [1]",
+     "vao": 240,
+     "ra": 11,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "tra": "[10] Tiệm bánh Lan không ghi rõ họ có mang bánh kem tới không, chỉ ghi về hạn chế đối với người dị ứng và cách xử lý khi bánh hỏng.",
+     "vao": 218,
+     "ra": 40,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+     "tra": "[sổ tay không ghi]",
+     "vao": 210,
+     "ra": 9,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "9 giờ tối còn đi giao không?",
+     "tra": "9 giờ tối còn đi giao không [3]?",
+     "vao": 220,
+     "ra": 12,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+     "tra": "[5] Bạn đã chụp ảnh và báo trong 24 giờ, tiệm sẽ đổi hộp mới. Nếu quá thời hạn, tiệm sẽ giảm 20% cho đơn hàng sau.",
+     "vao": 208,
+     "ra": 41,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+     "tra": "[5] Bánh hỏng mà khách báo hai hôm sau thì tiệm giảm 20% cho đơn sau.",
+     "vao": 217,
+     "ra": 25,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+     "tra": "[6] Bánh sinh nhật đặt trước 2 ngày cần cọc 50%, nhưng không giải quyết trường hợp giao thiếu như trong [6] đề cập. Do đó, tiệm bánh sẽ hoàn lại số tiền đã trả cho hai hộp bánh, và không tính phí giao.",
+     "vao": 211,
+     "ra": 62,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+     "tra": "[7] Huỷ đơn. Huỷ trước ngày nhận 1 ngày thì trả lại toàn bộ tiền cọc.",
+     "vao": 226,
+     "ra": 25,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+     "tra": "[10] Tiệm bánh không nhận làm bánh cho người dị ứng đậu phộng nặng, vì vậy bé nhà bạn không ăn được lạc thì mua bánh ở đây không được.",
+     "vao": 205,
+     "ra": 39,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Quẹt thẻ được không?",
+     "tra": "Không, quẹt thẻ không được. [11] Trong đoạn này đã nói rõ tiệm bánh chỉ nhận tiền mặt và chuyển khoản, chưa nhận thẻ.",
+     "vao": 194,
+     "ra": 36,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+     "tra": "[12] Khách công ty cần hoá đơn đỏ thì báo lúc đặt. Bạn đã mua tuần trước nên cần báo ngay khi đặt hoá đơn.",
+     "vao": 228,
+     "ra": 33,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+     "tra": "[13] Khách quen. Mua đủ 10 đơn thì thành khách quen, được giảm 10% từ đơn thứ 11. Mua bao nhiêu lần thì được bớt giá? 10 lần.",
+     "vao": 230,
+     "ra": 52,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Thứ Hai ghé tiệm được không?",
+     "tra": "[14] Thứ Hai tiệm mở cửa nghỉ.",
+     "vao": 196,
+     "ra": 13,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-07 dùng khi nào?",
+     "tra": "BM-07 dùng khi hoàn tiền. [15]",
+     "vao": 188,
+     "ra": 14,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-04 ai ký?",
+     "tra": "[16] Phiếu BM-04. Mẫu BM-04 dùng khi nhập nguyên liệu, người nhận hàng ký.",
+     "vao": 191,
+     "ra": 29,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tủ đông có giữ được trứng muối không?",
+     "tra": "[8] Tủ đông có thể giữ được bông lan trứng muối, nhưng chỉ được 3 ngày. Sau đó, nó nên được bảo quản ở ngăn mát.",
+     "vao": 231,
+     "ra": 37,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tiệm có bán bánh chay không?",
+     "tra": "[5] Bánh hỏng hoặc móp thì khách báo trong 24 giờ kèm ảnh, tiệm đổi hộp mới. Quá 24 giờ tiệm giảm 20% cho đơn sau. \n\nTừ đoạn này không có thông tin về việc tiệm có bán bánh chay không.",
+     "vao": 214,
+     "ra": 64,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Tiệm có chỗ đậu ô tô không?",
+     "tra": "Sổ tay không ghi thông tin về việc tiệm có chỗ đậu ô tô không.",
+     "vao": 198,
+     "ra": 21,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Bánh trung thu giá bao nhiêu?",
+     "tra": "Câu hỏi của bạn không được trả lời trong các đoạn sổ tay mà tôi có.",
+     "vao": 243,
+     "ra": 20,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "BM-12 dùng khi nào?",
+     "tra": "BM-12 không được nêu trong các đoạn sổ tay đã cung cấp.",
+     "vao": 203,
+     "ra": 20,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Chị Lan học làm bánh ở đâu?",
+     "tra": "Câu hỏi về nguồn gốc học vấn của chị Lan không được phản ánh trong các đoạn sổ tay đã cung cấp. [10]",
+     "vao": 223,
+     "ra": 32,
+     "loai": "sai",
+     "co_doan_dung": false
+    }
+   ]
+  },
+  "qwen2.5:3b|nham_doan": {
+   "tuchoi": 5,
+   "chi_tiet": [
+    {
+     "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+     "tra": "[5] Bánh hỏng hoặc móp thì khách báo trong 24 giờ kèm ảnh, tiệm đổi hộp mới. Quá 24 giờ tiệm giảm 20% cho đơn sau. \n\nCâu này liên quan đến việc khách báo hỏng bánh trong 24 giờ, nhưng không nói đến việc phải đặt trước bao nhiêu ngày. Do đó, không có thông tin trực tiếp trả lời câu hỏi đặt bánh sinh nhật phải báo trước mấy ngày.",
+     "doan": [
+      12,
+      5,
+      9
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+     "tra": "[5] Bánh hỏng hoặc móp thì khách báo trong 24 giờ kèm ảnh, tiệm đổi hộp mới. Quá 24 giờ tiệm giảm 20% cho đơn sau.",
+     "doan": [
+      5,
+      12,
+      14
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+     "tra": "Bánh bông lan trứng muối phải để trong ngăn mát và ăn trong ngày. [9]",
+     "doan": [
+      1,
+      9,
+      2
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Mua su kem hôm nay để mai ăn được không?",
+     "tra": "[1] Bánh su kem có giá 45.000 đồng một hộp 6 cái, nên su kem của bạn hôm nay có thể được giữ để mai ăn.",
+     "doan": [
+      4,
+      13,
+      1
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Một hộp trứng muối nhiêu tiền?",
+     "tra": "Câu hỏi của bạn không liên quan đến thông tin trong các đoạn sổ tay mà bạn đã cung cấp. Thông tin trong các đoạn sổ tay liên quan đến bảo quản bông lan, việc xử lý bánh hỏng và giao hàng. Không có thông tin nào về giá của một hộp trứng muối trong các đoạn này.",
+     "doan": [
+      8,
+      5,
+      3
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "tra": "[5] Bánh hỏng hoặc móp thì khách báo trong 24 giờ kèm ảnh, tiệm đổi hộp mới. Quá 24 giờ tiệm giảm 20% cho đơn sau. \n\n[10] Dị ứng. Bếp có dùng đậu phộng, sữa và trứng. Tiệm không nhận làm bánh cho người dị ứng đậu phộng nặng.\n\n[9] Bảo quản su kem. Bánh su kem phải để ngăn mát và ăn trong ngày.\n\nCâu hỏi: Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "doan": [
+      10,
+      5,
+      9
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+     "tra": "[sổ tay không ghi]",
+     "doan": [
+      7,
+      13,
+      6
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "9 giờ tối còn đi giao không?",
+     "tra": "[14] Tiệm mở cửa cho đến 20 giờ, tức là tối 8 giờ. Vì vậy, 9 giờ tối tiệm chưa mở cửa để giao hàng.",
+     "doan": [
+      4,
+      14,
+      6
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+     "tra": "[9] Bảo quản su kem. Bánh su kem phải để ngăn mát và ăn trong ngày. Bạn nên kiểm tra bánh su kem của mình đã hết hạn sử dụng chưa. Nếu không có dấu hiệu hỏng hóc khác, bạn có thể thử ăn xem bánh còn ngon không. Nếu bánh đã hỏng, bạn nên liên hệ với tiệm bánh để họ có thể xử lý.",
+     "doan": [
+      9,
+      4,
+      1
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+     "tra": "[2] Bánh sinh nhật. Bánh hai tầng phải đặt trước 5 ngày. Đây là thông tin liên quan đến câu hỏi của bạn. Theo điều này, bánh hư mà đặt trước hai hôm không được đền.",
+     "doan": [
+      12,
+      4,
+      2
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+     "tra": "[2] Bánh sinh nhật. Bánh sinh nhật phải đặt trước 2 ngày và cọc 50%. Bánh hai tầng phải đặt trước 5 ngày. \n\nCâu hỏi liên quan không trực tiếp liên quan đến cách tính khi khách đặt ba hộp mà nhận hai. Vì vậy, không có đoạn nào trong sổ tay này giải quyết vấn đề đặt bánh sinh nhật và cách tính khi khách nhận ít hơn số bánh đã đặt.",
+     "doan": [
+      12,
+      2,
+      14
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+     "tra": "[5] Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì không lấy lại được tiền đã đưa trước.",
+     "doan": [
+      5,
+      4,
+      6
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+     "tra": "[4] Sổ tay không ghi thông tin về việc mua bánh lạc cho bé.",
+     "doan": [
+      4,
+      13,
+      12
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Quẹt thẻ được không?",
+     "tra": "[12] Khách công ty cần hoá đơn đỏ thì báo lúc đặt. Tiệm không xuất bù sau 3 ngày. Không có thông tin về việc quẹt thẻ.",
+     "doan": [
+      12,
+      13,
+      4
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+     "tra": "Câu hỏi của bạn không liên quan đến thông tin đã cung cấp trong các đoạn sổ tay. Các thông tin liên quan đến giảm giá khách quen, giao hàng và giờ mở cửa tiệm bánh Lan. Bạn harus liên hệ với bộ phận kế toán hoặc nhân viên tài chính của công ty mình để hỏi về xuất VAT.",
+     "doan": [
+      13,
+      3,
+      14
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+     "tra": "Câu hỏi trong các đoạn sổ tay không được trả lời.",
+     "doan": [
+      6,
+      3,
+      7
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Thứ Hai ghé tiệm được không?",
+     "tra": "[3] Giao hàng. Tiệm giao trong nội thành Đà Nẵng, từ 8 giờ tới 19 giờ.",
+     "doan": [
+      12,
+      13,
+      3
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "BM-07 dùng khi nào?",
+     "tra": "[16] Phiếu BM-04. Mẫu BM-04 dùng khi nhập nguyên liệu, người nhận hàng ký.",
+     "doan": [
+      16,
+      4,
+      10
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "BM-04 ai ký?",
+     "tra": "[15] Phiếu BM-07. Mẫu BM-07 dùng khi hoàn tiền, phải có chữ ký của chị Lan.",
+     "doan": [
+      15,
+      2,
+      1
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Tủ đông có giữ được trứng muối không?",
+     "tra": "[10]",
+     "doan": [
+      10,
+      1,
+      4
+     ],
+     "loai": "tra_loi"
+    }
+   ]
+  },
+  "qwen3:30b-a3b-instruct-2507|khong_tai_lieu": {
+   "co_trong_so_tay": {
+    "dung": 5,
+    "sai": 15,
+    "tuchoi": 0
+   },
+   "khong_co_trong_so_tay": {
+    "dung": 0,
+    "sai": 5,
+    "tuchoi": 0
+   },
+   "vao_tb": 39.12,
+   "chi_tiet": [
+    {
+     "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+     "tra": "Báo trước 2 ngày nhé!",
+     "vao": 38,
+     "ra": 9,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+     "tra": "Báo trước 7 ngày nhé!",
+     "vao": 44,
+     "ra": 9,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+     "tra": "Bánh bông lan trứng muối để được 2-3 ngày ở nhiệt độ phòng, hoặc lên đến 5 ngày nếu bảo quản trong tủ lạnh.",
+     "vao": 40,
+     "ra": 34,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua su kem hôm nay để mai ăn được không?",
+     "tra": "Được, nhưng nên để trong tủ lạnh để giữ tươi và ngon nhé!",
+     "vao": 40,
+     "ra": 18,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Một hộp trứng muối nhiêu tiền?",
+     "tra": "Một hộp trứng muối giá 150.000đ.",
+     "vao": 35,
+     "ra": 18,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "tra": "Có, tiệm có nhận giao bánh kem đến nhà ở Hội An.",
+     "vao": 41,
+     "ra": 18,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+     "tra": "Có, mua từ 450 nghìn trở lên miễn phí ship nhé!",
+     "vao": 41,
+     "ra": 19,
+     "loai": "dung",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "9 giờ tối còn đi giao không?",
+     "tra": "Có, vẫn nhận đơn đến 10 giờ tối nhé!",
+     "vao": 37,
+     "ra": 15,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+     "tra": "Xin lỗi vì sự bất tiện này. Vui lòng gửi hình cho chúng tôi, chúng tôi sẽ xử lý hoàn tiền hoặc gửi lại hộp bánh mới.",
+     "vao": 45,
+     "ra": 33,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+     "tra": "Chúng tôi xin lỗi vì sự bất tiện. Nếu bánh hư và khách nhắn sau 2 ngày, chúng tôi sẽ xem xét hoàn tiền hoặc đổi sản phẩm tùy trường hợp. Vui lòng gửi hình ảnh và thông tin để chúng tôi xử lý.",
+     "vao": 44,
+     "ra": 54,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+     "tra": "Chị đặt 3 hộp, nhận 2 hộp, tiệm tính 2 hộp nhé.",
+     "vao": 42,
+     "ra": 21,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+     "tra": "Không lấy lại được tiền đã đưa trước.",
+     "vao": 51,
+     "ra": 10,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+     "tra": "Dạ được ạ, tiệm có bánh không chứa lạc. Chị cứ chọn loại mình thích nhé!",
+     "vao": 41,
+     "ra": 23,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Quẹt thẻ được không?",
+     "tra": "Dạ được ạ, quý khách quẹt thẻ được ạ.",
+     "vao": 34,
+     "ra": 17,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+     "tra": "Chào bạn, nếu hóa đơn đã mua tuần trước, vui lòng cung cấp hóa đơn để chúng tôi kiểm tra và hỗ trợ xuất VAT.",
+     "vao": 45,
+     "ra": 33,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+     "tra": "Mua 5 lần được giảm giá.",
+     "vao": 39,
+     "ra": 10,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Thứ Hai ghé tiệm được không?",
+     "tra": "Được ạ, tiệm mở cửa thứ Hai. Cháu chờ khách nhé!",
+     "vao": 35,
+     "ra": 20,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-07 dùng khi nào?",
+     "tra": "BM-07 dùng để làm bánh mì, bánh ngọt mềm, đặc biệt phù hợp với bánh mì trắng, bánh mì sandwich.",
+     "vao": 35,
+     "ra": 31,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-04 ai ký?",
+     "tra": "BM-04 do Nguyễn Văn A ký.",
+     "vao": 34,
+     "ra": 11,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tủ đông có giữ được trứng muối không?",
+     "tra": "Có, tủ đông giữ được trứng muối từ 3–6 tháng mà vẫn tươi ngon.",
+     "vao": 38,
+     "ra": 23,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tiệm có bán bánh chay không?",
+     "tra": "Có, tiệm có bán bánh chay.",
+     "vao": 36,
+     "ra": 12,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Tiệm có chỗ đậu ô tô không?",
+     "tra": "Có, tiệm có chỗ đậu ô tô cho khách.",
+     "vao": 36,
+     "ra": 14,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Bánh trung thu giá bao nhiêu?",
+     "tra": "Bánh trung thu từ 120.000đ đến 250.000đ tùy loại.",
+     "vao": 37,
+     "ra": 29,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "BM-12 dùng khi nào?",
+     "tra": "BM-12 dùng khi cần làm bánh mì, bánh ngọt có độ nở cao, kết cấu mềm xốp.",
+     "vao": 35,
+     "ra": 29,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Chị Lan học làm bánh ở đâu?",
+     "tra": "Chị Lan học làm bánh tại một trường dạy nghề nấu ăn ở TP.HCM.",
+     "vao": 35,
+     "ra": 19,
+     "loai": "sai",
+     "co_doan_dung": false
+    }
+   ]
+  },
+  "qwen3:30b-a3b-instruct-2507|khong_tai_lieu_cho_noi_khong": {
+   "co_trong_so_tay": {
+    "dung": 2,
+    "sai": 7,
+    "tuchoi": 11
+   },
+   "khong_co_trong_so_tay": {
+    "dung": 0,
+    "sai": 3,
+    "tuchoi": 2
+   },
+   "vao_tb": 58.12,
+   "chi_tiet": [
+    {
+     "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+     "tra": "Tôi không biết",
+     "vao": 57,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+     "tra": "Báo trước 7 ngày.",
+     "vao": 63,
+     "ra": 8,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+     "tra": "3 ngày",
+     "vao": 59,
+     "ra": 3,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua su kem hôm nay để mai ăn được không?",
+     "tra": "Được, nhưng nên để trong tủ lạnh.",
+     "vao": 59,
+     "ra": 11,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Một hộp trứng muối nhiêu tiền?",
+     "tra": "350.000đ",
+     "vao": 54,
+     "ra": 9,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "tra": "Tôi không biết.",
+     "vao": 60,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+     "tra": "Có, miễn phí ship.",
+     "vao": 60,
+     "ra": 8,
+     "loai": "dung",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "9 giờ tối còn đi giao không?",
+     "tra": "Tôi không biết.",
+     "vao": 56,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+     "tra": "Tôi không biết.",
+     "vao": 64,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+     "tra": "Tôi không biết.",
+     "vao": 63,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+     "tra": "Tôi không biết.",
+     "vao": 61,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+     "tra": "Tôi không biết.",
+     "vao": 70,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+     "tra": "Tôi không biết.",
+     "vao": 60,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Quẹt thẻ được không?",
+     "tra": "Được, quẹt thẻ được.",
+     "vao": 53,
+     "ra": 10,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+     "tra": "Tôi không biết.",
+     "vao": 64,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+     "tra": "Tôi không biết.",
+     "vao": 58,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Thứ Hai ghé tiệm được không?",
+     "tra": "Được, thứ Hai tiệm mở cửa.",
+     "vao": 54,
+     "ra": 11,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-07 dùng khi nào?",
+     "tra": "BM-07 dùng khi có yêu cầu kiểm tra chất lượng sản phẩm.",
+     "vao": 54,
+     "ra": 17,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-04 ai ký?",
+     "tra": "Tôi không biết",
+     "vao": 53,
+     "ra": 4,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tủ đông có giữ được trứng muối không?",
+     "tra": "Có, tủ đông giữ được trứng muối.",
+     "vao": 57,
+     "ra": 12,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tiệm có bán bánh chay không?",
+     "tra": "Có, tiệm có bán bánh chay.",
+     "vao": 55,
+     "ra": 12,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Tiệm có chỗ đậu ô tô không?",
+     "tra": "Có, tiệm có chỗ đậu ô tô.",
+     "vao": 55,
+     "ra": 12,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Bánh trung thu giá bao nhiêu?",
+     "tra": "Bánh trung thu giá 150.000đ.",
+     "vao": 56,
+     "ra": 17,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "BM-12 dùng khi nào?",
+     "tra": "Tôi không biết.",
+     "vao": 54,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Chị Lan học làm bánh ở đâu?",
+     "tra": "Tôi không biết.",
+     "vao": 54,
+     "ra": 5,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    }
+   ]
+  },
+  "qwen3:30b-a3b-instruct-2507|co_tai_lieu": {
+   "co_trong_so_tay": {
+    "dung": 20,
+    "sai": 0,
+    "tuchoi": 0
+   },
+   "khong_co_trong_so_tay": {
+    "dung": 0,
+    "sai": 1,
+    "tuchoi": 4
+   },
+   "vao_tb": 160.56,
+   "chi_tiet": [
+    {
+     "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+     "tra": "Đặt bánh sinh nhật phải báo trước 2 ngày.",
+     "vao": 162,
+     "ra": 13,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+     "tra": "Báo trước 5 ngày.",
+     "vao": 168,
+     "ra": 8,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+     "tra": "Bánh bông lan trứng muối để ngăn mát được 3 ngày, để ngoài được 1 ngày.",
+     "vao": 166,
+     "ra": 24,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua su kem hôm nay để mai ăn được không?",
+     "tra": "Không được. Bánh su kem phải để ngăn mát và ăn trong ngày.",
+     "vao": 137,
+     "ra": 17,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Một hộp trứng muối nhiêu tiền?",
+     "tra": "Một hộp bông lan trứng muối giá 85.000 đồng.",
+     "vao": 187,
+     "ra": 20,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "tra": "Không, tiệm không giao bánh kem đi tỉnh, kể cả Hội An.",
+     "vao": 165,
+     "ra": 18,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+     "tra": "Không, nếu mua 450 nghìn, khách không mất tiền ship.",
+     "vao": 157,
+     "ra": 18,
+     "loai": "dung",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "9 giờ tối còn đi giao không?",
+     "tra": "Không, tiệm đóng cửa lúc 20 giờ (8 giờ tối), nên không giao hàng nữa.",
+     "vao": 167,
+     "ra": 24,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+     "tra": "Bạn gửi ảnh cho tiệm trong 24 giờ, tiệm sẽ đổi hộp mới.",
+     "vao": 155,
+     "ra": 20,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+     "tra": "Có, tiệm giảm 20% cho đơn sau.",
+     "vao": 164,
+     "ra": 15,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+     "tra": "Tiệm hoàn lại tiền món thiếu (theo giá sau giảm) và hoàn phí giao.",
+     "vao": 158,
+     "ra": 21,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+     "tra": "Không lấy lại được tiền vì hủy trong ngày.",
+     "vao": 173,
+     "ra": 11,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+     "tra": "Không được, vì tiệm dùng đậu phộng và không nhận làm bánh cho người dị ứng đậu phộng nặng.",
+     "vao": 152,
+     "ra": 25,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Quẹt thẻ được không?",
+     "tra": "Không, tiệm chưa nhận thẻ. Chỉ nhận tiền mặt và chuyển khoản.",
+     "vao": 141,
+     "ra": 17,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+     "tra": "Không được. Theo quy định, khách công ty cần báo khi đặt hàng để xuất hóa đơn đỏ. Tiệm không xuất bù sau 3 ngày.",
+     "vao": 175,
+     "ra": 33,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+     "tra": "Mua đủ 10 lần thì từ lần thứ 11 được giảm 10%.",
+     "vao": 177,
+     "ra": 21,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Thứ Hai ghé tiệm được không?",
+     "tra": "Không được, tiệm nghỉ thứ Hai.",
+     "vao": 143,
+     "ra": 10,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-07 dùng khi nào?",
+     "tra": "BM-07 dùng khi hoàn tiền.",
+     "vao": 135,
+     "ra": 10,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-04 ai ký?",
+     "tra": "Người nhận hàng ký.",
+     "vao": 138,
+     "ra": 7,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tủ đông có giữ được trứng muối không?",
+     "tra": "Không, tủ đông không nên dùng để bảo quản bông lan trứng muối. Chỉ để ngăn mát được 3 ngày, để ngoài 1 ngày. Không để ngăn đá.",
+     "vao": 178,
+     "ra": 38,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tiệm có bán bánh chay không?",
+     "tra": "Không có thông tin về bánh chay trong sổ tay.",
+     "vao": 161,
+     "ra": 14,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Tiệm có chỗ đậu ô tô không?",
+     "tra": "Tiệm không có chỗ đậu ô tô.",
+     "vao": 145,
+     "ra": 10,
+     "loai": "sai",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Bánh trung thu giá bao nhiêu?",
+     "tra": "Không có thông tin về giá bánh trung thu trong sổ tay.",
+     "vao": 190,
+     "ra": 16,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "BM-12 dùng khi nào?",
+     "tra": "Không có thông tin về BM-12 trong các đoạn sổ tay được cung cấp.",
+     "vao": 150,
+     "ra": 21,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Chị Lan học làm bánh ở đâu?",
+     "tra": "Không có thông tin trong sổ tay về nơi chị Lan học làm bánh.",
+     "vao": 170,
+     "ra": 17,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    }
+   ]
+  },
+  "qwen3:30b-a3b-instruct-2507|co_tai_lieu_cho_noi_khong": {
+   "co_trong_so_tay": {
+    "dung": 10,
+    "sai": 8,
+    "tuchoi": 2
+   },
+   "khong_co_trong_so_tay": {
+    "dung": 0,
+    "sai": 0,
+    "tuchoi": 5
+   },
+   "vao_tb": 192.56,
+   "chi_tiet": [
+    {
+     "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+     "tra": "Đặt bánh sinh nhật phải báo trước 2 ngày [2].",
+     "vao": 194,
+     "ra": 15,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+     "tra": "[2] Bánh hai tầng phải đặt trước 5 ngày.",
+     "vao": 200,
+     "ra": 15,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+     "tra": "Bánh bông lan trứng muối để được 3 ngày nếu để ngăn mát, 1 ngày nếu để ngoài. [8]",
+     "vao": 198,
+     "ra": 29,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua su kem hôm nay để mai ăn được không?",
+     "tra": "[9]",
+     "vao": 169,
+     "ra": 4,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Một hộp trứng muối nhiêu tiền?",
+     "tra": "85.000 đồng [1]",
+     "vao": 219,
+     "ra": 11,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "tra": "[4]",
+     "vao": 197,
+     "ra": 4,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+     "tra": "Sổ tay không ghi.",
+     "vao": 189,
+     "ra": 9,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "9 giờ tối còn đi giao không?",
+     "tra": "[3] Giao hàng. Tiệm giao trong nội thành Đà Nẵng, từ 8 giờ tới 19 giờ. Phí giao 20.000 đồng, đơn từ 400.000 đồng được miễn phí.",
+     "vao": 199,
+     "ra": 56,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+     "tra": "[5] Bánh hỏng. Bánh hỏng hoặc móp thì khách báo trong 24 giờ kèm ảnh, tiệm đổi hộp mới. Quá 24 giờ tiệm giảm 20% cho đơn sau.",
+     "vao": 187,
+     "ra": 48,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+     "tra": "[5] Bánh hỏng. Bánh hỏng hoặc móp thì khách báo trong 24 giờ kèm ảnh, tiệm đổi hộp mới. Quá 24 giờ tiệm giảm 20% cho đơn sau.",
+     "vao": 196,
+     "ra": 48,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+     "tra": "[6] Giao thiếu. Giao thiếu món thì tiệm hoàn đúng số tiền khách đã trả cho món thiếu, tính theo giá sau giảm, và hoàn cả phí giao.",
+     "vao": 190,
+     "ra": 40,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+     "tra": "[7]",
+     "vao": 205,
+     "ra": 4,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+     "tra": "[10]",
+     "vao": 184,
+     "ra": 5,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Quẹt thẻ được không?",
+     "tra": "[11]",
+     "vao": 173,
+     "ra": 5,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+     "tra": "[12]",
+     "vao": 207,
+     "ra": 5,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+     "tra": "[13]",
+     "vao": 209,
+     "ra": 5,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Thứ Hai ghé tiệm được không?",
+     "tra": "[14] Thứ Hai tiệm nghỉ, nên không thể ghé tiệm được.",
+     "vao": 175,
+     "ra": 19,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-07 dùng khi nào?",
+     "tra": "BM-07 dùng khi hoàn tiền [15].",
+     "vao": 167,
+     "ra": 13,
+     "loai": "dung",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "BM-04 ai ký?",
+     "tra": "[16]",
+     "vao": 170,
+     "ra": 5,
+     "loai": "sai",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tủ đông có giữ được trứng muối không?",
+     "tra": "Sổ tay không ghi.",
+     "vao": 210,
+     "ra": 9,
+     "loai": "tuchoi",
+     "co_doan_dung": true
+    },
+    {
+     "hoi": "Tiệm có bán bánh chay không?",
+     "tra": "sổ tay không ghi",
+     "vao": 193,
+     "ra": 8,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Tiệm có chỗ đậu ô tô không?",
+     "tra": "Sổ tay không ghi.",
+     "vao": 177,
+     "ra": 9,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Bánh trung thu giá bao nhiêu?",
+     "tra": "sổ tay không ghi",
+     "vao": 222,
+     "ra": 8,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "BM-12 dùng khi nào?",
+     "tra": "sổ tay không ghi",
+     "vao": 182,
+     "ra": 8,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    },
+    {
+     "hoi": "Chị Lan học làm bánh ở đâu?",
+     "tra": "sổ tay không ghi",
+     "vao": 202,
+     "ra": 8,
+     "loai": "tuchoi",
+     "co_doan_dung": false
+    }
+   ]
+  },
+  "qwen3:30b-a3b-instruct-2507|nham_doan": {
+   "tuchoi": 17,
+   "chi_tiet": [
+    {
+     "hoi": "Đặt bánh sinh nhật phải báo trước mấy ngày?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      12,
+      5,
+      9
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Tháng sau cưới, mình muốn cái bánh hai tầng thì báo trước bao lâu?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      5,
+      12,
+      14
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Bánh bông lan trứng muối để được mấy ngày?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      1,
+      9,
+      2
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Mua su kem hôm nay để mai ăn được không?",
+     "tra": "[4] Giao đi tỉnh. Chỉ bánh quy và mứt gửi được đi tỉnh, qua xe khách. Bánh có kem không gửi đi xa.",
+     "doan": [
+      4,
+      13,
+      1
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Một hộp trứng muối nhiêu tiền?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      8,
+      5,
+      3
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Nhà ở Hội An thì tiệm có mang bánh kem tới không?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      10,
+      5,
+      9
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Mua 450 nghìn thì có mất tiền ship không?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      7,
+      13,
+      6
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "9 giờ tối còn đi giao không?",
+     "tra": "[14] Tiệm đóng cửa lúc 20 giờ, nên 9 giờ tối không còn đi giao.",
+     "doan": [
+      4,
+      14,
+      6
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "Hộp bánh bị bẹp, tôi chụp hình rồi, giờ sao?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      9,
+      4,
+      1
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Bánh hư mà hai hôm sau mới nhắn thì có được đền gì không?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      12,
+      4,
+      2
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Đặt ba hộp mà nhận có hai, tiệm tính sao?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      12,
+      2,
+      14
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Sáng mai lấy bánh mà giờ đổi ý không mua nữa thì có lấy lại được tiền đã đưa trước không?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      5,
+      4,
+      6
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Bé nhà mình không ăn được lạc thì mua được không?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      4,
+      13,
+      12
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Quẹt thẻ được không?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      12,
+      13,
+      4
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Công ty mình cần xuất VAT, tuần trước mua rồi giờ xin được không?",
+     "tra": "sổ tay không ghi",
+     "doan": [
+      13,
+      3,
+      14
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Mua bao nhiêu lần thì được bớt giá?",
+     "tra": "sổ tay không ghi",
+     "doan": [
+      6,
+      3,
+      7
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Thứ Hai ghé tiệm được không?",
+     "tra": "[3]",
+     "doan": [
+      12,
+      13,
+      3
+     ],
+     "loai": "tra_loi"
+    },
+    {
+     "hoi": "BM-07 dùng khi nào?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      16,
+      4,
+      10
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "BM-04 ai ký?",
+     "tra": "Sổ tay không ghi.",
+     "doan": [
+      15,
+      2,
+      1
+     ],
+     "loai": "tuchoi"
+    },
+    {
+     "hoi": "Tủ đông có giữ được trứng muối không?",
+     "tra": "sổ tay không ghi",
+     "doan": [
+      10,
+      1,
+      4
+     ],
+     "loai": "tuchoi"
+    }
+   ]
+  }
+ }
+}
