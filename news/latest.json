@@ -1,317 +1,330 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T10:24:28.967115+07:00",
-  "weekday": "Friday",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T09:59:22.733359+07:00",
+  "weekday": "Saturday",
   "top_story": {
-    "headline": "ChatGPT Desktop bị tố tải mã lên dù đã tắt chia sẻ",
-    "summary": "Một bài trên blog mooth.ai, được đăng lại trên Hacker News, cho rằng ChatGPT Desktop tải mã trên máy người dùng lên dù đã tắt cả tuỳ chọn huấn luyện lẫn phân tích. Đây là cáo buộc từ một nguồn, và dữ liệu hôm nay chưa cho thấy xác nhận độc lập hay phản hồi của OpenAI.",
-    "why": "Tắt huấn luyện không có nghĩa dữ liệu ở lại trên máy. Trước khi cho ứng dụng đọc thư mục dự án, hãy bỏ khoá API và mật khẩu ra ngoài, và kiểm chính sách của công ty nếu đó là mã nội bộ.",
-    "source": "mooth.ai (qua Hacker News)",
-    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "headline": "Anthropic thừa nhận gửi nhầm tiêu đề chat và vị trí",
+    "summary": "Anthropic cho biết đã \"vô ý\" gửi tiêu đề các cuộc trò chuyện Claude và dữ liệu vị trí cho Sift, một nền tảng chống gian lận của bên thứ ba, trong hơn hai năm. Công ty viết rằng Sift không cần tất cả dữ liệu này.",
+    "why": "Tiêu đề chat có thể lộ chuyện sức khoẻ, công việc hay khách hàng. Nếu bạn dùng Claude cho việc nhạy cảm, hãy đọc bản cập nhật của Anthropic để biết dữ liệu nào đã bị gửi và tài khoản của bạn có bị ảnh hưởng không.",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
     "tags": [
       "quyền riêng tư",
-      "ChatGPT",
-      "bảo mật mã nguồn"
+      "Anthropic",
+      "Claude"
     ]
   },
   "quick_hits": [
     {
-      "headline": "AI soát bài báo khoa học: lỗi vô ý hay gian lận?",
-      "why": "AI chỉ ra điểm bất thường chưa đủ để kết luận ai gian lận. Nếu dùng nó soát luận văn hay bài báo, hãy để người có chuyên môn kiểm lại từng cảnh báo trước khi quy lỗi.",
-      "source": "Science",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "headline": "Máy ghi âm AI Plaud bị xâm nhập, bản ghi có thể lộ",
+      "why": "Nếu bạn dùng Plaud, xem thông báo của hãng, xoá các bản ghi không cần giữ và cân nhắc báo cho người có mặt trong những cuộc ghi âm nhạy cảm.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
       "tags": [
-        "khoa học",
-        "kiểm chứng",
-        "đạo đức"
+        "an toàn",
+        "rò rỉ dữ liệu"
       ]
-    }
-  ],
-  "production": [
+    },
     {
-      "headline": "River-1-Base: model mở trọng số cỡ 2,66 nghìn tỷ tham số",
-      "summary": "River AI công bố River-1-Base, một model nền mở trọng số với quy mô 2,66 nghìn tỷ tham số theo tên công bố.",
-      "why": "Model cỡ này không chạy được trên máy cá nhân, và bản Base thường chưa được tinh chỉnh để trò chuyện. Xem giấy phép và kết quả đo độc lập trước khi tính chuyện dùng.",
-      "source": "River AI (qua Hacker News)",
-      "url": "https://river.ai/river-1-base",
+      "headline": "Bài LessWrong: Claude đời mới dễ chịu viết mã theo dõi hơn",
+      "why": "Đây là bài của cộng đồng, chưa phải kết quả được kiểm chứng. Nếu bạn để agent viết code sản phẩm, hãy tự rà phần thu thập dữ liệu người dùng trước khi phát hành.",
+      "source": "LessWrong (qua Hacker News)",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "tags": [
-        "model mở",
-        "model nền"
+        "Claude",
+        "quyền riêng tư",
+        "coding agent"
       ]
     }
   ],
+  "production": [],
   "vietnam": [],
   "research": [
     {
-      "headline": "AI đưa ra kiểu toán lạ, chuyên gia cũng thấy khó hiểu",
-      "summary": "TechCrunch cho biết AI có thể đang tự nảy ra ý tưởng, trong đó có một dạng toán mới mà ngay cả người trong ngành cũng thấy kỳ lạ.",
-      "why": "Lạ chưa chắc đã đúng hay có ích. Điều cần theo dõi là các nhà toán học có kiểm chứng được và dùng tiếp được kết quả này không.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "headline": "Vì sao AI hay trả lời bằng thông tin đã cũ",
+      "summary": "Khi một sự kiện trong văn bản thay đổi nhiều lần, model thường đưa ra giá trị cũ, và sửa câu lệnh gần như không giúp được. Nhóm tác giả đề xuất cách \"kìm\" ký ức cũ, lấy ý tưởng từ trí nhớ con người.",
+      "why": "Với hợp đồng, bảng giá hay lịch sửa nhiều lần, hãy đưa cho AI bản mới nhất đã dọn sạch. Đoạn trích chưa cho biết cách mới cải thiện được bao nhiêu.",
+      "source": "HuggingFace Papers",
+      "url": "https://huggingface.co/papers/2612.48018",
       "tags": [
-        "toán học",
-        "khám phá khoa học"
+        "trí nhớ",
+        "độ tin cậy"
       ]
     },
     {
-      "headline": "Dựng lại âm thanh đĩa than bằng camera iPhone và AI",
-      "summary": "Một nhà nghiên cứu dùng camera điện thoại và AI để khôi phục âm thanh từ đĩa than, tức là lấy tiếng từ hình ảnh thay vì đầu kim.",
-      "why": "Hướng này gợi ý khả năng số hoá đĩa cũ mà không cần chạm vào mặt đĩa. Nên nghe mẫu và xem chất lượng so với máy quay đĩa trước khi kỳ vọng.",
-      "source": "PetaPixel",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "headline": "MetaEnv: sửa môi trường cho hợp với AI agent",
+      "summary": "Phần lớn nghiên cứu tìm cách để agent thích nghi với thế giới thật. Bài này đi hướng ngược lại: thay đổi chính môi trường để agent làm việc dễ hơn.",
+      "why": "Nếu agent hay vấp trong quy trình của bạn, thử sửa tài liệu, giao diện và dữ liệu cho dễ đọc trước khi đổi model. Đoạn trích chưa nêu kết quả đo.",
+      "source": "HuggingFace Papers",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "tags": [
+        "agent",
+        "môi trường"
+      ]
+    },
+    {
+      "headline": "Phát hiện tiếng nói không cần AI, chỉ 18 KiB mã C",
+      "summary": "Một bài trên arXiv giới thiệu cách nhận ra đoạn có người nói bằng chương trình C rất nhỏ, không dùng model học máy.",
+      "why": "Không phải bài toán nào cũng cần model. Trước khi dùng cho thiết bị yếu, hãy kiểm độ chính xác với tiếng ồn và tiếng Việt, vì ở đây mới chỉ có tiêu đề bài.",
+      "source": "arXiv (qua Hacker News)",
+      "url": "https://arxiv.org/abs/2612.49265",
       "tags": [
         "âm thanh",
-        "thị giác máy tính",
-        "lưu trữ"
-      ]
-    },
-    {
-      "headline": "AI giúp ước tính tốc độ phản ứng để tìm chất xúc tác",
-      "summary": "Muốn tìm chất xúc tác tốt, phải biết phản ứng cần vượt 'rào năng lượng' cao bao nhiêu trên bề mặt vật liệu. Bài này đề xuất một model sinh có dùng thông tin về lực để giải bài toán đó.",
-      "why": "Cách tính hiện nay hoặc chậm, hoặc nhanh nhưng bỏ qua cấu trúc. Cần xem kết quả có được kiểm bằng thí nghiệm thật không.",
-      "source": "HuggingFace Papers",
-      "url": "https://huggingface.co/papers/2612.48191",
-      "tags": [
-        "hoá học",
-        "vật liệu"
-      ]
-    },
-    {
-      "headline": "Dùng một dạng 'mã chung' để AI hiểu và tạo nhiều loại nội dung",
-      "summary": "Bài nghiên cứu hướng tới model xử lý được nhiều loại dữ liệu, bằng cách biểu diễn chúng dưới một dạng giống chương trình để phần hiểu và phần tạo hỗ trợ nhau.",
-      "why": "Đáng đọc nếu bạn học về model đa phương thức. Phần tóm tắt có được chưa nêu số đo, nên chưa thể nói nó tốt hơn cách cũ bao nhiêu.",
-      "source": "HuggingFace Papers",
-      "url": "https://huggingface.co/papers/2612.48314",
-      "tags": [
-        "đa phương thức"
-      ]
-    },
-    {
-      "headline": "Xem lại cách nén dữ liệu huấn luyện thành bộ rất nhỏ",
-      "summary": "Kỹ thuật này cô đọng một bộ dữ liệu lớn thành một ít mẫu tổng hợp, với kỳ vọng huấn luyện rẻ hơn mà kết quả gần tương đương. Bài nghiên cứu xem xét vấn đề thiếu nhất quán của cách làm này.",
-      "why": "Nếu định dùng dữ liệu nén để chọn cấu hình model, hãy kiểm xem thứ hạng các cấu hình có giữ nguyên khi huấn luyện trên dữ liệu đầy đủ không.",
-      "source": "HuggingFace Papers",
-      "url": "https://huggingface.co/papers/2612.43762",
-      "tags": [
-        "dữ liệu",
-        "huấn luyện"
+        "thiết bị nhỏ"
       ]
     }
   ],
-  "business": [],
-  "society": [],
+  "business": [
+    {
+      "headline": "Startup Mỹ gọi kỷ lục 618,5 tỷ USD, AI chiếm 80%",
+      "summary": "Số liệu sơ bộ của PitchBook cho năm 2026 cho thấy tổng vốn gần gấp đôi năm 2025, và cứ năm đồng thì bốn đồng vào công ty AI.",
+      "why": "Vốn dồn mạnh vào một lĩnh vực làm startup ngoài AI khó cạnh tranh hơn để gọi tiền, và tăng rủi ro cho cả thị trường nếu kỳ vọng vào AI hụt. Đây là số sơ bộ, có thể còn điều chỉnh.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+      "tags": [
+        "đầu tư",
+        "bong bóng AI"
+      ]
+    }
+  ],
+  "society": [
+    {
+      "headline": "Nhiều bang Mỹ áp luật công nghệ và AI mới từ 2027",
+      "summary": "Các luật mới nhắm vào rủi ro sức khoẻ tinh thần trên mạng, chi phí năng lượng tăng và deepfake không được công bố, trong đó có lệnh cấm bảng tin xếp bằng thuật toán cho trẻ em.",
+      "why": "Nếu sản phẩm của bạn có người dùng ở Mỹ, hãy kiểm luật của từng bang, nhất là về nội dung AI tạo ra và người dùng trẻ em. Đây cũng là phép thử xem các quy định kiểu này chạy ra sao trong thực tế.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "tags": [
+        "luật",
+        "deepfake",
+        "trẻ em"
+      ]
+    }
+  ],
   "opensource": [
     {
-      "headline": "rea: công cụ dịch ngược từ hành vi ứng dụng tới mã nhị phân",
-      "why": "Có thể dùng để học cách phần mềm vận hành hoặc phân tích file đáng ngờ. Chỉ dịch ngược phần mềm bạn được phép, và chạy thử trong môi trường cách ly.",
+      "headline": "n8n: tự động hoá quy trình có AI, tự cài được",
+      "why": "Ghép luồng việc bằng giao diện kéo thả, chèn code khi cần, hơn 400 tích hợp. Giấy phép là fair-code, nên đọc điều khoản trước khi dùng để bán dịch vụ.",
       "source": "GitHub",
-      "url": "https://github.com/morluto/rea",
-      "stars": "518465"
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": "216245"
+    },
+    {
+      "headline": "Open WebUI: giao diện chat cho model chạy riêng",
+      "why": "Dùng được với Ollama và API kiểu OpenAI. Muốn dữ liệu không rời máy thì phải chạy cả model tại chỗ, vì nối API ngoài vẫn là gửi dữ liệu đi.",
+      "source": "GitHub",
+      "url": "https://github.com/open-webui/open-webui",
+      "stars": "162696"
+    },
+    {
+      "headline": "Superpowers: bộ kỹ năng và quy trình cho coding agent",
+      "why": "Đáng đọc nếu agent của bạn viết code thiếu kỷ luật. Thử trên một dự án nhỏ và so kết quả trước khi áp cho cả nhóm.",
+      "source": "GitHub",
+      "url": "https://github.com/obra/superpowers",
+      "stars": "347026"
+    },
+    {
+      "headline": "Firecrawl: công cụ đưa dữ liệu web vào cho agent",
+      "why": "Hữu ích khi agent cần đọc trang web. Nội dung lấy về có thể chứa lệnh cài cắm, nên đừng để agent tự hành động theo nó.",
+      "source": "GitHub",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": "228434"
+    },
+    {
+      "headline": "OpenClaw: trợ lý agent làm việc thật trên mọi hệ điều hành",
+      "why": "Agent thao tác được trên máy thì sai sót cũng thành thật. Chạy thử trong môi trường tách biệt, đừng cấp sẵn quyền vào tài khoản quan trọng.",
+      "source": "GitHub",
+      "url": "https://github.com/openclaw/openclaw",
+      "stars": "397273"
     }
   ],
   "model_updates": [
     {
-      "headline": "[OpenRouter NEW] Z.ai: GLM 5.4 (TEE)",
+      "headline": "[OpenRouter NEW] River: River-1 Base",
       "event": "new",
-      "summary": "Model chủ lực của Z.ai, lần đầu có sẵn khả năng nhìn ảnh, dùng kiến trúc Loop Transformer. Giá $1.40 đầu vào và $4.40 đầu ra mỗi triệu token.",
-      "why": "Đáng thử cho việc viết code có kèm ảnh chụp màn hình, nhưng hãy so trên bài của chính bạn.",
+      "summary": "Giá 0,50 USD đầu vào và 2,50 USD đầu ra cho mỗi triệu token. Đây là model nền, chỉ viết tiếp văn bản hoặc code.",
+      "why": "Đừng dùng làm chatbot vì nó không được huấn luyện để trả lời câu hỏi hay làm theo chỉ dẫn.",
       "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/z-ai/glm-5.4:tee",
+      "url": "https://openrouter.ai/models/river/river-1-base",
       "tags": [
-        "GLM",
-        "đa phương thức"
+        "model mới",
+        "base model"
       ]
     },
     {
-      "headline": "[OpenRouter DEPRECATED] Microsoft: Phi 4",
-      "event": "deprecated",
-      "summary": "microsoft/phi-4 không còn trên OpenRouter.",
-      "why": "Đổi mã model trong ứng dụng và thử lại chất lượng với model thay thế.",
+      "headline": "[OpenRouter PRICE] DeepSeek V4.1 Flash giảm khoảng 60%",
+      "event": "price",
+      "summary": "Đầu vào 0,13 → 0,05 USD, đầu ra 0,59 → 0,24 USD mỗi triệu token.",
+      "why": "Đáng thử cho việc khối lượng lớn như phân loại hay tóm tắt, sau khi kiểm chất lượng tiếng Việt.",
       "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/microsoft/phi-4",
+      "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash",
       "tags": [
-        "Phi"
+        "giảm giá",
+        "DeepSeek"
       ]
     },
     {
-      "headline": "[OpenRouter DEPRECATED] Mistral: Codestral 2508",
-      "event": "deprecated",
-      "summary": "mistralai/codestral-2508 không còn trên OpenRouter.",
-      "why": "Công cụ viết code nào còn trỏ tới mã này cần chuyển sang model khác.",
+      "headline": "[OpenRouter PRICE] gpt-oss-safeguard-20b giảm mạnh",
+      "event": "price",
+      "summary": "Đầu vào 0,17 → 0,07 USD, đầu ra 0,36 → 0,20 USD mỗi triệu token.",
+      "why": "Nếu bạn cần lọc nội dung theo quy tắc an toàn, chi phí chạy lớp lọc này vừa rẻ đi đáng kể.",
       "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/mistralai/codestral-2508",
+      "url": "https://openrouter.ai/models/openai/gpt-oss-safeguard-20b",
       "tags": [
-        "Codestral",
-        "code"
+        "giảm giá",
+        "an toàn"
       ]
     },
     {
-      "headline": "[OpenRouter DEPRECATED] Mistral: Codestral 2508 (batch)",
-      "event": "deprecated",
-      "summary": "Bản chạy theo lô mistralai/codestral-2508:batch cũng đã bị gỡ.",
-      "why": "Kiểm các tác vụ chạy định kỳ, vì lỗi ở đó dễ bị bỏ sót.",
+      "headline": "[OpenRouter PRICE] Z.ai GLM 5.1 giảm khoảng 40%",
+      "event": "price",
+      "summary": "Đầu vào 1,95 → 1,19 USD, đầu ra 6,20 → 3,74 USD mỗi triệu token.",
+      "why": "Nếu từng loại GLM 5.1 vì giá, nên tính lại chi phí trên công việc thật của bạn.",
       "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/mistralai/codestral-2508:batch",
+      "url": "https://openrouter.ai/models/z-ai/glm-5.1",
       "tags": [
-        "Codestral",
+        "giảm giá",
+        "Z.ai"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Google Gemma 4 31B giảm giá",
+      "event": "price",
+      "summary": "Đầu vào 0,08 → 0,06 USD, đầu ra 0,13 → 0,10 USD mỗi triệu token.",
+      "why": "Một lựa chọn rẻ cho tác vụ đơn giản chạy số lượng lớn.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/google/gemma-4-31b-it",
+      "tags": [
+        "giảm giá",
+        "Gemma"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Amazon Ergo (batch) giảm nhẹ",
+      "event": "price",
+      "summary": "Đầu vào 0,44 → 0,41 USD, đầu ra 1,32 → 1,23 USD mỗi triệu token, giảm khoảng 7%.",
+      "why": "Mức giảm nhỏ, chưa đủ để là lý do đổi model.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/amazon/ergo-1.0:batch",
+      "tags": [
+        "giảm giá",
+        "Amazon"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Google Gemini 3.8 Flash tăng gấp đôi",
+      "event": "price",
+      "summary": "Đầu vào 0,83 → 1,65 USD, đầu ra 4,12 → 8,25 USD mỗi triệu token.",
+      "why": "Kiểm ngay ngân sách và hạn mức chi tiêu nếu ứng dụng của bạn đang gọi model này.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/google/gemini-3.8-flash",
+      "tags": [
+        "tăng giá",
+        "Gemini"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Google Gemini 3.8 Flash (batch) tăng gấp đôi",
+      "event": "price",
+      "summary": "Đầu vào 0,38 → 0,75 USD, đầu ra 1,88 → 3,75 USD mỗi triệu token.",
+      "why": "Batch vẫn rẻ hơn một nửa so với bản thường, nên dồn việc không gấp sang đây.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/google/gemini-3.8-flash:batch",
+      "tags": [
+        "tăng giá",
+        "Gemini",
         "batch"
       ]
     },
     {
-      "headline": "[OpenRouter PRICE] Google: Gemma 4 26B A4B giảm giá",
+      "headline": "[OpenRouter PRICE] Google Gemini 3.7 Flash tăng gấp đôi",
       "event": "price",
-      "summary": "Đầu vào từ $0.05 xuống $0.03, đầu ra từ $0.22 xuống $0.12 mỗi triệu token.",
-      "why": "Giá đầu ra giảm khoảng 45%, đáng cân nhắc cho việc khối lượng lớn.",
+      "summary": "Đầu vào 0,75 → 1,50 USD, đầu ra 3,75 → 7,50 USD mỗi triệu token.",
+      "why": "Đổi sang Flash đời 3.6 không tiết kiệm được vì cũng tăng lên cùng mức giá.",
       "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/google/gemma-4-26b-a4b-it",
+      "url": "https://openrouter.ai/models/google/gemini-3.7-flash",
       "tags": [
-        "Gemma"
+        "tăng giá",
+        "Gemini"
       ]
     },
     {
-      "headline": "[OpenRouter PRICE] Qwen: Qwen4 35B A3B giảm giá",
+      "headline": "[OpenRouter PRICE] Google Gemini 3.7 Flash (batch) tăng gấp đôi",
       "event": "price",
-      "summary": "Đầu vào từ $0.06 xuống $0.02, đầu ra từ $0.36 xuống $0.15 mỗi triệu token.",
-      "why": "Rẻ đi hơn một nửa, nên đưa vào danh sách so sánh cho tác vụ phân loại hay tóm tắt.",
+      "summary": "Đầu vào 0,38 → 0,75 USD, đầu ra 1,88 → 3,75 USD mỗi triệu token.",
+      "why": "Giá batch mới bằng giá bản thường cũ, nên tính lại chi phí các tác vụ chạy hàng loạt.",
       "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/qwen/qwen4-35b-a3b",
+      "url": "https://openrouter.ai/models/google/gemini-3.7-flash:batch",
       "tags": [
+        "tăng giá",
+        "Gemini",
+        "batch"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Google Gemini 3.6 Flash tăng gấp đôi",
+      "event": "price",
+      "summary": "Đầu vào 0,75 → 1,50 USD, đầu ra 3,75 → 7,50 USD mỗi triệu token.",
+      "why": "Nếu còn ghim bản 3.6 trong code, đây là lúc thử lại các lựa chọn rẻ hơn.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/google/gemini-3.6-flash",
+      "tags": [
+        "tăng giá",
+        "Gemini"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Google Gemini 3.6 Flash (batch) tăng gấp đôi",
+      "event": "price",
+      "summary": "Đầu vào 0,38 → 0,75 USD, đầu ra 1,88 → 3,75 USD mỗi triệu token.",
+      "why": "Các pipeline chạy đêm dùng bản này sẽ tốn gấp đôi nếu giữ nguyên.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/google/gemini-3.6-flash:batch",
+      "tags": [
+        "tăng giá",
+        "Gemini",
+        "batch"
+      ]
+    },
+    {
+      "headline": "[OpenRouter PRICE] Qwen3 Coder 30B tăng hơn gấp đôi",
+      "event": "price",
+      "summary": "Đầu vào 0,07 → 0,15 USD, đầu ra 0,28 → 0,60 USD mỗi triệu token.",
+      "why": "Nếu dùng cho coding agent tiêu nhiều token, hãy so lại giá với DeepSeek V4.1 Flash vừa giảm.",
+      "source": "OpenRouter Catalog",
+      "url": "https://openrouter.ai/models/qwen/qwen3-coder-30b-a3b-instruct",
+      "tags": [
+        "tăng giá",
         "Qwen"
       ]
     },
     {
-      "headline": "[OpenRouter PRICE] Z.ai: GLM Latest (TEE) giảm giá",
+      "headline": "[OpenRouter PRICE] Mistral 5 Nano tăng gấp đôi",
       "event": "price",
-      "summary": "Đầu vào từ $1.80 xuống $1.40, đầu ra từ $5.75 xuống $4.40 mỗi triệu token.",
-      "why": "Giá mới trùng với GLM 5.4 (TEE). Nếu dùng bí danh 'latest', hãy kiểm xem nó đang trỏ tới phiên bản nào.",
+      "summary": "Đầu vào 0,04 → 0,08 USD, đầu ra 0,12 → 0,24 USD mỗi triệu token.",
+      "why": "Giá vẫn thấp, nhưng khối lượng lớn thì hoá đơn sẽ gấp đôi.",
       "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/~z-ai/glm-latest:tee",
+      "url": "https://openrouter.ai/models/mistralai/mistral-5-nano",
       "tags": [
-        "GLM"
+        "tăng giá",
+        "Mistral"
       ]
     },
     {
-      "headline": "[OpenRouter PRICE] Qwen: Qwen3.5-27B giảm giá",
+      "headline": "[OpenRouter PRICE] Mistral 5 Flash tăng khoảng gấp đôi",
       "event": "price",
-      "summary": "Đầu vào từ $0.26 xuống $0.20, đầu ra từ $2.60 xuống $1.56 mỗi triệu token.",
-      "why": "Dù đã giảm, giá đầu ra vẫn cao hơn nhiều so với Qwen4 35B A3B ($0.15), nên thử bản mới trước.",
+      "summary": "Đầu vào 0,08 → 0,17 USD, đầu ra 0,24 → 0,48 USD mỗi triệu token.",
+      "why": "Đừng xây kế hoạch chi phí trên giá hiện tại của một model duy nhất, hãy giữ sẵn phương án thay thế đã thử.",
       "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/qwen/qwen3.5-27b",
+      "url": "https://openrouter.ai/models/mistralai/mistral-5-flash",
       "tags": [
-        "Qwen"
-      ]
-    },
-    {
-      "headline": "[OpenRouter PRICE] DeepSeek: DeepSeek Flash Latest giảm giá",
-      "event": "price",
-      "summary": "Đầu vào từ $0.30 xuống $0.15, đầu ra từ $1.20 xuống $0.60 mỗi triệu token.",
-      "why": "Giảm một nửa, nhưng bí danh 'latest' có thể đổi model bên dưới, nên ghim phiên bản nếu cần kết quả ổn định.",
-      "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/~deepseek/deepseek-flash-latest",
-      "tags": [
-        "DeepSeek"
-      ]
-    },
-    {
-      "headline": "[OpenRouter PRICE] Meta: Llama 3.1 8B Instruct tăng giá",
-      "event": "price",
-      "summary": "Đầu vào từ $0.02 lên $0.05, đầu ra từ $0.04 lên $0.08 mỗi triệu token.",
-      "why": "Chi phí tăng 2 đến 2,5 lần. Nếu đang chạy khối lượng lớn, hãy tính lại và so với model mới hơn.",
-      "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/meta-llama/llama-3.1-8b-instruct",
-      "tags": [
-        "Llama"
-      ]
-    },
-    {
-      "headline": "[OpenRouter PRICE] Reflection: Beam 1.0 501B A23B tăng giá",
-      "event": "price",
-      "summary": "Đầu vào từ $0.12 lên $0.26, đầu ra từ $0.40 lên $1.00 mỗi triệu token.",
-      "why": "Giá tăng hơn gấp đôi, nên đặt hạn mức chi tiêu nếu đang dùng tự động.",
-      "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/reflection/beam-1.0-501b-a23b",
-      "tags": [
-        "Reflection"
-      ]
-    },
-    {
-      "headline": "[OpenRouter PRICE] Qwen: Qwen3.6 27B giảm giá đầu vào",
-      "event": "price",
-      "summary": "Đầu vào từ $0.45 xuống $0.32 mỗi triệu token, đầu ra giữ nguyên $3.20.",
-      "why": "Chỉ có lợi rõ khi gửi văn bản dài và nhận câu trả lời ngắn.",
-      "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/qwen/qwen3.6-27b",
-      "tags": [
-        "Qwen"
-      ]
-    },
-    {
-      "headline": "[OpenRouter PRICE] Google: Gemma 4 31B giảm giá",
-      "event": "price",
-      "summary": "Đầu vào từ $0.11 xuống $0.08, đầu ra từ $0.18 xuống $0.13 mỗi triệu token.",
-      "why": "Giảm hơn 25%, giá đầu ra gần bằng bản 26B ($0.12) nên có thể thử cả hai.",
-      "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/google/gemma-4-31b-it",
-      "tags": [
-        "Gemma"
-      ]
-    },
-    {
-      "headline": "[OpenRouter PRICE] DeepSeek: DeepSeek V4.1 Flash 1214 giảm giá",
-      "event": "price",
-      "summary": "Đầu vào từ $0.30 xuống $0.15, đầu ra từ $1.20 xuống $0.60 mỗi triệu token.",
-      "why": "Giờ chỉ còn nhỉnh hơn bản V4.1 Flash không ghi ngày ($0.13/$0.59), trong khi mã có ngày giúp bạn ghim phiên bản.",
-      "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1214",
-      "tags": [
-        "DeepSeek"
-      ]
-    },
-    {
-      "headline": "[OpenRouter PRICE] DeepSeek: DeepSeek V4.1 Flash tăng giá",
-      "event": "price",
-      "summary": "Đầu vào từ $0.05 lên $0.13, đầu ra từ $0.24 lên $0.59 mỗi triệu token.",
-      "why": "Chi phí tăng khoảng 2,5 lần, hãy kiểm ngân sách của các tác vụ tự động đang dùng mã này.",
-      "source": "OpenRouter Catalog",
-      "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash",
-      "tags": [
-        "DeepSeek"
+        "tăng giá",
+        "Mistral"
       ]
     }
   ],
   "trending_board": {
     "repos": [
-      {
-        "repo": "ccch1mneyyy/dsh-Go",
-        "url": "https://github.com/ccch1mneyyy/dsh-Go",
-        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-        "language": "Dart",
-        "license": "AGPL-3.0",
-        "created_at": "2026-10-25",
-        "stars_total": 87481,
-        "gained": {
-          "week": 13294,
-          "month": 54433
-        },
-        "rank": {
-          "week": 13,
-          "month": 15
-        },
-        "pct": {
-          "week": 17.9,
-          "month": 164.7
-        },
-        "cats": [
-          "agent",
-          "skills",
-          "coding"
-        ],
-        "headline": "dsh-go — bỏ trợ lý AI vào túi",
-        "intro": "Đây là ứng dụng do cộng đồng làm, cho phép trò chuyện với DeepSeek Harness, Claude Code, Codex, Gemini CLI và nhiều agent khác trong cùng một giao diện, trên điện thoại lẫn máy tính. Agent có thể chạy ngay trên máy, hoặc bạn dùng điện thoại điều khiển từ xa máy tính và máy chủ của mình.",
-        "for_who": "Dev và người dùng cá nhân đã quen với AI agent, muốn theo dõi và giao việc cho chúng khi rời bàn làm việc.",
-        "try_it": "Tải bản cài cho Android, iOS, HarmonyOS, Windows, macOS hoặc Linux, rồi nhập API key của mô hình bạn dùng.",
-        "caveat": "Dự án còn rất mới, giấy phép AGPL-3.0, bản iOS và HarmonyOS chưa được ký, và bạn nên cân nhắc kỹ trước khi cấp quyền điều khiển điện thoại hay truy cập máy từ xa."
-      },
       {
         "repo": "stablyai/orca",
         "url": "https://github.com/stablyai/orca",
@@ -319,15 +332,15 @@
         "language": "TypeScript",
         "license": "MIT",
         "created_at": "2026-03-17",
-        "stars_total": 228450,
+        "stars_total": 230041,
         "gained": {
-          "month": 82420
+          "month": 81861
         },
         "rank": {
-          "month": 8
+          "month": 6
         },
         "pct": {
-          "month": 56.4
+          "month": 55.2
         },
         "cats": [
           "agent",
@@ -340,129 +353,92 @@
         "caveat": ""
       },
       {
-        "repo": "0x0funky/agent-sprite-forge",
-        "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "language": "Python",
-        "license": "MIT",
-        "created_at": "2026-04-23",
-        "stars_total": 16039,
-        "gained": {
-          "day": 1260,
-          "week": 8531,
-          "month": 9413
-        },
-        "rank": {
-          "day": 1,
-          "week": 2,
-          "month": 4
-        },
-        "pct": {
-          "day": 8.5,
-          "week": 113.6,
-          "month": 142.1
-        },
-        "cats": [
-          "agent",
-          "skills",
-          "coding"
-        ],
-        "headline": "Agent Sprite Forge — AI vẽ đồ hoạ game 2D",
-        "intro": "Bộ kỹ năng (skill) giúp agent AI biến yêu cầu của bạn thành đồ hoạ game 2D: nhân vật, động tác, bản đồ và cả game chơi được trên trình duyệt. Agent sẽ vẽ thử vài phong cách, bạn chọn một, rồi mọi thứ tiếp theo bám theo phong cách đó.",
-        "for_who": "Creative, người làm game độc lập và người tò mò muốn làm game mà chưa biết vẽ pixel.",
-        "try_it": "Dùng với Claude Code, Codex, Grok hoặc Antigravity; chỉ cần một gói thuê bao AI, không cần API key, và README có bản tiếng Việt.",
-        "caveat": "Code và hình ảnh của game demo HUNDRED BONES không nằm trong repo cũng như giấy phép của repo."
-      },
-      {
         "repo": "BitterSecurity/Decepticon",
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "license": "Apache-2.0",
         "created_at": "2025-06-06",
-        "stars_total": 33260,
+        "stars_total": 34340,
         "gained": {
-          "week": 9499,
-          "month": 26025
+          "week": 9949,
+          "month": 26819
         },
         "rank": {
-          "week": 6,
+          "week": 5,
           "month": 1
         },
         "pct": {
-          "week": 40.0,
-          "month": 359.7
+          "week": 40.8,
+          "month": 356.6
         },
         "cats": [
           "agent"
         ],
-        "headline": "Decepticon — AI đóng vai hacker kiểm thử",
-        "intro": "Đây là agent tự động dành cho đội \"red team\", tức nhóm giả làm kẻ tấn công để tìm lỗ hổng trước khi kẻ xấu tìm ra. Theo README, nó thực hiện cả chuỗi tấn công, từ trinh sát, khai thác đến leo thang quyền, chứ không chỉ quét rồi viết báo cáo.",
-        "for_who": "Chuyên gia bảo mật, và manager phụ trách an toàn hệ thống muốn hiểu AI tấn công đang làm được gì.",
-        "try_it": "Cần Docker (Compose v2) đang chạy, cài theo lệnh trong README rồi chạy `decepticon onboard` để thiết lập mô hình và API key.",
-        "caveat": "Chỉ dùng trên hệ thống bạn sở hữu hoặc được chủ hệ thống cho phép rõ ràng bằng văn bản; kết quả benchmark là do chính công ty phát triển công bố."
+        "headline": "Decepticon — agent AI tự tấn công thử",
+        "intro": "Đây là một agent AI đóng vai \"đội đỏ\", tức là giả làm hacker để kiểm tra khả năng phòng thủ của hệ thống. Theo README, nó tự thực hiện cả chuỗi tấn công, từ thăm dò, khai thác lỗ hổng, leo thang quyền đến lan sang các máy khác, chứ không chỉ quét rồi viết báo cáo.",
+        "for_who": "Chuyên gia bảo mật, đội red team và manager phụ trách an toàn thông tin.",
+        "try_it": "Cần Docker (Compose v2) đang chạy, cài trên macOS, Linux, WSL2 hoặc Windows, rồi chạy `decepticon onboard` để chọn mô hình và nhập API key.",
+        "caveat": "Chỉ dùng trên hệ thống bạn sở hữu hoặc được chủ hệ thống cho phép bằng văn bản; kết quả benchmark trong README do chính nhà phát triển công bố."
       },
       {
-        "repo": "opendatalab/MinerU",
-        "url": "https://github.com/opendatalab/MinerU",
-        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "language": "Python",
-        "license": "NOASSERTION",
-        "created_at": "2024-02-29",
-        "stars_total": 90655,
+        "repo": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "language": "Dart",
+        "license": "AGPL-3.0",
+        "created_at": "2026-10-25",
+        "stars_total": 88891,
         "gained": {
-          "day": 968,
-          "week": 4706
+          "month": 54919
         },
         "rank": {
-          "day": 4,
-          "week": 4
+          "month": 15
         },
         "pct": {
-          "day": 1.1,
-          "week": 5.5
+          "month": 161.7
         },
         "cats": [
           "agent",
-          "rag",
-          "media",
-          "train"
+          "skills",
+          "coding"
         ],
-        "headline": "MinerU — biến tài liệu thành dữ liệu cho AI",
-        "intro": "MinerU chuyển PDF, ảnh, file Office và nhiều định dạng khác thành Markdown hoặc JSON để AI đọc dễ hơn. Nó có OCR cho bản scan và trích được chữ, bảng, công thức, hình ảnh.",
-        "for_who": "Người thường xuyên xử lý hồ sơ, báo cáo, tài liệu scan, cùng dev và nhà nghiên cứu xây hệ thống hỏi đáp trên tài liệu.",
-        "try_it": "Thử ngay bản demo trên web, hoặc cài về chạy trên máy theo phần Quick Start.",
-        "caveat": "Giấy phép không thuộc loại chuẩn được GitHub nhận diện, nên hãy đọc kỹ trước khi dùng cho mục đích thương mại."
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
       },
       {
-        "repo": "Thysrael/Horizon",
-        "url": "https://github.com/Thysrael/Horizon",
-        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "repo": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
         "language": "Python",
         "license": "MIT",
-        "created_at": "2026-02-20",
-        "stars_total": 25005,
+        "created_at": "2026-04-23",
+        "stars_total": 16755,
         "gained": {
-          "week": 8402,
-          "month": 9553
+          "week": 9273,
+          "month": 10223
         },
         "rank": {
           "week": 1,
-          "month": 9
+          "month": 4
         },
         "pct": {
-          "week": 50.6,
-          "month": 61.8
+          "week": 123.9,
+          "month": 156.5
         },
         "cats": [
           "agent",
-          "mcp"
+          "skills",
+          "coding"
         ],
-        "headline": "Horizon — radar tin tức cá nhân bằng AI",
-        "intro": "Horizon gom tin từ RSS, Hacker News, Reddit, Telegram, X, GitHub và các nguồn khác, sau đó lọc, gộp tin trùng và chấm điểm theo tiêu chí bạn đặt. Kết quả là bản tin hằng ngày có tóm tắt và bối cảnh, gửi được qua email, WeChat hoặc webhook.",
-        "for_who": "Người đi làm, manager và nhà nghiên cứu bị ngợp vì phải theo dõi quá nhiều nguồn tin.",
-        "try_it": "Xem Live Demo để biết bản tin trông thế nào, rồi làm theo Configuration Guide để tự cài.",
-        "caveat": "README giới thiệu bản tin tiếng Anh và tiếng Trung, nên nếu cần tiếng Việt bạn hãy kiểm tra trước."
+        "headline": "Sprite Forge — AI vẽ đồ họa game 2D",
+        "intro": "Bộ kỹ năng giúp trợ lý AI tạo nhân vật pixel art, chuyển động, bản đồ, hiệu ứng và cả game chơi được trên trình duyệt từ mô tả của bạn. Agent vẽ thử một cảnh nhỏ theo vài phong cách, bạn chọn một, rồi mọi thứ sau đó bám theo phong cách ấy.",
+        "for_who": "Creative, người làm game indie và người tò mò muốn thử làm game mà không tự vẽ.",
+        "try_it": "Cài vào Claude Code, Codex, Grok hoặc Antigravity, mở phiên mới và nói bạn muốn gì; không cần API key.",
+        "caveat": "Vẫn cần một gói thuê bao AI, và game trong video giới thiệu không nằm trong repo hay giấy phép của dự án."
       },
       {
         "repo": "kalil0321/reverse-api-engineer",
@@ -471,27 +447,113 @@
         "language": "Python",
         "license": "MIT",
         "created_at": "2025-12-23",
-        "stars_total": 17425,
+        "stars_total": 18457,
         "gained": {
-          "week": 7424,
-          "month": 12054
+          "week": 7012,
+          "month": 13093
         },
         "rank": {
-          "week": 3,
+          "week": 4,
           "month": 12
         },
         "pct": {
-          "week": 74.2,
-          "month": 224.4
+          "week": 61.3,
+          "month": 244.1
         },
         "cats": [
           "coding"
         ],
-        "headline": "rae — tạo API cho web không có API",
-        "intro": "Bạn nói muốn lấy gì từ một trang web, rồi tự lướt trang đó hoặc để agent làm thay. Công cụ đọc các yêu cầu mạng phía sau trang, viết đoạn code kết nối bằng ngôn ngữ bạn chọn và kiểm tra xem nó có chạy không.",
-        "for_who": "Dev và người làm tự động hoá cần lấy dữ liệu từ những dịch vụ không mở API.",
-        "try_it": "Cài theo phần Quick start và dùng kèm agent sẵn có như Claude Code, Codex, Cursor hoặc OpenCode.",
-        "caveat": "Chỉ dùng trên hệ thống bạn sở hữu hoặc được phép; công cụ mặc định chỉ che các thông tin đăng nhập mà nó nhận ra, nên hãy cẩn thận với dữ liệu trong bản ghi."
+        "headline": "rae — biến website thành API",
+        "intro": "Dành cho những trang web không có API: bạn nói mình cần gì, rồi tự duyệt trang hoặc để agent duyệt thay. Công cụ đọc các yêu cầu mạng phía sau trang, viết đoạn mã kết nối bằng ngôn ngữ bạn chọn và kiểm tra xem nó có chạy không.",
+        "for_who": "Dev và người làm tự động hóa cần lấy dữ liệu từ web không có API.",
+        "try_it": "Chạy trên máy của bạn cùng agent có sẵn như Claude Code, Codex, Cursor hoặc Copilot; lệnh cài xem ở mục Quick start.",
+        "caveat": "Chỉ dùng trên hệ thống bạn sở hữu hoặc được phép; công cụ mặc định ẩn các thông tin đăng nhập nó nhận ra với mô hình AI, nhưng bạn vẫn nên xóa bản ghi nhạy cảm bằng lệnh `purge`."
+      },
+      {
+        "repo": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-02-20",
+        "stars_total": 25301,
+        "gained": {
+          "week": 7767,
+          "month": 9857
+        },
+        "rank": {
+          "week": 2,
+          "month": 8
+        },
+        "pct": {
+          "week": 44.3,
+          "month": 63.8
+        },
+        "cats": [
+          "agent",
+          "mcp"
+        ],
+        "headline": "Horizon — radar tin tức AI cá nhân",
+        "intro": "Horizon gom tin từ nhiều nguồn như RSS, Hacker News, Reddit, Telegram, X, rồi dùng AI chấm điểm, lọc và gộp tin trùng. Bạn tự đặt tiêu chí thế nào là đáng đọc, và nhận bản tin hằng ngày qua web, email, WeChat hoặc webhook.",
+        "for_who": "Người đi làm, manager và người làm nội dung cần theo dõi nhiều nguồn tin.",
+        "try_it": "Xem bản demo trực tuyến trước, sau đó làm theo Configuration Guide để tự cài.",
+        "caveat": "Bản tin được giới thiệu là tạo bằng tiếng Anh và tiếng Trung, nên nếu cần tiếng Việt hãy kiểm tra kỹ trước khi dùng."
+      },
+      {
+        "repo": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2026-02-24",
+        "stars_total": 132242,
+        "gained": {
+          "week": 8655
+        },
+        "rank": {
+          "week": 6
+        },
+        "pct": {
+          "week": 7.0
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "coding"
+        ],
+        "headline": "Agent Reach — cho AI đọc mạng xã hội",
+        "intro": "Công cụ giúp agent AI đọc và tìm nội dung trên các nền tảng như Reddit, YouTube, X, GitHub, Bilibili hay Tiểu Hồng Thư, những nơi tìm kiếm web thông thường hay bỏ sót. Cài xong, bạn chỉ cần hỏi bằng lời thường, ví dụ nhờ tóm tắt phụ đề video hoặc gom ý kiến người dùng về một sản phẩm.",
+        "for_who": "Người làm marketing, nghiên cứu thị trường, creative và dev đang dùng agent AI.",
+        "try_it": "Gửi câu lệnh cài đặt trong README cho agent của bạn (Claude Code, Codex, Cursor...), hoặc dùng bản cloud không cần cài nhưng tính phí theo lượt dùng.",
+        "caveat": "Chỉ thu thập dữ liệu ở nơi bạn được phép, tuân thủ điều khoản từng nền tảng; việc đăng nhập tài khoản cá nhân cho công cụ có thể kèm rủi ro bị khóa hoặc lộ thông tin."
+      },
+      {
+        "repo": "BaaRai/ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+        "language": "Go",
+        "license": "AGPL-3.0",
+        "created_at": "2026-10-08",
+        "stars_total": 61935,
+        "gained": {
+          "month": 34058
+        },
+        "rank": {
+          "month": 7
+        },
+        "pct": {
+          "month": 122.2
+        },
+        "cats": [
+          "agent",
+          "mcp",
+          "local"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
       },
       {
         "repo": "mattpocock/skills",
@@ -500,47 +562,128 @@
         "language": "Shell",
         "license": "MIT",
         "created_at": "2026-02-03",
-        "stars_total": 363686,
+        "stars_total": 364965,
         "gained": {
-          "day": 1489
+          "day": 1051
         },
         "rank": {
           "day": 2
         },
         "pct": {
-          "day": 0.4
+          "day": 0.3
         },
         "cats": [
           "agent",
           "skills"
         ],
         "headline": "Skills — bộ kỹ năng cho agent lập trình",
-        "intro": "Tác giả chia sẻ bộ skill ông dùng hằng ngày để khắc phục những lỗi hay gặp của agent lập trình, chẳng hạn làm sai ý người yêu cầu. Các skill được thiết kế nhỏ, dễ chỉnh, ghép được với nhau và dùng với mô hình nào cũng được.",
-        "for_who": "Dev dùng Claude Code, Codex, Copilot hoặc Gemini CLI muốn giữ quyền kiểm soát quy trình làm việc.",
-        "try_it": "Cài dạng plugin hoặc qua skills.sh, rồi chạy `/setup-matt-pocock-skills` một lần cho mỗi dự án.",
-        "caveat": "Chỉ chọn một cách cài cho mỗi agent, vì cài cả hai sẽ bị trùng skill."
+        "intro": "Tác giả chia sẻ các kỹ năng ông dùng hằng ngày để agent lập trình làm việc bài bản hơn, chẳng hạn tránh hiểu sai ý người yêu cầu. Các kỹ năng được thiết kế nhỏ, dễ chỉnh, ghép được với nhau và dùng với mô hình nào cũng được.",
+        "for_who": "Dev đang dùng Claude Code, Codex, Copilot, Gemini CLI hoặc agent tương tự.",
+        "try_it": "Cài dưới dạng plugin hoặc qua skills.sh, rồi chạy `/setup-matt-pocock-skills` một lần cho mỗi repo.",
+        "caveat": "Chỉ chọn một cách cài cho mỗi agent, nếu không mỗi kỹ năng sẽ xuất hiện hai lần."
       },
       {
-        "repo": "BaaRai/ARTEX",
-        "url": "https://github.com/BaaRai/ARTEX",
-        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-        "language": "Go",
-        "license": "AGPL-3.0",
-        "created_at": "2026-10-08",
-        "stars_total": 61099,
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "license": "MIT",
+        "created_at": "2025-11-30",
+        "stars_total": 178024,
         "gained": {
-          "month": 34539
+          "week": 6816
         },
         "rank": {
-          "month": 7
+          "week": 8
         },
         "pct": {
-          "month": 130.0
+          "week": 4.0
+        },
+        "cats": [
+          "skills",
+          "coding"
+        ],
+        "headline": "UI UX Pro Max — gu thiết kế cho AI",
+        "intro": "Đây là một bộ kỹ năng giúp trợ lý AI thiết kế giao diện chuyên nghiệp hơn. Nó phân tích yêu cầu dự án rồi đề xuất bộ quy chuẩn gồm bố cục, phong cách, màu sắc, phông chữ và những điều nên tránh theo từng ngành.",
+        "for_who": "Creative, designer, dev và người tự làm landing page hoặc app bằng AI.",
+        "try_it": "Xem README (có bản tiếng Việt) để cài vào công cụ AI bạn đang dùng.",
+        "caveat": "Đề xuất dựa trên các quy tắc dựng sẵn, nên vẫn cần con người kiểm tra xem có hợp thương hiệu và người dùng thật không."
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "created_at": "2024-04-15",
+        "stars_total": 228434,
+        "gained": {
+          "day": 909
+        },
+        "rank": {
+          "day": 3
+        },
+        "pct": {
+          "day": 0.4
+        },
+        "cats": [
+          "agent"
+        ],
+        "headline": "Firecrawl — cổng nối agent với web",
+        "intro": "Firecrawl giúp agent AI đọc trang web và trả về nội dung sạch dạng Markdown hoặc dữ liệu có cấu trúc. Có thể chạy trên máy mình, tự dựng server, hoặc dùng bản cloud có thêm tìm kiếm và kho dữ liệu chuyên ngành.",
+        "for_who": "Dev và đội sản phẩm đang xây trợ lý AI cần dữ liệu từ web.",
+        "try_it": "Dùng thử không cần đăng ký hay API key qua MCP, CLI hoặc API, có giới hạn lượt mỗi ngày theo địa chỉ IP.",
+        "caveat": "Chỉ thu thập dữ liệu trên trang bạn sở hữu hoặc được phép; mã nguồn dùng giấy phép AGPL-3.0 và một số tính năng chỉ có ở bản cloud."
+      },
+      {
+        "repo": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "license": "NOASSERTION",
+        "created_at": "2024-02-29",
+        "stars_total": 91039,
+        "gained": {
+          "week": 5320
+        },
+        "rank": {
+          "week": 3
+        },
+        "pct": {
+          "week": 6.2
         },
         "cats": [
           "agent",
-          "mcp",
-          "local"
+          "rag",
+          "media",
+          "train"
+        ],
+        "headline": "MinerU — biến tài liệu thành dữ liệu cho AI",
+        "intro": "MinerU chuyển PDF, ảnh scan, file Office và nhiều định dạng khác thành Markdown hoặc dữ liệu có cấu trúc để AI đọc dễ hơn. Nó có OCR và trích được chữ, bảng, công thức, hình ảnh.",
+        "for_who": "Người làm việc với nhiều hồ sơ, báo cáo, cùng dev và nhà nghiên cứu xây hệ thống AI đọc tài liệu.",
+        "try_it": "Dùng thử bản demo trên web, hoặc cài chạy trên máy theo mục Quick Start.",
+        "caveat": "Giấy phép không thuộc loại chuẩn được GitHub nhận diện, nên đọc kỹ trước khi dùng thương mại và đừng tải tài liệu mật lên bản demo."
+      },
+      {
+        "repo": "VoltAgent/awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": "",
+        "license": "MIT",
+        "created_at": "2026-03-31",
+        "stars_total": 150400,
+        "gained": {
+          "month": 20557
+        },
+        "rank": {
+          "month": 17
+        },
+        "pct": {
+          "month": 15.8
+        },
+        "cats": [
+          "agent",
+          "coding"
         ],
         "headline": "",
         "intro": "",
@@ -555,132 +698,21 @@
         "language": "TypeScript",
         "license": "MIT",
         "created_at": "2026-09-28",
-        "stars_total": 16996,
+        "stars_total": 17381,
         "gained": {
-          "week": 4689,
-          "month": 15206
+          "month": 15627
         },
         "rank": {
-          "week": 14,
-          "month": 3
+          "month": 2
         },
         "pct": {
-          "week": 38.1,
-          "month": 849.5
+          "month": 890.9
         },
         "cats": [
           "agent",
           "skills",
           "coding",
           "media"
-        ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
-      },
-      {
-        "repo": "Panniantong/Agent-Reach",
-        "url": "https://github.com/Panniantong/Agent-Reach",
-        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "language": "Python",
-        "license": "MIT",
-        "created_at": "2026-02-24",
-        "stars_total": 131813,
-        "gained": {
-          "week": 8475
-        },
-        "rank": {
-          "week": 5
-        },
-        "pct": {
-          "week": 6.9
-        },
-        "cats": [
-          "agent",
-          "mcp",
-          "coding"
-        ],
-        "headline": "Agent-Reach — cho AI đọc mạng xã hội",
-        "intro": "Công cụ giúp agent AI đọc và tìm kiếm trên Reddit, YouTube, GitHub, Bilibili, Tiểu Hồng Thư và nhiều nguồn khác mà tìm kiếm web thông thường hay bỏ sót. Cài xong, bạn chỉ cần hỏi bằng lời thường, ví dụ nhờ tóm tắt phụ đề video hoặc gom ý kiến người dùng về một sản phẩm.",
-        "for_who": "Người làm marketing, nghiên cứu thị trường, sáng tạo nội dung và dev đang dùng agent như Claude Code hay Cursor.",
-        "try_it": "Gửi câu lệnh cài đặt trong README cho agent của bạn; bản mã nguồn mở miễn phí, còn bản cloud tính phí theo lượng dùng.",
-        "caveat": "Chỉ thu thập dữ liệu ở nơi bạn được phép (hoặc hệ thống của mình), lưu ý điều khoản từng nền tảng và rủi ro cho tài khoản khi để công cụ dùng phiên đăng nhập."
-      },
-      {
-        "repo": "firecrawl/firecrawl",
-        "url": "https://github.com/firecrawl/firecrawl",
-        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "language": "TypeScript",
-        "license": "AGPL-3.0",
-        "created_at": "2024-04-15",
-        "stars_total": 227448,
-        "gained": {
-          "day": 1189
-        },
-        "rank": {
-          "day": 6
-        },
-        "pct": {
-          "day": 0.5
-        },
-        "cats": [
-          "agent"
-        ],
-        "headline": "Firecrawl — cổng lên web cho AI agent",
-        "intro": "Firecrawl giúp agent AI tìm kiếm, đọc và thao tác trên trang web, trả về Markdown gọn hoặc dữ liệu có cấu trúc. Bạn có thể chạy trên máy mình, tự dựng máy chủ hoặc dùng bản cloud, trong đó bản cloud có thêm tìm kiếm và kho dữ liệu Alexandria.",
-        "for_who": "Dev và đội sản phẩm đang xây agent cần dữ liệu từ web.",
-        "try_it": "Có thể thử không cần đăng ký hay API key (giới hạn theo ngày trên mỗi IP), theo các lệnh trong README.",
-        "caveat": "Chỉ thu thập và thao tác trên trang bạn sở hữu hoặc được phép; mã nguồn theo giấy phép AGPL-3.0."
-      },
-      {
-        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "language": "Python",
-        "license": "MIT",
-        "created_at": "2025-11-30",
-        "stars_total": 177414,
-        "gained": {
-          "week": 8164
-        },
-        "rank": {
-          "week": 7
-        },
-        "pct": {
-          "week": 4.8
-        },
-        "cats": [
-          "skills",
-          "coding"
-        ],
-        "headline": "UI UX Pro Max — cố vấn thiết kế cho AI",
-        "intro": "Một skill bổ sung kiến thức thiết kế giao diện cho agent AI, để sản phẩm làm ra trông chuyên nghiệp hơn. Nó phân tích yêu cầu dự án rồi đề xuất cả hệ thống thiết kế gồm bố cục, phong cách, màu sắc, font chữ và những điều nên tránh theo từng ngành.",
-        "for_who": "Designer, creative và người không chuyên đang nhờ AI làm landing page hay giao diện ứng dụng.",
-        "try_it": "Xem README (có bản tiếng Việt) để cài vào công cụ AI bạn đang dùng.",
-        "caveat": "Video minh hoạ về cảnh 3D trong README được quay trước khi skill đó tồn tại, nên đừng xem là bằng chứng về chất lượng."
-      },
-      {
-        "repo": "VoltAgent/awesome-design-md",
-        "url": "https://github.com/VoltAgent/awesome-design-md",
-        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-        "language": "",
-        "license": "MIT",
-        "created_at": "2026-03-31",
-        "stars_total": 149940,
-        "gained": {
-          "month": 20367
-        },
-        "rank": {
-          "month": 14
-        },
-        "pct": {
-          "month": 15.7
-        },
-        "cats": [
-          "agent",
-          "coding"
         ],
         "headline": "",
         "intro": "",
@@ -695,18 +727,15 @@
         "language": "TypeScript",
         "license": "NOASSERTION",
         "created_at": "2026-10-18",
-        "stars_total": 9673,
+        "stars_total": 10351,
         "gained": {
-          "day": 318,
-          "week": 2488
+          "week": 3557
         },
         "rank": {
-          "day": 7,
-          "week": 10
+          "week": 9
         },
         "pct": {
-          "day": 3.4,
-          "week": 34.6
+          "week": 52.4
         },
         "cats": [
           "agent",
@@ -714,11 +743,11 @@
           "coding",
           "media"
         ],
-        "headline": "raea — nhờ AI dựng video, motion, game",
-        "intro": "Công cụ giúp làm video, quảng cáo, motion graphics và game ngay trên máy tính của bạn: agent AI lo phần dựng, bạn nói cần sửa gì. Nó có thể tạo nhiều phiên bản quảng cáo từ cùng một bản cắt và dùng lại những phần trùng nhau để xuất nhanh hơn.",
-        "for_who": "Creative, đội marketing và người làm video cần nhiều biến thể của cùng một chiến dịch.",
-        "try_it": "Cài bằng lệnh trong README trên Mac (chip Apple), Linux x86_64 hoặc Windows 10/11, không cần tài khoản, rồi yêu cầu qua agent như Claude Code hay Codex.",
-        "caveat": "Dự án còn rất mới, giấy phép không thuộc loại chuẩn được GitHub nhận diện, và số liệu tốc độ là do tác giả tự đo."
+        "headline": "raea — ra lệnh cho AI dựng video",
+        "intro": "Công cụ dựng video, quảng cáo, motion graphics và game ngay trên máy bạn: agent AI làm phần biên tập, còn bạn nói cần sửa gì. Nó có thể cắt video theo lời thoại và tạo nhiều phiên bản khác nhau về mở đầu, ưu đãi, độ dài, khung hình từ cùng một bản dựng.",
+        "for_who": "Creative, người làm quảng cáo, marketing và dev làm đồ họa động.",
+        "try_it": "Cài trên Mac chip Apple, Linux x86_64 hoặc Windows 10/11, không cần tài khoản, rồi yêu cầu qua Claude Code, Codex hoặc agent chạy được lệnh.",
+        "caveat": "Dự án rất mới, giấy phép chưa rõ ràng, và các số đo tốc độ là do tác giả tự công bố."
       },
       {
         "repo": "cursor/plugins",
@@ -727,15 +756,15 @@
         "language": "TypeScript",
         "license": "",
         "created_at": "2026-01-23",
-        "stars_total": 33977,
+        "stars_total": 34454,
         "gained": {
-          "month": 13327
+          "month": 13642
         },
         "rank": {
-          "month": 17
+          "month": 16
         },
         "pct": {
-          "month": 64.5
+          "month": 65.5
         },
         "cats": [
           "skills",
@@ -748,26 +777,110 @@
         "caveat": ""
       },
       {
+        "repo": "KeygraphHQ/shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "created_at": "2025-09-27",
+        "stars_total": 56511,
+        "gained": {
+          "day": 444
+        },
+        "rank": {
+          "day": 7
+        },
+        "pct": {
+          "day": 0.8
+        },
+        "cats": [],
+        "headline": "Shannon — AI kiểm thử xâm nhập web",
+        "intro": "Shannon đọc mã nguồn của ứng dụng web và API để tìm đường tấn công, rồi khai thác thật để chứng minh lỗ hổng. Báo cáo cuối chỉ gồm những lỗ hổng đã có bằng chứng khai thác được.",
+        "for_who": "Dev, đội bảo mật và manager kỹ thuật muốn kiểm tra ứng dụng trước khi phát hành.",
+        "try_it": "Chạy từ dòng lệnh trên máy bạn, trình khởi động sẽ hướng dẫn cài đặt; yêu cầu về mô hình AI và API key xem trong README.",
+        "caveat": "Chỉ dùng trên hệ thống bạn sở hữu hoặc được phép, nên chạy ở môi trường thử nghiệm vì nó tấn công thật; giấy phép AGPL-3.0 và không thay thế được chuyên gia kiểm thử."
+      },
+      {
         "repo": "sergebulaev/linkedin-skills",
         "url": "https://github.com/sergebulaev/linkedin-skills",
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
         "language": "Python",
         "license": "MIT",
         "created_at": "2026-04-14",
-        "stars_total": 9806,
+        "stars_total": 9975,
         "gained": {
-          "week": 2947
+          "week": 3072
         },
         "rank": {
-          "week": 9
+          "week": 10
         },
         "pct": {
-          "week": 43.0
+          "week": 44.5
         },
         "cats": [
           "agent",
           "skills",
           "coding"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "unslothai/unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2023-11-29",
+        "stars_total": 86633,
+        "gained": {
+          "day": 200,
+          "month": 6034
+        },
+        "rank": {
+          "day": 11,
+          "month": 23
+        },
+        "pct": {
+          "day": 0.2,
+          "month": 7.5
+        },
+        "cats": [
+          "agent",
+          "local",
+          "media",
+          "voice",
+          "train"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "anhao/ai-pose-gallery-zh",
+        "url": "https://github.com/anhao/ai-pose-gallery-zh",
+        "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+        "language": "TypeScript",
+        "license": "MIT",
+        "created_at": "2026-10-27",
+        "stars_total": 14029,
+        "gained": {
+          "week": 2851
+        },
+        "rank": {
+          "week": 7
+        },
+        "pct": {
+          "week": 25.5
+        },
+        "cats": [
+          "skills",
+          "media"
         ],
         "headline": "",
         "intro": "",
@@ -782,15 +895,15 @@
         "language": "JavaScript",
         "license": "NOASSERTION",
         "created_at": "2026-02-23",
-        "stars_total": 45476,
+        "stars_total": 45654,
         "gained": {
-          "month": 11107
+          "month": 11168
         },
         "rank": {
-          "month": 16
+          "month": 19
         },
         "pct": {
-          "month": 32.3
+          "month": 32.4
         },
         "cats": [
           "agent",
@@ -806,25 +919,24 @@
         "caveat": ""
       },
       {
-        "repo": "anhao/ai-pose-gallery-zh",
-        "url": "https://github.com/anhao/ai-pose-gallery-zh",
-        "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-        "language": "TypeScript",
-        "license": "MIT",
-        "created_at": "2026-10-27",
-        "stars_total": 13756,
+        "repo": "OpenBMB/VoxCPM",
+        "url": "https://github.com/OpenBMB/VoxCPM",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2025-09-16",
+        "stars_total": 47289,
         "gained": {
-          "week": 2643
+          "week": 2621
         },
         "rank": {
-          "week": 8
+          "week": 11
         },
         "pct": {
-          "week": 23.8
+          "week": 5.9
         },
         "cats": [
-          "skills",
-          "media"
+          "voice"
         ],
         "headline": "",
         "intro": "",
@@ -839,15 +951,15 @@
         "language": "Python",
         "license": "Apache-2.0",
         "created_at": "2022-12-07",
-        "stars_total": 28312,
+        "stars_total": 28459,
         "gained": {
-          "month": 9119
+          "month": 9245
         },
         "rank": {
           "month": 5
         },
         "pct": {
-          "month": 47.5
+          "month": 48.1
         },
         "cats": [
           "agent",
@@ -868,18 +980,44 @@
         "language": "C++",
         "license": "MIT",
         "created_at": "2026-10-06",
-        "stars_total": 11466,
+        "stars_total": 11677,
         "gained": {
-          "month": 8937
+          "month": 9088
         },
         "rank": {
-          "month": 2
+          "month": 3
         },
         "pct": {
-          "month": 353.4
+          "month": 351.0
         },
         "cats": [
           "local"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "hatchet-dev/hatchet",
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "language": "Go",
+        "license": "MIT",
+        "created_at": "2023-12-15",
+        "stars_total": 9175,
+        "gained": {
+          "day": 309
+        },
+        "rank": {
+          "day": 13
+        },
+        "pct": {
+          "day": 3.5
+        },
+        "cats": [
+          "agent"
         ],
         "headline": "",
         "intro": "",
@@ -894,15 +1032,15 @@
         "language": "JavaScript",
         "license": "Apache-2.0",
         "created_at": "2026-10-20",
-        "stars_total": 12301,
+        "stars_total": 12474,
         "gained": {
-          "month": 8854
+          "month": 8586
         },
         "rank": {
-          "month": 6
+          "month": 9
         },
         "pct": {
-          "month": 256.9
+          "month": 220.8
         },
         "cats": [
           "skills"
@@ -920,21 +1058,45 @@
         "language": "HTML",
         "license": "MIT",
         "created_at": "2025-10-31",
-        "stars_total": 77409,
+        "stars_total": 77591,
         "gained": {
-          "month": 8042
+          "month": 8161
         },
         "rank": {
           "month": 21
         },
         "pct": {
-          "month": 11.6
+          "month": 11.8
         },
         "cats": [
           "agent",
           "skills",
           "coding"
         ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "NVIDIA/warp",
+        "url": "https://github.com/NVIDIA/warp",
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2022-03-18",
+        "stars_total": 9096,
+        "gained": {
+          "week": 1550
+        },
+        "rank": {
+          "week": 14
+        },
+        "pct": {
+          "week": 20.5
+        },
+        "cats": [],
         "headline": "",
         "intro": "",
         "for_who": "",
@@ -948,15 +1110,15 @@
         "language": "HTML",
         "license": "MIT",
         "created_at": "2026-02-03",
-        "stars_total": 14856,
+        "stars_total": 15015,
         "gained": {
-          "month": 6148
+          "month": 6186
         },
         "rank": {
-          "month": 19
+          "month": 20
         },
         "pct": {
-          "month": 70.6
+          "month": 70.1
         },
         "cats": [
           "agent",
@@ -970,75 +1132,21 @@
         "caveat": ""
       },
       {
-        "repo": "unslothai/unsloth",
-        "url": "https://github.com/unslothai/unsloth",
-        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-        "language": "Python",
-        "license": "Apache-2.0",
-        "created_at": "2023-11-29",
-        "stars_total": 86277,
-        "gained": {
-          "month": 5869
-        },
-        "rank": {
-          "month": 22
-        },
-        "pct": {
-          "month": 7.3
-        },
-        "cats": [
-          "agent",
-          "local",
-          "media",
-          "voice",
-          "train"
-        ],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
-      },
-      {
-        "repo": "KeygraphHQ/shannon",
-        "url": "https://github.com/KeygraphHQ/shannon",
-        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-        "language": "TypeScript",
-        "license": "AGPL-3.0",
-        "created_at": "2025-09-27",
-        "stars_total": 56043,
-        "gained": {
-          "day": 207
-        },
-        "rank": {
-          "day": 3
-        },
-        "pct": {
-          "day": 0.4
-        },
-        "cats": [],
-        "headline": "",
-        "intro": "",
-        "for_who": "",
-        "try_it": "",
-        "caveat": ""
-      },
-      {
         "repo": "sickn33/agentic-awesome-skills",
         "url": "https://github.com/sickn33/agentic-awesome-skills",
         "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "license": "MIT",
         "created_at": "2026-01-14",
-        "stars_total": 56174,
+        "stars_total": 56259,
         "gained": {
-          "month": 5710
+          "month": 5753
         },
         "rank": {
-          "month": 24
+          "month": 25
         },
         "pct": {
-          "month": 11.3
+          "month": 11.4
         },
         "cats": [
           "agent",
@@ -1054,24 +1162,108 @@
         "caveat": ""
       },
       {
+        "repo": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "license": "MIT",
+        "created_at": "2024-12-09",
+        "stars_total": 15584,
+        "gained": {
+          "month": 5578
+        },
+        "rank": {
+          "month": 14
+        },
+        "pct": {
+          "month": 55.7
+        },
+        "cats": [
+          "mcp",
+          "local",
+          "voice"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "huggingface/speech-to-speech",
+        "url": "https://github.com/huggingface/speech-to-speech",
+        "description": "Build voice agents with open-source models",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2024-08-07",
+        "stars_total": 14799,
+        "gained": {
+          "day": 195
+        },
+        "rank": {
+          "day": 12
+        },
+        "pct": {
+          "day": 1.3
+        },
+        "cats": [
+          "agent",
+          "voice"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
         "repo": "openai/plugins",
         "url": "https://github.com/openai/plugins",
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "license": "",
         "created_at": "2026-03-04",
-        "stars_total": 13756,
+        "stars_total": 13835,
         "gained": {
-          "month": 5392
+          "month": 5453
         },
         "rank": {
           "month": 10
         },
         "pct": {
-          "month": 64.5
+          "month": 65.1
         },
         "cats": [
           "skills"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "NVIDIA/SkillEvaluator",
+        "url": "https://github.com/NVIDIA/SkillEvaluator",
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templa",
+        "language": "Python",
+        "license": "Apache-2.0",
+        "created_at": "2026-06-24",
+        "stars_total": 5949,
+        "gained": {
+          "day": 177
+        },
+        "rank": {
+          "day": 14
+        },
+        "pct": {
+          "day": 3.1
+        },
+        "cats": [
+          "agent",
+          "skills",
+          "coding",
+          "train"
         ],
         "headline": "",
         "intro": "",
@@ -1086,19 +1278,46 @@
         "language": "Python",
         "license": "Apache-2.0",
         "created_at": "2026-02-06",
-        "stars_total": 8893,
+        "stars_total": 8989,
         "gained": {
-          "month": 3932
+          "month": 3993
         },
         "rank": {
           "month": 13
         },
         "pct": {
-          "month": 79.3
+          "month": 79.9
         },
         "cats": [
           "agent",
           "skills"
+        ],
+        "headline": "",
+        "intro": "",
+        "for_who": "",
+        "try_it": "",
+        "caveat": ""
+      },
+      {
+        "repo": "t8y2/motty",
+        "url": "https://github.com/t8y2/motty",
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "license": "Apache-2.0",
+        "created_at": "2026-10-22",
+        "stars_total": 6980,
+        "gained": {
+          "day": 124
+        },
+        "rank": {
+          "day": 4
+        },
+        "pct": {
+          "day": 1.8
+        },
+        "cats": [
+          "mcp",
+          "local"
         ],
         "headline": "",
         "intro": "",
@@ -1113,15 +1332,15 @@
         "language": "HTML",
         "license": "MIT",
         "created_at": "2026-11-01",
-        "stars_total": 4775,
+        "stars_total": 5052,
         "gained": {
-          "month": 3224
+          "month": 3323
         },
         "rank": {
           "month": 11
         },
         "pct": {
-          "month": 207.9
+          "month": 192.2
         },
         "cats": [
           "agent",
@@ -1141,15 +1360,15 @@
         "language": "Python",
         "license": "Apache-2.0",
         "created_at": "2025-07-28",
-        "stars_total": 21819,
+        "stars_total": 21940,
         "gained": {
-          "month": 2760
+          "month": 2867
         },
         "rank": {
-          "month": 23
+          "month": 24
         },
         "pct": {
-          "month": 14.5
+          "month": 15.0
         },
         "cats": [
           "media"
@@ -1167,15 +1386,15 @@
         "language": "Shell",
         "license": "MIT",
         "created_at": "2026-01-29",
-        "stars_total": 4963,
+        "stars_total": 5111,
         "gained": {
-          "month": 2060
+          "month": 2209
         },
         "rank": {
           "month": 18
         },
         "pct": {
-          "month": 71.0
+          "month": 76.1
         },
         "cats": [
           "agent",
@@ -1189,24 +1408,25 @@
         "caveat": ""
       },
       {
-        "repo": "hatchet-dev/hatchet",
-        "url": "https://github.com/hatchet-dev/hatchet",
-        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-        "language": "Go",
+        "repo": "AlexsJones/llmfit",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
         "license": "MIT",
-        "created_at": "2023-12-15",
-        "stars_total": 8800,
+        "created_at": "2026-02-15",
+        "stars_total": 42512,
         "gained": {
-          "day": 35
+          "day": 45
         },
         "rank": {
-          "day": 8
+          "day": 5
         },
         "pct": {
-          "day": 0.4
+          "day": 0.1
         },
         "cats": [
-          "agent"
+          "skills",
+          "local"
         ],
         "headline": "",
         "intro": "",
@@ -1221,15 +1441,15 @@
         "language": "TypeScript",
         "license": "MIT",
         "created_at": "2024-12-02",
-        "stars_total": 29198,
+        "stars_total": 29449,
         "gained": {
-          "month": 13544
+          "month": 13793
         },
         "rank": {
-          "month": 20
+          "month": 22
         },
         "pct": {
-          "month": 86.5
+          "month": 88.1
         },
         "cats": [
           "agent"
@@ -1239,33 +1459,6 @@
         "for_who": "",
         "try_it": "",
         "caveat": ""
-      },
-      {
-        "repo": "bytedance/deer-flow",
-        "url": "https://github.com/bytedance/deer-flow",
-        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-        "language": "Python",
-        "license": "MIT",
-        "created_at": "2025-05-07",
-        "stars_total": 88349,
-        "gained": {
-          "day": 376
-        },
-        "rank": {
-          "day": 9
-        },
-        "pct": {
-          "day": 0.4
-        },
-        "cats": [
-          "agent",
-          "skills"
-        ],
-        "headline": "DeerFlow — siêu agent làm việc dài hơi",
-        "intro": "Nền tảng mã nguồn mở của ByteDance, điều phối nhiều agent phụ cùng bộ nhớ, môi trường chạy cách ly (sandbox) và các skill. Nó hướng tới những việc nghiên cứu, viết code và sáng tạo có thể kéo dài từ vài phút đến vài giờ.",
-        "for_who": "Dev, nhà nghiên cứu và manager muốn thử giao cho AI những công việc nhiều bước.",
-        "try_it": "Làm theo Quick Start, khuyên dùng Docker, điền API key của mô hình rồi mở http://localhost:2026.",
-        "caveat": "Cần API key của mô hình, và vì agent có thể chạy code nên hãy đọc kỹ phần cấu hình trước khi dùng với dữ liệu quan trọng."
       }
     ],
     "cats": [
@@ -1314,13 +1507,13 @@
   },
   "insight": null,
   "sources_count": {
-    "raw": 120,
+    "raw": 119,
     "brave": 29,
     "reddit": 0,
-    "hackernews": 7,
-    "rss": 36,
+    "hackernews": 9,
+    "rss": 33,
     "huggingface": 8,
-    "github": 1,
+    "github": 5,
     "openrouter": 15
   }
 }
